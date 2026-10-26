@@ -3,263 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SW69-TTL Swerve Drive Module for Omnidirectional Robots | LYGION</title>
-  <meta name="description" content="SW69-TTL combines steering, wheel drive, absolute steering-angle feedback and single-wire TTL bus control in one swerve drive module for omnidirectional mobile robots.">
-  <meta name="keywords" content="SW69-TTL,swerve drive module,omnidirectional robot,robot chassis,single-wire TTL bus,absolute encoder">
+  <title>SW69-TTL Swerve Drive Module | TTL Bus, Output Encoder, Python &amp; ESP32 | LYGION</title>
+  <meta name="description" content="Steer, drive and read wheel direction over one TTL bus. SW69-TTL includes an output-shaft absolute encoder, two drivers and cables, with Python and ESP32 control examples and a three-wheel chassis CAD reference.">
+  <meta name="keywords" content="SW69-TTL,swerve drive module,omnidirectional robot base,TTL bus,output shaft absolute encoder,Python,ESP32">
   <link rel="canonical" href="https://lygion.ai/product-pages/SW69-TTL/en/index.html">
   <link rel="alternate" hreflang="zh-CN" href="https://lygion.ai/product-pages/SW69-TTL/index.html">
   <link rel="alternate" hreflang="en" href="https://lygion.ai/product-pages/SW69-TTL/en/index.html">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.en.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "SW69-TTL",
-    "brand": { "@type": "Brand", "name": "LYGION" },
-    "description": "A robot swerve drive module integrating steering, wheel drive, absolute angle feedback and single-wire TTL bus control.",
-    "category": "Robot swerve drive module",
-    "image": "https://lygion.ai/product-pages/SW69-TTL/assets/hero.webp"
-  }
+  {"@context":"https://schema.org","@type":"Product","name":"SW69-TTL Swerve Drive Module","brand":{"@type":"Brand","name":"LYGION"},"description":"Steering, wheel drive and output-shaft absolute angle feedback over a single-wire TTL bus, with Python and ESP32 control examples.","category":"Robot swerve drive module","image":"https://lygion.ai/product-pages/SW69-TTL/assets/hero.webp"}
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to product content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer" aria-label="Back to the LYGION website">
-        <span class="brand-mark"><img src="/assets/lygion-logo-mark.png" alt=""></span>
-        <span><strong>LYGION</strong><small>Robotics hardware and open ecosystem</small></span>
-      </a>
-      <nav aria-label="Page navigation">
-        <a href="#advantages">Benefits</a>
-        <a href="#structure">Structure</a>
-        <a href="#control">Control</a>
-        <a href="#development">Development</a>
-        <a href="#specs">Specs</a>
-        <a href="#package">Package</a>
-        <a class="store-link" href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">Taobao</a>
-        <a class="language-switch" href="../index.html" lang="zh-CN">中文</a>
-        <a class="nav-cta" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer">Wiki</a>
-      </nav>
+      <a class="brand" href="https://lygion.ai/en/" aria-label="LYGION home"><span class="brand-mark"><img src="/assets/lygion-logo-mark.png" alt=""></span><span><strong>LYGION</strong><small>Robotics hardware &amp; open projects</small></span></a>
+      <nav class="page-nav" aria-label="Page navigation"><a href="#projects">Projects</a><a href="#quickstart">Get started</a><a href="#feedback">Feedback</a><a href="#structure">Mounting</a><a href="#specs">Specs</a><a href="#package">Kit</a></nav>
+      <nav class="utility-nav" aria-label="Store and language"><a class="store-link" href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">Taobao</a><a class="language-switch" href="../index.html" lang="zh-CN">中文</a><a class="nav-cta" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer">Wiki</a></nav>
     </div>
   </header>
-
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">SWERVE DRIVE MODULE</p>
-          <h1>Omnidirectional<br>Chassis Module</h1>
-          <h3>SW69-TTL</h3>
-          <p class="lead">A ready-to-integrate chassis unit that combines steering, wheel drive, absolute steering-angle feedback and bus control for omnidirectional mobile robots.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#structure">Explore structure &amp; dimensions</a>
-            <a class="button secondary" href="#control">View bus wiring</a>
-          </div>
-          <ul class="quick-specs" aria-label="Product highlights">
-            <li><strong>50 kg</strong><span>Load capacity per module</span></li>
-            <li><strong>Ø69 mm</strong><span>Drive wheel diameter</span></li>
-            <li><strong>Single-wire TTL</strong><span>One bus for drive and feedback</span></li>
-          </ul>
+          <p class="eyebrow">SW69-TTL · Swerve Drive Module</p>
+          <h1>One TTL bus.<br>Steer and drive.</h1>
+          <p class="lead">Build your own omnidirectional base with an absolute encoder on the steering output shaft and ready-to-run Python and ESP32 examples.</p>
+          <p class="kit-summary">Module + two drivers + connecting cables</p>
+          <div class="hero-actions"><a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/quickstart/" target="_blank" rel="noopener noreferrer">Single-module quick start</a><a class="button secondary" href="#projects">Explore the chassis design</a></div>
         </div>
-        <figure class="hero-media">
-          <img src="../assets/hero.webp" alt="SW69-TTL swerve drive module with two TTL Stepper Driver A boards">
-          <figcaption><span>SW69-TTL</span> mechanical swerve module with two TTL bus motor drivers</figcaption>
-        </figure>
+        <figure class="hero-media"><img src="../assets/hero.webp" width="1280" height="720" alt="SW69-TTL module with its two included bus stepper motor drivers" fetchpriority="high"><figcaption>Wheel drive, steering and angle feedback share one control bus.</figcaption></figure>
+      </div>
+      <div class="container feature-strip" aria-label="Product highlights"><div><strong>Drive + steering</strong><span>Both functions in one wheel module</span></div><div><strong>Output-shaft feedback</strong><span>Read the wheel’s actual direction</span></div><div><strong>Python / ESP32</strong><span>Open-source control examples</span></div></div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container split-layout">
+        <div class="section-copy"><p class="eyebrow">Build an omnidirectional base</p><h2>Move sideways.<br>Turn on the spot.</h2><p>Combine SW69-TTL modules with a chassis motion program for forward, sideways and diagonal movement, plus rotation in place. Suitable for mobile robots, teaching and experimental platforms.</p><ul class="motion-list" aria-label="Chassis motion options"><li>Forward / back</li><li>Sideways</li><li>Diagonal</li><li>Rotate in place</li></ul><p>An open three-wheel chassis design is available. Adapt the layout for your battery, controller and sensors.</p><a class="text-link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/open-lygion/3d3s-chassis/" target="_blank" rel="noopener noreferrer">Three-wheel chassis and STEP model →</a></div>
+        <figure class="media-card"><img src="../assets/open-source_example.webp" alt="3D model of three SW69-TTL modules on a triangular chassis" loading="lazy"><figcaption>Open three-wheel chassis design · 3D model</figcaption></figure>
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Product overview">
-      <div class="container proof-grid">
-        <div><strong>Integrated steering and drive</strong><span>Separate stepper motors control wheel orientation and travel</span></div>
-        <div><strong>Absolute steering feedback</strong><span>Reads the wheel angle at power-up for reliable initialization without homing</span></div>
-        <div><strong>Bus-based wiring</strong><span>Drivers and encoder use independent IDs on a shared link, simplifying host wiring</span></div>
-        <div><strong>Open chassis resources</strong><span>Reference mechanics and kinematics code support further development</span></div>
-      </div>
-    </section>
-
-    <section id="advantages" class="section">
-      <div class="container value-layout">
-        <div class="section-heading">
-          <p class="eyebrow">PRODUCT POSITIONING</p>
-          <h2>A straightforward path to omnidirectional motion</h2>
-          <p>SW69-TTL is designed for mobile platforms that need forward, lateral and diagonal travel as well as in-place rotation. Its mechanics, motors, drivers and steering-angle feedback are packaged as one module for simpler chassis integration and commissioning.</p>
-        </div>
-        <div class="value-grid">
-          <article><span>01</span><h3>High-torque steering</h3><p>A stepper motor turns the wheel assembly through a timing-belt reduction. Open kinematics code and tutorials are available for chassis control.</p></article>
-          <article><span>02</span><h3>Stepper wheel drive</h3><p>The drive motor controls direction, speed and motion targets for the 69 mm wheel, with strong low-speed behavior, smooth starts and stops, and heartbeat protection.</p></article>
-          <article><span>03</span><h3>Absolute wheel-angle feedback</h3><p>The encoder reports the current steering angle and retains calibration data without power, so the module can initialize without a homing cycle.</p></article>
-          <article><span>04</span><h3>Shared bus communication</h3><p>Both TTL Stepper Driver (A) boards and the encoder connect to one single-wire TTL bus, alongside LYGION bus devices or compatible Feetech bus servos.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="structure" class="section soft-section">
+    <section id="quickstart" class="section soft-section">
       <div class="container">
-        <div class="section-heading structure-heading">
-          <p class="eyebrow">PRODUCT STRUCTURE</p>
-          <h2>A compact, installation-ready assembly</h2>
-          <p>The module combines a high-strength 6061 aluminum CNC frame, separate steering and drive motors, and a timing-belt reduction in a straightforward mechanical layout.</p>
+        <div class="section-heading"><p class="eyebrow">Graphical testing + open-source examples</p><h2>Test in software.<br>Then add your code.</h2><p>Use the FD graphical interface to test devices and view feedback.</p></div>
+        <div id="development" class="example-panel">
+          <div><h3>Python / ESP32 Arduino</h3><p>Open-source control examples cover startup angle synchronization, steering control and wheel speed control.</p><div class="benefit-list"><div><h3>Heartbeat protection</h3><p>Set a timeout to stop the drive wheel if new commands stop arriving.</p></div><div><h3>Wiring, testing and development</h3><p>The SW69 product Wiki provides full guides. Its open-source content can also support AI-assisted development.</p></div></div><div class="resource-actions"><a class="button secondary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/python-development/" target="_blank" rel="noopener noreferrer">Python examples</a><a class="button secondary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/cpp-arduino/" target="_blank" rel="noopener noreferrer">ESP32 examples</a><a class="text-link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer">SW69 product Wiki →</a></div></div>
+          <figure class="software-card"><img src="../assets/fd-software-en.webp" alt="English FD software interface showing device controls and feedback plots" loading="lazy"><figcaption>Actual FD software interface</figcaption></figure>
         </div>
-        <div class="product-gallery">
-          <figure class="gallery-main">
-            <img src="../assets/IMG_1392.webp" alt="Close-up of the SW69-TTL wheel assembly and dual-motor layout" loading="lazy">
-            <figcaption><strong>Full-range steering</strong><span>The wheel assembly rotates through 360° and supports installation at different chassis orientations.</span></figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/IMG_1393.webp" alt="Side view and top mounting face of the SW69-TTL module" loading="lazy">
-            <figcaption><strong>Top mounting face</strong><span>Attaches to the chassis while preserving clearance for the motors and transmission; it can also mount to 20-series aluminum extrusion.</span></figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/IMG_1394.webp" alt="SW69-TTL timing-belt steering transmission and tensioner detail" loading="lazy">
-            <figcaption><strong>Timing-belt steering</strong><span>The belt reduction increases steering torque and helps absorb impact. An absolute magnetic encoder is integrated into the assembly.</span></figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/IMG_1395.webp" alt="SW69-TTL drive wheel and steering transmission" loading="lazy">
-            <figcaption><strong>Wheel and transmission</strong><span>A protective grommet at the wheel assembly helps prevent damage to the cable exit.</span></figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/IMG_1396.webp" alt="Front view of the SW69-TTL swerve drive module" loading="lazy">
-            <figcaption><strong>Front view</strong><span>The compact arrangement suits robots with limited integration space.</span></figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/IMG_1397.webp" alt="Side profile and motor arrangement of the SW69-TTL module" loading="lazy">
-            <figcaption><strong>Side view</strong><span>Multiple mounting points provide flexibility when attaching the module to a chassis.</span></figcaption>
-          </figure>
-        </div>
-        <figure class="dimension-card">
-          <img src="../assets/drawing.webp" alt="SW69-TTL mechanical drawing with dimensions and M6 mounting holes" loading="lazy">
-          <figcaption><strong>Envelope and mounting dimensions</strong><span>Dimensions are in millimeters. The drawing shows the Ø69 mm drive wheel, top mounting face, 108 × 40 mm hole spacing and eight M6 threaded holes.</span></figcaption>
-        </figure>
+      </div>
+    </section>
+
+    <section id="feedback" class="section">
+      <div class="container split-layout">
+        <div class="section-copy"><p class="eyebrow">Encoder inside the steering joint</p><h2>Read the wheel’s<br>actual direction</h2><p>An absolute encoder inside the large timing pulley reads the actual steering output angle, so your controller knows where the wheel is pointing.</p><div class="benefit-list"><div><h3>Calibration survives power-off</h3><p>After initial calibration, read the current angle at power-on without moving to find a mechanical home.</p></div><div><h3>Startup sync is in the examples</h3><p>The program reads the encoder and synchronizes steering position before sending angle commands.</p></div></div><a class="text-link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/python-development/" target="_blank" rel="noopener noreferrer">Angle feedback and steering example →</a></div>
+        <figure class="media-card"><img src="../assets/encoder-connection.webp" alt="Opened steering joint showing the absolute encoder on the output shaft" loading="lazy"><figcaption>Inside the steering joint</figcaption></figure>
       </div>
     </section>
 
     <section id="control" class="section dark-section">
       <div class="container">
-        <div class="section-heading control-heading">
-          <p class="eyebrow">TTL BUS INTEGRATION</p>
-          <h2>Control multiple modules over one bus</h2>
-          <p>Each SW69-TTL uses two TTL Stepper Driver (A) boards—one for steering and one for wheel drive. Once the two drivers, absolute encoder and other bus devices have unique IDs, a single host controller can address them together.</p>
-        </div>
-        <figure class="wiring-card">
-          <img src="../assets/wiring.webp" alt="Raspberry Pi connected to three SW69-TTL modules through a TTL Adapter and hub" loading="lazy">
-          <figcaption>Example wiring: a Raspberry Pi, TTL Adapter, hub, six motor drivers and three SW69-TTL modules share one communication link.</figcaption>
-        </figure>
-        <div class="control-steps">
-          <article><span>STEP 01</span><h3>Assign device IDs</h3><p>Give every driver and encoder a unique ID, then verify communication with each device.</p></article>
-          <article><span>STEP 02</span><h3>Join the bus</h3><p>Connect the stepper motors, drivers and absolute encoder to the shared bus.</p></article>
-          <article><span>STEP 03</span><h3>Build the application</h3><p>Use the open examples as a starting point for an omnidirectional chassis controller.</p></article>
-        </div>
+        <div class="section-heading"><p class="eyebrow">Bus control, easy to expand</p><h2>Multiple modules.<br>One TTL bus.</h2><p>Steering, wheel drive and angle feedback share one bus, managed by one controller.</p></div>
+        <figure class="media-card wiring-card"><img src="../assets/wiring.webp" alt="Three SW69-TTL modules connected to a Raspberry Pi through a TTL Adapter and Hub" loading="lazy"><figcaption>Three-wheel bus wiring example</figcaption></figure>
+        <div class="bus-benefits"><div><h3>PC / Raspberry Pi / ESP32</h3><p>Use a TTL Adapter over USB with a PC or Raspberry Pi. Connect an ESP32 through UART.</p></div><div><h3>Share the bus with other devices</h3><p>Use Feetech STS / HLS bus servos and other LYGION TTL devices on the same bus.</p></div></div>
+        <p class="note">Shared devices need compatible communication and power settings. Controller, adapter and Hub are sold separately.</p>
+        <a class="text-link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/quickstart/" target="_blank" rel="noopener noreferrer">Single-module and multi-wheel wiring →</a>
       </div>
     </section>
 
-    <section id="development" class="section">
+    <section id="structure" class="section soft-section">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">CONFIGURATION &amp; DEVELOPMENT</p>
-          <h2>Bring-up without writing test code</h2>
-          <p>FD software can discover bus devices, change IDs, plot feedback and configure driver parameters. Verify communication, steering and wheel drive on one module before moving to application control from a PC, SBC or MCU.</p>
-        </div>
-        <div class="software-grid">
-          <figure>
-            <img src="../assets/fd-software-en.webp" alt="FD software displaying an absolute-angle feedback plot and bus device list" loading="lazy">
-            <figcaption><strong>Feedback monitoring</strong><span>Discover devices and inspect position, speed and status data.</span></figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/fd-software-b-en.webp" alt="FD software parameter page for TTL Stepper Driver A" loading="lazy">
-            <figcaption><strong>Parameter setup</strong><span>Read, edit and save motor-driver settings.</span></figcaption>
-          </figure>
-        </div>
-        <div class="development-grid">
-          <article><strong>PC / Linux / SBC</strong><p>Connect through TTL Adapter (A), then use the Python examples for device discovery, setup and motion control.</p></article>
-          <article><strong>ESP32 / STM32 and other MCUs</strong><p>Connect through a single-wire TTL interface and use the C++ or Arduino examples for embedded control.</p></article>
-          <article><strong>Omnidirectional chassis control</strong><p>After confirming wheel direction and steering zero, implement the kinematics for the chassis wheelbase, track width and module orientation.</p></article>
-        </div>
-        <figure class="open-source-card">
-          <div>
-            <p class="eyebrow">REFERENCE DESIGN</p>
-            <h2>Omnidirectional chassis reference</h2>
-            <p>This model demonstrates a typical SW69-TTL installation. Download the STEP model from LYGION Open and adapt the chassis around your battery, controller, sensors and enclosure.</p>
-            <a class="button secondary" href="https://lygion.ai/en/modules/lygion-open/" target="_blank" rel="noopener noreferrer">Explore LYGION Open</a>
-          </div>
-          <img src="../assets/open-source_example.webp" alt="3D reference chassis built with three SW69-TTL swerve drive modules" loading="lazy">
-        </figure>
+        <div class="section-heading"><p class="eyebrow">Mounting and mechanical design</p><h2>Drawings and 3D CAD<br>for your project</h2><p>A CNC-machined 6061 aluminum frame mounts to a chassis plate or works with 20-series aluminum extrusion.</p></div>
+        <div class="structure-grid"><figure class="media-card"><img src="../assets/IMG_1392.webp" alt="SW69-TTL drive wheel and two-motor structure" loading="lazy"><figcaption><strong>Bearings and CNC parts carry the load</strong><span>The motor shaft supplies torque, while the wheel’s bearing structure supports the load.</span></figcaption></figure><figure class="media-card"><img src="../assets/IMG_1393.webp" alt="Top and side mounting surfaces of the SW69-TTL module" loading="lazy"><figcaption><strong>Multiple mounting options</strong><span>M6 threaded holes on the top and sides give you options for your chassis layout.</span></figcaption></figure><figure class="media-card"><img src="../assets/IMG_1394.webp" alt="Timing-belt reduction mechanism for steering" loading="lazy"><figcaption><strong>Steering reduction drive</strong><span>The steering motor turns the wheel assembly through a timing-belt reduction.</span></figcaption></figure></div>
+        <div class="dimension-layout"><figure class="media-card"><img src="../assets/drawing-10-m6.png" alt="SW69-TTL dimensions showing a 69 mm wheel, 108 by 40 mm mounting hole spacing and 10 M6 holes" loading="lazy"><figcaption>Outline and mounting dimensions · mm</figcaption></figure><div><h3>Fit the module into your design</h3><p>STEP, PDF and DXF files support chassis layout, mounting hole checks and mechanical design.</p><ul class="dimension-facts"><li>Drive wheel diameter: Φ69 mm</li><li>Main mounting hole spacing: 108 × 40 mm</li><li>Mounting holes: 10 × M6</li></ul><div class="resource-actions"><a class="button secondary" href="https://lygionorganization.github.io/lygion-wiki/reference/modules/sw69-ttl/assets/SW69-TTL_STEP.step" target="_blank" rel="noopener noreferrer">STEP model</a><a class="button secondary" href="https://lygionorganization.github.io/lygion-wiki/reference/modules/sw69-ttl/assets/SW69-TTL.pdf" target="_blank" rel="noopener noreferrer">PDF dimensions</a><a class="text-link" href="https://lygionorganization.github.io/lygion-wiki/reference/modules/sw69-ttl/assets/SW69-TTL.dxf" target="_blank" rel="noopener noreferrer">DXF drawing →</a></div></div></div>
       </div>
     </section>
 
-    <section id="specs" class="section soft-section">
-      <div class="container specs-layout">
-        <div>
-          <p class="eyebrow">SPECIFICATIONS</p>
-          <h2>Key specifications</h2>
-          <div class="spec-list">
-            <div><span>Model</span><strong>SW69-TTL</strong></div>
-            <div><span>Product type</span><strong>Omnidirectional chassis swerve drive module</strong></div>
-            <div><span>Load capacity per module</span><strong>50 kg</strong></div>
-            <div><span>Drive wheel diameter</span><strong>Ø69 mm</strong></div>
-            <div><span>Top mounting holes</span><strong>8 × M6</strong></div>
-            <div><span>Main mounting-hole spacing</span><strong>108 × 40 mm</strong></div>
-            <div><span>Steering drive</span><strong>Stepper motor with timing-belt reduction</strong></div>
-            <div><span>Wheel drive</span><strong>Stepper motor</strong></div>
-            <div><span>Steering feedback</span><strong>Absolute angle encoder</strong></div>
-            <div><span>Communication</span><strong>Single-wire TTL bus</strong></div>
-            <div><span>Motor drivers</span><strong>TTL Stepper Driver (A) × 2</strong></div>
-          </div>
-        </div>
-        <aside class="integration-card spec-visual">
-          <img src="../assets/drawing.webp" alt="Key mounting dimensions of the SW69-TTL swerve drive module" loading="lazy">
-          <h3>Mechanical integration note</h3>
-          <p>Use the drawing for initial chassis layout. Before machining the chassis plate or finalizing ground clearance and cable routing, verify the hole pattern, screw length and motion envelope against the purchased version.</p>
-        </aside>
-      </div>
+    <section id="specs" class="section">
+      <div class="container specs-layout"><div class="section-copy"><p class="eyebrow">Product specifications</p><h2>Key specifications</h2></div><dl class="spec-list"><div><dt>Model</dt><dd>SW69-TTL</dd></div><div><dt>Load capacity per module</dt><dd>50 kg</dd></div><div><dt>Drive wheel diameter</dt><dd>Φ69 mm</dd></div><div><dt>Supply voltage</dt><dd>DC 9–25.2V</dd></div><div><dt>Steering drive</dt><dd>Stepper motor + timing-belt reduction</dd></div><div><dt>Wheel drive</dt><dd>Stepper motor</dd></div><div><dt>Steering feedback</dt><dd>12-bit absolute encoder on the output shaft</dd></div><div><dt>Communication</dt><dd>Single-wire TTL bus</dd></div><div><dt>Included drivers</dt><dd>TTL Stepper Driver (A) × 2</dd></div><div><dt>Control examples</dt><dd>Python / ESP32 Arduino single-module examples</dd></div></dl></div>
     </section>
 
-    <section id="package" class="section">
-      <div class="container package-layout">
-        <div>
-          <p class="eyebrow">PACKAGE CONTENTS</p>
-          <h2>Module, drivers<br>and connection cables</h2>
-          <p class="section-copy">One swerve drive module, two TTL Stepper Driver (A) boards and the matching connection cables.</p>
-          <ul class="package-list">
-            <li>SW69-TTL swerve drive module × 1</li>
-            <li>TTL Stepper Driver (A) × 2</li>
-            <li>Connection cable set × 1</li>
-          </ul>
-          <a class="button secondary package-button" href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">Visit the Taobao Store</a>
-        </div>
-        <figure class="package-media">
-          <img src="../assets/package.webp" alt="SW69-TTL module, two motor drivers and connection cable set" loading="lazy">
-          <figcaption>SW69-TTL package shown. Actual contents depend on the configuration selected on the product listing.</figcaption>
-        </figure>
-      </div>
+    <section id="package" class="section soft-section">
+      <div class="container split-layout"><div class="section-copy"><p class="eyebrow">Kit contents</p><h2>Module, drivers<br>and cables</h2><ul class="package-list"><li>SW69-TTL module × 1<small>Includes drive and steering motors plus an absolute encoder</small></li><li>TTL Stepper Driver (A) × 2</li><li>Connecting cables × 1 set</li></ul><a class="button primary" href="https://item.taobao.com/item.htm?id=1051141186021" target="_blank" rel="noopener noreferrer">Shop SW69-TTL kits</a><p class="note">Contents depend on the selected kit.</p></div><figure class="media-card"><img src="../assets/package.webp" alt="SW69-TTL module, two drivers and included connecting cables" loading="lazy"><figcaption>SW69-TTL standard kit</figcaption></figure></div>
     </section>
 
-    <section id="support" class="section support-section">
-      <div class="container support-grid">
-        <div>
-          <p class="eyebrow">DOCUMENTATION</p>
-          <h2>Wiring, setup and development resources</h2>
-          <p>SW69-TTL combines bus motor drivers, an absolute angle encoder and the mechanical module. Use the corresponding Wiki pages to confirm interfaces, parameters and example code.</p>
-        </div>
-        <div class="support-items">
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer"><strong>TTL Stepper Driver (A)</strong><span>Wiring, control modes, parameters and development</span></a>
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-encoder-e02/" target="_blank" rel="noopener noreferrer"><strong>TTL Encoder E02</strong><span>Absolute angle, communication and calibration</span></a>
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-adapter-a/" target="_blank" rel="noopener noreferrer"><strong>TTL Adapter (A)</strong><span>Connect a PC, SBC or MCU to the TTL bus</span></a>
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer"><strong>SW69-TTL Wiki</strong><span>Software, examples and available downloads</span></a>
-        </div>
-      </div>
-      <div class="container cta">
-        <div><strong>Ready to build an omnidirectional chassis?</strong><span>Start with the driver and encoder wiring, ID setup and software guides.</span></div>
-        <a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer">Open the Product Wiki</a>
-      </div>
+    <section id="support" class="section">
+      <div class="container"><div class="section-heading"><p class="eyebrow">Product Wiki</p><h2>Guides for your<br>next project</h2><p>Our product Wiki is open source. Share the Wiki project or relevant links with your AI tool for development assistance.</p></div><div class="resource-grid"><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/quickstart/" target="_blank" rel="noopener noreferrer"><span>01 / First use</span><h3>Wiring and testing</h3><p>Follow the wiring, initial setup and FD test steps.</p><b>Quick start →</b></a><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/python-development/" target="_blank" rel="noopener noreferrer"><span>02 / PC and single-board computers</span><h3>Python examples</h3><p>Startup angle sync, steering and wheel drive control.</p><b>Python guide →</b></a><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/cpp-arduino/" target="_blank" rel="noopener noreferrer"><span>03 / Embedded control</span><h3>ESP32 Arduino examples</h3><p>UART connection, uploading code and a complete single-module test.</p><b>ESP32 guide →</b></a></div><details class="more-resources"><summary>Driver, encoder and adapter documentation</summary><div><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">TTL Stepper Driver (A)</a><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-encoder-e02/" target="_blank" rel="noopener noreferrer">TTL Encoder E02</a><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-adapter-a/" target="_blank" rel="noopener noreferrer">TTL Adapter (A)</a></div></details><div class="closing"><div><h3>Start with one module.</h3><p>Wiring, tests and control examples are in the SW69 product Wiki.</p></div><a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer">Open the SW69 Wiki</a></div></div>
     </section>
   </main>
-
-  <footer>
-    <div class="container">
-      <span>LYGION · SW69-TTL English product page</span>
-      <div><a href="https://lygionorganization.github.io/lygion-wiki/en/" target="_blank" rel="noopener noreferrer">Technical Wiki</a><a href="https://lygion.ai/en/modules/lygion-open/" target="_blank" rel="noopener noreferrer">LYGION Open</a><a href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer">Back to lygion.ai</a></div>
-    </div>
-  </footer>
+  <footer><div class="container"><span>LYGION · SW69-TTL</span><div><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/modules/sw69-ttl/" target="_blank" rel="noopener noreferrer">Product Wiki</a><a href="../index.html" lang="zh-CN">中文</a><a href="https://lygion.ai/en/">LYGION home</a></div></div></footer>
 </body>
 </html>

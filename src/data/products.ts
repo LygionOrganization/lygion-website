@@ -295,27 +295,27 @@ export const products: Product[] = [
     },
     name: { zh: "SW69-TTL 全向移动底盘舵轮模组", en: "SW69-TTL Swerve Drive Module" },
     summary: {
-      zh: "将转向、驱动、角度反馈和总线控制集成为一个标准底盘执行单元。",
-      en: "A swerve drive unit integrating steering, drive, angle feedback, and bus control."
+      zh: "一根 TTL 总线控制行走和转向，输出端编码器反馈轮向，提供 Python 与 ESP32 单轮例程。",
+      en: "Steer and drive over one TTL bus, read output-shaft angle feedback, and start with Python or ESP32 examples."
     },
     description: {
       zh: "多个模组配合底盘运动算法，可实现前后、左右、斜向移动和原地旋转。",
       en: "Works with chassis motion algorithms to support forward, lateral, diagonal, and in-place rotation movement."
     },
     highlights: {
-      zh: ["转向与驱动一体", "绝对角度反馈", "适合全向移动底盘", "简化接线"],
-      en: ["Integrated steering and drive", "Absolute angle feedback", "For omnidirectional chassis", "Simplified wiring"]
+      zh: ["一根 TTL 总线", "输出端绝对角度反馈", "Python / ESP32 例程", "配套驱动板与线材"],
+      en: ["One TTL bus", "Output-shaft absolute angle feedback", "Python / ESP32 examples", "Drivers and cables included"]
     },
     specs: {
       zh: [
         { label: "定位", value: "底盘舵轮模组" },
         { label: "控制", value: "TTL 总线" },
-        { label: "详情页", value: "静态资料包 HTML" }
+        { label: "开发", value: "Python / ESP32 单轮例程" }
       ],
       en: [
         { label: "Role", value: "Swerve drive module" },
         { label: "Control", value: "TTL bus" },
-        { label: "Detail page", value: "Static HTML package" }
+        { label: "Development", value: "Python / ESP32 single-module examples" }
       ]
     }
   },
@@ -398,7 +398,7 @@ export const products: Product[] = [
       zh: "/product-pages/TTL-Stepper-Driver-A/index.html",
       en: "/product-pages/TTL-Stepper-Driver-A/en/index.html"
     },
-    name: { zh: "TTL Stepper Driver (A) 总线步进电机驱动板", en: "TTL Stepper Driver (A)" },
+    name: { zh: "TTL Stepper Driver (A) 步进电机总线控制驱动板", en: "TTL Stepper Driver (A)" },
     summary: {
       zh: "让上位机通过位置、速度和电流等指令控制步进电机，驱动板负责底层脉冲与速度插值。",
       en: "A TTL bus stepper driver that accepts position, speed, and current commands while handling pulse output internally."

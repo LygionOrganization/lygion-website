@@ -4,3 +4,6 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Product detail image exports (existing and future products)
+/public/product-pages/**/dp/
