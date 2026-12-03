@@ -565,6 +565,42 @@ export const products: Product[] = [
     }
   },
   {
+    slug: "lyo-d42",
+    module: "robot-systems",
+    status: "prototype",
+    image: "/product-pages/Lyo-D42/assets/chassis.webp",
+    detailPath: {
+      zh: "/product-pages/Lyo-D42/index.html",
+      en: "/product-pages/Lyo-D42/en/index.html"
+    },
+    name: { zh: "Lyo-D42 移动开发平台", en: "Lyo-D42 Mobile Development Platform" },
+    summary: {
+      zh: "双轮差速底盘，顶部导轨可安装摄像头和随车电脑。支持手机网页遥控，也可通过 USB 或 CAN 编程控制。",
+      en: "A differential-drive chassis with rails for a camera or onboard computer. Drive from a phone or control it over USB or CAN."
+    },
+    description: {
+      zh: "手机连上底盘热点即可查看轮速、测试移动。用 USB CDC 或 CAN 接入上位机后，可以运行 Python、Rust 例程，或用 USB 摄像头搭建浏览器遥控台。",
+      en: "Check wheel speeds and try the driving controls from a phone. Connect a host over USB CDC or CAN to use the Python or Rust examples, or add a USB camera for browser teleoperation."
+    },
+    highlights: {
+      zh: ["网页驾驶与轮速反馈", "USB CDC 与 CAN 上位机接口", "20 系导轨安装上装"],
+      en: ["Browser driving and wheel feedback", "USB CDC and CAN host interfaces", "20-series mounting rails"]
+    },
+    specs: {
+      zh: [
+        { label: "外壳尺寸", value: "约 207 × 197.6 × 86.5 mm" },
+        { label: "底盘重量", value: "约 2.65 kg，不含电池" },
+        { label: "电池工作电压", value: "15–21 V" }
+      ],
+      en: [
+        { label: "Enclosure", value: "Approx. 207 × 197.6 × 86.5 mm" },
+        { label: "Chassis weight", value: "Approx. 2.65 kg without battery" },
+        { label: "Battery operating range", value: "15–21 V" }
+      ]
+    },
+    links: { docs: "https://wiki.lygion.ai/reference/robots/lyo-d42/", github: "https://github.com/LygionOrganization/lyo-d42" }
+  },
+  {
     slug: "linkarm-lt",
     module: "robot-systems",
     status: "available",

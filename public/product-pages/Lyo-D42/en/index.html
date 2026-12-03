@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lyo-D42 Mobile development platform | LYGION</title>
+  <meta name="description" content="Lyo-D42 is a two-wheel differential-drive chassis. Connect a phone to its Wi-Fi hotspot to try the driving controls in a browser. To run your own program, mount a host computer on the top rails and use USB or CAN to send commands and read feedback from each wheel.">
+  <meta name="keywords" content="Lyo-D42,mobile development platform,differential drive,robot chassis,USB CDC,CAN,camera teleoperation">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Lyo-D42 Mobile development platform",
+    "model": "Lyo-D42",
+    "brand": {
+        "@type": "Brand",
+        "name": "LYGION"
+    },
+    "description": "Lyo-D42 is a two-wheel differential-drive chassis. Connect a phone to its Wi-Fi hotspot to try the driving controls in a browser. To run your own program, mount a host computer on the top rails and use USB or CAN to send commands and read feedback from each wheel."
+}
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header><div class="wrap bar">
+    <a class="brand" href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer"><img src="../../../assets/lygion-logo-mark.png" alt="">LYGION</a>
+    <nav aria-label="Product navigation">
+      <a href="#integration">Integration</a>
+      <a href="#specs">Specifications</a>
+      <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
+      <a href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">Taobao shop</a>
+      <a class="lang" href="../index.html" lang="zh-CN">中文</a>
+    </nav>
+  </div></header>
+  <main id="main">
+    <section class="hero"><div class="wrap hero-grid">
+      <div>
+        <h1><span class="model">Lyo-D42</span><span class="kind">Mobile development platform</span></h1>
+        <p>Lyo-D42 is a two-wheel differential-drive chassis. Connect a phone to its Wi-Fi hotspot to try the driving controls in a browser. To run your own program, mount a host computer on the top rails and use USB or CAN to send commands and read feedback from each wheel.</p>
+        <div class="actions">
+          <a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">Open the product Wiki</a>
+          <a class="button" href="#vision">See the camera example</a>
+        </div>
+      </div>
+      <figure>
+        <img src="../assets/chassis.webp" width="800" height="800" alt="Front three-quarter view of Lyo-D42 with two parallel mounting rails" fetchpriority="high" decoding="async">
+        <figcaption>Lyo-D42 chassis</figcaption>
+      </figure>
+    </div></section>
+    <div class="strip"><dl class="wrap metrics">
+        <div><dt>Host connection</dt><dd>USB CDC / CAN</dd></div>
+        <div><dt>Rail center spacing</dt><dd>130 mm</dd></div>
+        <div><dt>Battery operating range</dt><dd>15–21 V</dd></div>
+    </dl></div>
+    <section class="block"><div class="wrap">
+      <h2>Controlling the chassis and its peripherals</h2>
+      <div class="ways">
+        <article><h3>Drive from a phone</h3>
+          <p>Raise both drive wheels, join the chassis hotspot, and open the driving page. Move the joystick briefly and release it. Compare what the wheels do with the speeds shown on screen.</p>
+          <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/quickstart/" target="_blank" rel="noopener noreferrer">First drive guide</a>
+        </article>
+        <article><h3>Control it from a computer</h3>
+          <p>Plug a data cable into the Type-C port marked USB. Read wheel status in Python, then try a move over a set distance or a turn through a set angle. Linux hosts with a CAN interface can use SocketCAN.</p>
+          <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/host/" target="_blank" rel="noopener noreferrer">SDKs and examples</a>
+        </article>
+        <article><h3>Connect bus peripherals</h3>
+          <p>The top TTL ports accept Feetech SMS or HLS bus servos. They share the bus with the drive wheels, so check the supply rating and assign each device a unique ID.</p>
+          <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">Port reference</a>
+        </article>
+      </div>
+    </div></section>
+    <section id="integration" class="block mount"><div class="wrap split">
+      <figure>
+        <img src="../assets/top.webp" width="800" height="800" alt="Chassis top and connector close-up with TTL, RS485, CAN, UART and USB labels" loading="lazy" decoding="async">
+        <figcaption>Use USB for the host connection and UART for firmware flashing.</figcaption>
+      </figure>
+      <div><h2>Mounting and powering an onboard computer</h2>
+        <p>The two 20-series rails are spaced 130 mm center to center. Fasten a mounting plate with M4 screws and matching boat nuts or T-nuts, or use angle brackets to build a camera mast. Leave clearance for the top plugs and for sliding the battery out at the rear.</p>
+        <p>The top power contacts carry the battery voltage, from 15 to 21 V. Use a suitable DC–DC converter for a single-board computer that needs regulated power. Size it for the startup load of both the computer and its peripherals.</p>
+        <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">Battery fit and power wiring</a>
+      </div>
+    </div></section>
+    <section id="vision" class="block case"><div class="wrap split">
+      <div><h2>Drive from a browser with a live camera view</h2>
+        <p>In the teleop_example application, the USB camera plugs into the host computer. The host streams video to the browser over WebRTC and controls the chassis over USB CDC or CAN. Drive with a keyboard or a touchscreen joystick while viewing the feed on the same local network.</p>
+        <p>The pictured Raspberry Pi 5 connects to the chassis through a CAN HAT. For a bench setup, plug the camera into a computer and connect that computer to the chassis with a USB data cable.</p>
+        <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/teleop-example/" target="_blank" rel="noopener noreferrer">Build the camera teleoperation example</a>
+      </div>
+      <figure>
+        <img src="../assets/teleop.webp" width="800" height="800" alt="Camera setup labeled with Raspberry Pi 5, USB camera, display, CAN HAT, and wiring" loading="lazy" decoding="async">
+        <figcaption>CAN example with the camera and display mounted on an extrusion frame.</figcaption>
+      </figure>
+    </div></section>
+    <section id="specs" class="block"><div class="wrap specs-layout">
+      <h2>Chassis specifications</h2>
+      <dl class="specs">
+        <div><dt>Enclosure (L × W × H)</dt><dd>Approx. 207 × 197.6 × 86.5 mm</dd></div>
+        <div><dt>Chassis weight</dt><dd>Approx. 2.65 kg without battery</dd></div>
+        <div><dt>Drive and reduction</dt><dd>Stepper motors, 3.71:1</dd></div>
+        <div><dt>Drive wheel diameter / track width</dt><dd>69 mm / 159 mm</dd></div>
+        <div><dt>Ground clearance</dt><dd>10.0–10.5 mm</dd></div>
+        <div><dt>Controller / inertial sensor</dt><dd>ESP32-S3 / QMI8658A six-axis IMU</dd></div>
+        <div><dt>Top connectors</dt><dd>2 × TTL, RS485, CAN 2+2, Type-C USB for communication, Type-C UART for flashing</dd></div>
+        <div><dt>Battery interface</dt><dd>DEWALT-style slide mount for a 5S lithium-ion pack. The bay fits slim five-cell or standard ten-cell cases. Check dimensions and polarity when selecting a pack.</dd></div>
+      </dl>
+    </div></section>
+    <section class="block docs"><div class="wrap">
+      <h2>Drawings, source code, and guides</h2>
+      <div class="resources">
+        <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/mechanical/" target="_blank" rel="noopener noreferrer"><strong>Mounting drawings</strong><p>Download the PDF or DXF to lay out a bracket against the mounting rails.</p></a>
+        <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/models/" target="_blank" rel="noopener noreferrer"><strong>3D models and URDF</strong><p>Check mounting clearances with the STL, DAE, or ROS 2 description files.</p></a>
+        <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/ai/" target="_blank" rel="noopener noreferrer"><strong>Develop with an AI assistant</strong><p>Open the project source and ask your coding assistant to read AGENTS.md before troubleshooting a connection or modifying the browser controls.</p></a>
+        <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/development/" target="_blank" rel="noopener noreferrer"><strong>Firmware development and recovery</strong><p>Build with PlatformIO or download the firmware and Windows flashing tool.</p></a>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner">
+    <strong>LYGION · Lyo-D42</strong>
+    <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
+    <a href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer">LYGION home</a>
+  </div></footer>
+</body>
+</html>
