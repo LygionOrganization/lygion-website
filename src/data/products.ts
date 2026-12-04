@@ -590,11 +590,15 @@ export const products: Product[] = [
       zh: [
         { label: "外壳尺寸", value: "约 207 × 197.6 × 86.5 mm" },
         { label: "底盘重量", value: "约 2.65 kg，不含电池" },
+        { label: "底盘负载", value: "10 kg" },
+        { label: "直线速度（固件设定）", value: "约 0.001–0.50 m/s，网页调速、定距与定角最低为 0.005 m/s" },
         { label: "电池工作电压", value: "15–21 V" }
       ],
       en: [
         { label: "Enclosure", value: "Approx. 207 × 197.6 × 86.5 mm" },
         { label: "Chassis weight", value: "Approx. 2.65 kg without battery" },
+        { label: "Payload", value: "10 kg" },
+        { label: "Straight-line speed (firmware target)", value: "Approx. 0.001–0.50 m/s. Web speed settings and fixed-distance or fixed-angle moves start at 0.005 m/s." },
         { label: "Battery operating range", value: "15–21 V" }
       ]
     },

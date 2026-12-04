@@ -76,6 +76,31 @@ h3 { font-size: 1.16rem; margin-bottom: 8px; }
 .resources a:hover strong { text-decoration: underline; }
 .resources p { margin-top: 5px; font-size: .92rem; }
 footer { background: var(--night); color: #d5dfd8; padding-block: 26px; }
+.hero .sound-note, .split small { color: #624b32; font-size: .94rem; }
+.hero .sound-note { border-left: 3px solid #b39a76; padding-left: 12px; margin-top: 16px; }
+.editorial { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; }
+.editorial > div { display: contents; }
+.editorial h2 { grid-column: 1; grid-row: 1 / span 4; }
+.editorial p, .editorial .more, .editorial ul { grid-column: 2; }
+.editorial { row-gap: 12px; }
+.editorial p { color: var(--muted); }
+.editorial .more { margin-top: 0; justify-self: start; }
+.signal-flow { margin: 0; padding: 15px 28px 15px 60px; background: #e4ecdc; }
+.signal-flow li { padding: 15px 4px; font-size: 1.1rem; }
+.signal-flow li + li { border-top: 1px solid #bdcbb9; }
+.command-panel { padding: clamp(22px,4vw,48px); background: var(--night); color: #f3f6ed; border-radius: 7px; }
+.command-panel code { font-size: clamp(24px,3vw,42px); color: var(--accent); }
+.split .command-panel p { color: #cad6d1; }
+.drawing img { background: white; }
+.parts article h3 { margin: 12px 0 4px; }
+.parts figcaption { font-size: .87rem; }
+.box-list { list-style: none; margin: 0; padding: 0; }
+.box-list li { display: flex; justify-content: space-between; padding: 12px 0; gap: 15px; border-top: 1px solid var(--line); }
+.box-list b { white-space: nowrap; }
+@media (max-width: 780px) {
+  .editorial { display: block; }
+  .editorial h2, .editorial p { margin-bottom: 12px; }
+}
 .footer-inner { gap: 10px 25px; flex-wrap: wrap; font-size: .88rem; }
 .footer-inner strong { margin-right: auto; }
 @media (max-width: 780px) {
@@ -85,6 +110,7 @@ footer { background: var(--night); color: #d5dfd8; padding-block: 26px; }
   .bar { flex-wrap: wrap; padding-block: 14px; gap: 10px; }
   nav { gap: 9px 16px; }
   .hero-grid { padding-block: 34px; }
+  .hero-grid > figure { order: -1; }
   .ways { grid-template-columns: 1fr; }
   .ways article { padding-top: 12px; }
   .mount figure { order: 2; }
