@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { copy, isLanguage, languages, wikiLinks, type Language } from "../../data/i18n";
-import { getProductDetailPath, getProductsByModule, modules, type ModuleId } from "../../data/products";
+import { getProductDetailPath, getProductsByModule, modules, products, type ModuleId } from "../../data/products";
 import { withBase } from "../../utils/paths";
 
 export function getStaticPaths() {
@@ -11,6 +11,9 @@ export function getStaticPaths() {
 const langParam = Astro.params.lang;
 const lang: Language = isLanguage(langParam) ? langParam : "zh";
 const t = copy[lang];
+const chassis = products.find((product) => product.slug === "lyo-d42");
+if (!chassis) throw new Error("Featured product Lyo-D42 is missing from the catalog");
+const chassisUrl = withBase(getProductDetailPath(chassis, lang));
 
 const moduleIcons: Record<ModuleId, string> = {
   "bus-devices": "M5 7h14v10H5z M8 7V4m8 3V4M8 20v-3m8 3v-3M2 10h3m-3 4h3m14-4h3m-3 4h3",
@@ -31,6 +34,24 @@ const moduleIcons: Record<ModuleId, string> = {
         <div class="hero-actions">
           <a class="button primary" href="#modules">{t.heroPrimary}</a>
           <a class="button ghost" href={wikiLinks[lang]} target="_blank" rel="noreferrer">{t.heroSecondary}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chassis-feature" aria-labelledby="chassis-title">
+      <div class="chassis-inner">
+        <div class="chassis-copy">
+          <p class="chassis-kicker">{t.chassisFeature.intro}</p>
+          <h2 id="chassis-title">Lyo-D42</h2>
+          <p class="chassis-type">{t.chassisFeature.type}</p>
+          <p class="chassis-description">{t.chassisFeature.description}</p>
+          <div class="chassis-actions">
+            <a class="button chassis-link" href={chassisUrl}>{t.chassisFeature.details} <span aria-hidden="true">→</span></a>
+            <a class="demo-link" href={chassisUrl + "#ai-control"}>{t.chassisFeature.demo}</a>
+          </div>
+        </div>
+        <div class="chassis-photo">
+          <img src={withBase(chassis.image)} alt={t.chassisFeature.alt} width="1280" height="960" decoding="async" />
         </div>
       </div>
     </section>
@@ -122,3 +143,57 @@ const moduleIcons: Record<ModuleId, string> = {
     </section>
   </main>
 </BaseLayout>
+
+<style>
+  .chassis-feature {
+    background: #fff;
+    padding: clamp(32px, 4vw, 64px) clamp(18px, 6vw, 96px);
+  }
+  .chassis-inner {
+    max-width: 1320px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+    gap: clamp(32px, 6vw, 92px);
+    align-items: center;
+  }
+  .chassis-kicker {
+    margin: 0 0 16px;
+    color: #5841ac;
+    font-size: .875rem;
+    font-weight: 700;
+  }
+  .chassis-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 2rem;
+    height: 2px;
+    margin-right: .75rem;
+    vertical-align: middle;
+    background: currentColor;
+  }
+  #chassis-title {
+    margin: 0;
+    font-size: clamp(3.5rem, 6.4vw, 6.5rem);
+    line-height: 1;
+    letter-spacing: -.055em;
+  }
+  .chassis-type { margin: 12px 0 0; font-size: clamp(1.25rem, 2vw, 1.85rem); font-weight: 650; line-height: 1.25; }
+  .chassis-description { max-width: 44ch; margin: 16px 0 0; color: var(--muted); line-height: 1.75; }
+  .chassis-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; }
+  .chassis-link { gap: 16px; background: var(--ink); color: #fff; }
+  .chassis-link:hover { background: #423384; }
+  .demo-link { padding-block: 12px; text-decoration: underline; text-underline-offset: 4px; font-weight: 600; }
+  .chassis-photo {
+    display: grid;
+    place-items: center;
+    background: radial-gradient(ellipse at center, #fff 32%, #f2f4f7);
+    border: 1px solid #e7e9ee;
+    border-radius: var(--radius);
+  }
+  .chassis-photo img { width: 100%; max-height: 410px; object-fit: contain; mix-blend-mode: multiply; }
+  @media (max-width: 720px) {
+    .chassis-inner { grid-template-columns: 1fr; gap: 22px; }
+    .chassis-photo img { max-height: 280px; }
+  }
+</style>

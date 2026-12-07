@@ -30,6 +30,14 @@ export const copy = {
       "从总线设备、驱动模组到机器人整机，灵影用标准化硬件和开放资料，帮助机器人团队高效开发。",
     heroPrimary: "探索产品体系",
     heroSecondary: "打开灵影 Wiki",
+    chassisFeature: {
+      intro: "灵影首款机器人整机",
+      type: "差速转向移动开发平台",
+      description: "用手机连上底盘热点就能试车。在顶部导轨装上摄像头和随车电脑，还可以用本地视觉模型看路、控制底盘。",
+      details: "查看整机详情",
+      demo: "查看本地 AI 控制例程",
+      alt: "Lyo-D42 实机，顶部有两条安装导轨，前面板配有显示屏和射灯"
+    },
     modulesTitle: "产品体系",
     featuredTitle: "产品列表",
     details: "查看详情",
@@ -95,6 +103,14 @@ export const copy = {
       "From bus devices and drive modules to complete robot platforms, Lygion helps robotics teams build faster with standardized hardware and open resources.",
     heroPrimary: "Explore portfolio",
     heroSecondary: "Open Wiki",
+    chassisFeature: {
+      intro: "Lygion’s first complete robot",
+      type: "Differential-drive development platform",
+      description: "Connect your phone to the chassis hotspot for a test drive. Mount a camera and computer on the top rails to let a local vision model see the path and steer.",
+      details: "Explore the Lyo-D42",
+      demo: "See the local AI example",
+      alt: "Lyo-D42 chassis with twin mounting rails, a front display and a spotlight"
+    },
     modulesTitle: "Product System",
     featuredTitle: "Products",
     details: "View details",

@@ -1,23 +1,25 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+  <link rel="icon" type="image/png" href="../../favicon.png">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lyo-D42 移动开发平台 | LYGION</title>
-  <meta name="description" content="Lyo-D42 是一款双轮差速底盘。开机自建热点，通过手机连接即可使用 Web App 进行测试。提供详细的开发文档和例程，帮助用户快速上手。配备标准20系铝型材导轨，用户可以把机器人上位机电脑、摄像头、外壳或其它传感器安装在顶部导轨上，通过 USB 或 CAN 发送指令来控制底盘和获取反馈。">
+  <title>Lyo-D42 差速转向移动开发平台 | LYGION</title>
+  <meta name="description" content="Lyo-D42 差速转向移动开发平台配有两条 20 系导轨。手机连接底盘热点即可试车，也可通过 USB 或 CAN 编程控制底盘，通过 TTL 或 RS485 扩展外设。">
   <meta name="keywords" content="Lyo-D42,移动开发平台,差速底盘,机器人上位机,USB CDC,CAN,实时视频远程遥控">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="drawing-viewer.js"></script>
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "Lyo-D42 移动开发平台",
+    "name": "Lyo-D42 差速转向移动开发平台",
     "model": "Lyo-D42",
     "brand": {
         "@type": "Brand",
         "name": "LYGION"
     },
-    "description": "Lyo-D42 是一款双轮差速底盘。开机自建热点，通过手机连接即可使用 Web App 进行测试。提供详细的开发文档和例程，帮助用户快速上手。配备标准20系铝型材导轨和多种常用的通信接口，用户可以把机器人上位机电脑、摄像头、外壳或其它传感器安装在顶部导轨上，通过 USB 或 CAN 发送指令来控制底盘和获取反馈。"
+    "description": "Lyo-D42 差速转向移动开发平台配有两条 20 系导轨。手机连接底盘热点即可试车，也可通过 USB 或 CAN 编程控制底盘，通过 TTL 或 RS485 扩展外设。"
 }
   </script>
 </head>
@@ -37,19 +39,51 @@
   <main id="main">
     <section class="hero"><div class="wrap hero-grid">
       <div>
-        <h1><span class="model">Lyo-D42</span><span class="kind">移动开发平台</span></h1>
-        <p>Lyo-D42 是一款双轮差速底盘。开机自建热点，通过手机连接即可使用 Web App 进行测试。提供详细的开发文档和例程，帮助用户快速上手。配备标准20系铝型材导轨和多种常用的通信接口，用户可以把机器人上位机电脑、摄像头、外壳或其它传感器安装在顶部导轨上，通过 USB 或 CAN 发送指令来控制底盘和获取反馈。</p>
-        <p class="sound-note">步进电机运行时会发出声音，底盘不适用于需要静音的场景。</p>
+        <h1><span class="model">Lyo-D42</span><span class="kind">差速转向移动开发平台</span></h1>
+        <p>手机连接热点即可测试，把电脑和摄像头安装到导轨上，就能用自己的程序控制底盘。</p>
+
         <div class="actions">
           <a class="button primary" href="https://wiki.lygion.ai/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">打开产品 Wiki</a>
-          <a class="button" href="#vision">看视觉遥控案例</a>
+          <a class="button" href="#demo">看实机演示</a>
         </div>
       </div>
-      <figure>
-        <img src="assets/chassis.webp" width="800" height="800" alt="Lyo-D42 整机斜前视图，机身顶部有两条平行导轨" fetchpriority="high" decoding="async">
-        <figcaption>Lyo-D42 底盘本体</figcaption>
+      <figure data-photo="hero-floor">
+        <img src="assets/chassis.webp" width="1280" height="960" alt="Lyo-D42 整机斜前视图，机身顶部有两条平行导轨" fetchpriority="high" decoding="async">
+        <figcaption>Lyo-D42 移动底盘</figcaption>
       </figure>
-    </div></section>
+    </div>
+      <div class="wrap overview">
+        <article>
+          <figure class="hotspot-preview"><svg class="wifi-signal" viewBox="0 0 100 54" aria-hidden="true" focusable="false">
+                <path d="M42 9a30 30 0 0 0-40 0m34 8a21 21 0 0 0-28 0m21 8a11 11 0 0 0-14 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="22" cy="33" r="3.5" fill="currentColor"/>
+                <path d="M32 34h56" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 6"/>
+                <circle cx="94" cy="34" r="3.5" fill="currentColor"/>
+              </svg>
+              <span class="phone-shell"><img src="assets/phone-driving-screen.webp" width="840" height="1821" alt="手机连接底盘的 Wi-Fi 热点，驾驶页显示摇杆和速度设置" loading="lazy" decoding="async"></span></figure>
+          <h3>手机连接热点就能试车</h3>
+          <p>开机后，手机连接底盘自建的热点。打开浏览器就能测试底盘移动、读取底盘状态反馈。</p>
+        </article>
+        <article>
+          <figure class="rail-photo">
+            <img src="assets/mounting-rails.webp" width="960" height="720" alt="量产底盘俯视图，绿色轮廓标出左右两条 20 系铝型材导轨" loading="lazy" decoding="async">
+            <span class="rail-label" aria-hidden="true">20 系导轨</span>
+          </figure>
+          <h3>两条导轨扩展上装</h3>
+          <p>标准 20 系铝型材导轨用于扩展上装模块、电脑和传感器。底盘采用挤压型材 + CNC 全金属框架，强度可靠支持大负载。</p>
+        </article>
+        <article>
+          <figure><img src="assets/bus-peripherals.webp" width="1120" height="840" alt="总线外设通过线束连接到底盘顶部接口" loading="lazy" decoding="async"></figure>
+          <h3>多种常用通信、供电接口</h3>
+          <p>上位机通过 USB 或 CAN 控制底盘，顶部 TTL 和 RS485 口可扩展其它总线设备。</p>
+        </article>
+        <article>
+          <figure><img src="assets/developer-resources.webp" width="900" height="600" alt="Docs, Wiki, Example, SDK, AGENTS.md" loading="lazy" decoding="async"></figure>
+          <h3>开源例程助力二次开发</h3>
+          <p>开箱测试，运行例程，再用 SDK 写自己的程序。项目附有 AGENTS.md，方便用户在 AI 工具的协助下进行二次开发。</p>
+        </article>
+      </div>
+    </section>
     <div class="strip"><dl class="wrap metrics">
         <div><dt>上位机通信（任选其一）</dt><dd>USB CDC / CAN</dd></div>
         <div><dt>标准20系导轨中心距</dt><dd>130 mm</dd></div>
@@ -58,131 +92,191 @@
     <section class="block"><div class="wrap">
       <h2>怎样控制底盘和外设</h2>
       <div class="ways">
-        <article><h3>用手机试车</h3>
-          <p>手机连上底盘热点，浏览器打开驾驶页。短推摇杆即可控制底盘动作。</p>
+        <article><figure><img src="assets/phone-web-control.webp" width="900" height="675" alt="底盘旁的手机已打开 Web App" loading="lazy" decoding="async"></figure><h3>手机 Web 控制</h3><p>无需编程。手机连接底盘开机时建立的热点，用浏览器打开驾驶页，轻推摇杆即可试车。</p>
           <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/quickstart/" target="_blank" rel="noopener noreferrer">手机试车指南</a>
         </article>
-        <article><h3>用电脑写控制程序</h3>
-          <p>将数据线插入底盘标有 USB 的 Type-C 口，用 Python 例程即可控制底盘和读取状态信息（开源全部例程和SDK，用户也可以使用其它语言来控制底盘运动）。支持标准 CAN 2.0 通信，带 CAN 接口的上位机也可以用 SocketCAN 连接来控制底盘。</p>
+        <article><figure><img src="assets/host-usb-can.webp" width="800" height="600" alt="两台安装了摄像头和随车电脑的底盘，展示 USB 和 CAN 接线配置" loading="lazy" decoding="async"></figure><h3>电脑 USB / CAN 控制</h3><p>数据线插入标有 USB 的 Type-C 口，运行开源 Python 例程即可控制底盘、读取状态。例程和 SDK 均已开源，也可用其他语言控制。带 CAN 接口的 Linux 上位机可通过 SocketCAN 连接。</p>
           <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/host/" target="_blank" rel="noopener noreferrer">下载 SDK 与例程</a>
         </article>
-        <article><h3>接入总线外设</h3>
-          <p>顶部 TTL 口和 RS485 口可接灵影 TTL 总线设备、飞特 STS 或 HLS 总线舵机。总线外设与驱动轮共用总线，接线前要核对供电范围，并给设备分配不同的 ID。</p>
+        <article><figure><img src="assets/ttl-module.webp" width="960" height="720" alt="安装在底盘上的总线机械臂与夹爪示意图" loading="lazy" decoding="async"></figure><h3>TTL / RS485 外设调试</h3><p>可接入灵影总线设备或飞特 STS / HLS / SMS 总线舵机。新接入的总线设备与底盘驱动轮共用总线，简化机器人架构，方便用户开发各类底盘上装。</p>
           <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">查看接口定义</a>
         </article>
       </div>
     </div></section>
-    <section id="integration" class="block mount"><div class="wrap split">
-      <figure>
-        <img src="assets/top.webp" width="800" height="800" alt="底盘顶部接口特写，标出 TTL、RS485、CAN、UART 和 USB" loading="lazy" decoding="async">
-        <figcaption>USB 口用于连接上位机，UART 口用于下载固件。</figcaption>
-      </figure>
-      <div><h2>在导轨上装一台随车电脑</h2>
-        <p>顶部两条 20 系铝型材导轨的中心距为 130 mm。用 M4 螺钉配船型螺母或 T 形螺母固定底盘上装，也可以用角码搭起铝型材支架用来安装随车电脑、摄像头或其它传感器。我们提供结构二次开发文档，帮助用户设计自己的上装方案。</p>
-        <p>使用底盘电池时，顶部电源触点直接输出 15–21 V。输入范围覆盖这段电压的上装可以直接取电，需要稳压的设备可接匹配的降压模块。</p>
-        <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">核对电池与供电接线</a>
+    <section id="applications" class="block applications"><div class="wrap"><h2>产品应用</h2><div class="ways">
+        <article>
+          <figure><img src="assets/mobile-camera.webp" width="1120" height="630" alt="装有摄像头支架和屏幕的底盘，前方射灯已点亮" loading="lazy" decoding="async"></figure>
+          <h3>移动巡检应用</h3>
+          <p>把 USB 摄像头和上位机装在导轨支架上，用浏览器看实时画面，遥控底盘移动巡检。</p>
+        </article>
+        <article>
+          <figure><a class="example-preview" href="assets/ai-laptop.webp" data-preview="放大 AI 控制实验图" aria-label="放大 AI 控制实验图"><img src="assets/ai-laptop.webp" width="1672" height="941" alt="笔记本通过 Ollama 运行 qwen3.5:4b，箭头指向模型控制的底盘" loading="lazy" decoding="async"></a></figure>
+          <h3>AI 控制实验</h3>
+          <p>笔记本用 Ollama 运行视觉模型。用自然语言下达指令，模型查看当前车载摄像头的画面并控制底盘动作。</p>
+        </article>
+        <article>
+          <figure><img src="assets/mobile-gripper.webp" width="1120" height="700" alt="移动夹取方案的 CAD 视图，机械臂和夹爪装在底盘顶部" loading="lazy" decoding="async"></figure>
+          <h3>移动夹取应用</h3>
+          <p>图中是 SO-102 机械臂与夹爪的安装示意。可按底盘顶部图纸设计安装板，再将机械臂固定到导轨上。</p>
+        </article>
+        <article>
+          <figure><img src="assets/indoor-transport.webp" width="1120" height="630" alt="底盘在室内地面上承载装有配重的周转箱" loading="lazy" decoding="async"></figure>
+          <h3>室内搬运</h3>
+          <p>底盘在平整地面上运送周转箱。箱内装有配重块，演示负载为 15 kg。</p>
+        </article>
+      </div></div>
+    </section>
+    <section id="integration" class="block mount"><div class="wrap">
+      <h2>在导轨上扩展安装</h2>
+      <div class="mount-guide">
+        <figure class="installed">
+          <img src="assets/dev-install.webp" width="550" height="800" loading="lazy" alt="显示屏和摄像头固定在底盘导轨的型材支架上">
+          <figcaption>图中树莓派、摄像头和支架为示例配置，随箱物品见<a href="#box">包装清单</a>。</figcaption>
+        </figure>
+        <figure class="mount-plan" id="dimensions">
+          <a href="assets/dimensions.webp"><img src="assets/dimensions.webp" width="1185" height="1131" loading="lazy" alt="底盘俯视图。外廓约长 207 mm、宽 197.6 mm，导轨中心距 130 mm。顶部接口位于两轨之间，电池向后抽出。"></a>
+          <figcaption>顶部安装尺寸 · 可点击图片放大</figcaption>
+        </figure>
+        <div class="mount-details">
+          <dl>
+            <div><dt>怎么固定</dt><dd>两条 20 系导轨中心距 130 mm。用 M4 螺钉配船型或 T 形螺母固定安装板或支架。</dd></div>
+            <div><dt>能带多重</dt><dd>平整硬地上的行驶负载参考值为 15 kg。底盘静止时，承载可达 50 kg。</dd></div>
+            <div><dt>上装设备如何取电</dt><dd>用底盘电池供电时，顶部触点输出 15–21 V（具体取决于当前电池的电量）。上装需要固定输入电压的设备需要接匹配的降压模块。</dd></div>
+          </dl>
+          <div class="drawing-links">
+            <a href="assets/lyo-d42.pdf" download>下载 PDF 尺寸图</a>
+            <a href="assets/lyo-d42.dxf" download>下载 DXF 图纸</a>
+            <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">查看供电接线</a>
+          </div>
+        </div>
       </div>
     </div></section>
-    <section id="remote-power" class="block "><div class="wrap editorial">
+    <section id="top-interfaces" class="block"><div class="wrap split">
+      <div>
+        <h2>平整顶面，方便上装内部走线</h2>
+        <p>两条导轨之间是下沉式接口区，接口都低于顶面。设计上装时，安装板或外壳可以沿着平整的顶面布置，外形更简洁。</p>
+        <p>顶部集中布置了两路 TTL、一路 RS485、CAN 2+2，以及用于通信的 USB-CDC 和用于刷写固件的 UART 接口。安装板在接口上方预留过线孔和插头空间，电源线和数据线就能从底盘直接进入上装，走线可隐藏在上装外壳内部。</p>
+      </div>
+      <figure>
+        <a href="assets/top.webp" data-preview="顶部扩展接口" aria-label="放大顶部扩展接口图"><img src="assets/top.webp" width="800" height="800" loading="lazy" decoding="async" alt="两条导轨之间的下沉式接口区，下方放大图标出 TTL、RS485、CAN、UART 和 USB-CDC"></a>
+      </figure>
+    </div></section>
+    <section id="battery" class="block"><div class="wrap split">
+      <div><h2>易于更换电池</h2>
+        <p>关机后按住电池释放按钮，沿滑轨向后抽出电池。把备用电池顺着滑轨推入，确认卡紧，再开机。全过程不需要拆装任何螺丝。</p>
+        <p>电池仓适配得伟（DEWALT）滑轨式 5S 锂电池，工作电压为 15–21 V。可选单层 5 芯薄款（5S1P，如 DCB203）或双层 10 芯标准款（5S2P，如 DCB205）。支持并推荐用户选择第三方电池。</p>
+      </div>
+      <div class="battery-packs">
+        <figure><img src="assets/back_5s1p.webp" width="720" height="540" alt="5S1P · 单层薄款 · 装入底盘后的背面" loading="lazy" decoding="async"><figcaption>5S1P · 单层薄款</figcaption></figure>
+        <figure><img src="assets/back_5s2p.webp" width="720" height="540" alt="5S2P · 双层标准款 · 装入底盘后的背面" loading="lazy" decoding="async"><figcaption>5S2P · 双层标准款</figcaption></figure>
+      </div>
+    </div></section>
+    <section id="remote-power" class="block "><div class="wrap split">
       <div><h2>外部电源控制底盘开关机</h2>
-        <p>底盘顶部的供电接口也可以为底盘进行供电。先取下底盘电池，再将可远程开关的 9–26 V 直流电源接到顶部电源触点。电源接通后，底盘会自动开机，无需按键。顶部接口的电源关闭，底盘随即断电。</p>
-        <p>底盘顶部接口的 CAN 2+2、TTL 和 RS485 共用一路电源。建议从 CAN 2+2 的 XT30 电源触点接入，它能承载更大的电流。接在同一路电源上的外设也要支持所选电压。</p>
+        <p>取下底盘电池，将 9–26 V 直流电源正负极接到顶部对应的电源触点，电源接通后，底盘会自动开机，无需手动按开关键。</p>
+        <p>底盘顶部接口的 CAN 2+2、TTL 和 RS485 共用一路电源。建议从 CAN 2+2 的 XT30 电源触点接入，因为它能承载更大的电流。</p>
         <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/hardware/#external-power" target="_blank" rel="noopener noreferrer">查看外部供电接线</a>
       </div>
+      <figure><img src="assets/external-power.webp" width="1120" height="840" alt="外部电池从底盘顶部电源触点供电" loading="lazy" decoding="async"></figure>
     </div></section>
-    <section id="vision" class="block case"><div class="wrap split">
-      <div><h2>通过摄像头实时画面控制底盘的完整例程</h2>
-        <p>开源例程 teleop_example 用树莓派 5 连接 USB 摄像头，也可以换成其它能运行 Python 脚本的电脑。上位机通过 WebRTC 把实时画面传到浏览器，通过 USB CDC 或 CAN 控制底盘。在同一局域网里，用电脑或手机打开浏览器就能边看边开。</p>
-        <p>案例中的树莓派 5 通过 CAN 扩展板连接底盘。想先在台式机或笔记本电脑上试通流程，也可以用电脑接摄像头，再用一根 USB 数据线连接底盘。</p>
-        <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/teleop-example/" target="_blank" rel="noopener noreferrer">上位机实时视觉控制完整案例</a>
+    <section id="demo" class="block case"><div class="wrap">
+      <div class="split demo-intro">
+        <div>
+          <h2>将机器人接入本地 AI</h2>
+          <p>车上的 USB 摄像头接入树莓派 5（或其它单板计算机）。我们提供开源上位机例程 <code>teleop_example</code>，通过 WebRTC 传出实时画面，上位机通过 CAN 或 USB 控制底盘。你可以看着实时画面手动控制底盘，也可以让电脑上支持视觉的 AI 模型自动控制底盘。</p>
+        </div>
+        <figure data-media="demo-video">
+          <img src="assets/teleop.webp" width="800" height="800" loading="lazy" alt="实车背面，标出了 USB 摄像头、树莓派 5、CAN HAT 和通向底盘的线束">
+          <figcaption>图中树莓派、摄像头和支架为示例配置，随箱物品见<a href="#box">包装清单</a>。</figcaption>
+        </figure>
       </div>
-      <figure>
-        <img src="assets/teleop.webp" width="800" height="800" alt="视觉遥控实装，标注树莓派 5、USB 摄像头、显示屏、CAN 扩展板及线束" loading="lazy" decoding="async">
-        <figcaption>CAN 接线案例，摄像头和屏幕装在型材支架上。</figcaption>
-      </figure>
-    </div></section>
-    <section id="ai-control" class="block "><div class="wrap split">
-      <div><h2>让本地 AI 查看摄像头画面、控制底盘</h2>
-        <p>同一个视觉遥控例程既能让人用摇杆开车，也能把摄像头画面和底盘控制交给其它程序读取和执行。比如，让本地模型看一眼前方，选择前进一小段、转弯或原地等待。</p>
-        <p>在电脑上用 Ollama 运行支持视觉的本地模型，让本地模型根据机器人前方的图像信息做出决策。自定义程序也可以直接调用取图、读状态、定距移动、转向和停车接口。</p>
-        <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer">运行本地 AI 控制例程</a>
+      <div class="demo-modes">
+        <article id="vision">
+          <figure><img src="assets/browser-teleop.webp" width="1120" height="630" alt="笔记本显示摄像头实时画面，旁边是安装摄像头的底盘" loading="lazy" decoding="async"></figure>
+          <h3>基础例程 · 在浏览器里看画面、手动控制底盘</h3>
+          <p>电脑或手机连入同一局域网，打开驾驶页，边看车前画面边用摇杆转向。该 Web 应用运行在树莓派或其它随车单板电脑上。</p>
+          <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/teleop-example/" target="_blank" rel="noopener noreferrer">运行视频遥控例程</a>
+        </article>
+        <article id="ai-control">
+          <figure><a class="example-preview" href="assets/ai-terminal.webp" data-preview="放大终端示例" aria-label="放大终端示例"><img src="assets/ai-terminal.webp" width="1536" height="1024" alt="终端中输入自然语言指令，让模型判断能否前进 5 厘米。模型查看画面后输出 Selected action: forward" loading="lazy" decoding="async"></a></figure>
+          <h3>进阶例程 · 让本地 AI 模型接管控制</h3>
+          <p>在电脑上用 Ollama 运行支持视觉的 AI 模型。用自然语言给出任务，模型读取摄像头画面，自动控制底盘。</p>
+          <p>你也可以写自己的程序获取当前摄像头画面、读状态和控制底盘。</p>
+          <a href="https://lygionorganization.github.io/lygion-wiki/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer">运行本地 AI 例程</a>
+        </article>
       </div>
-      <ol class="signal-flow"><li>摄像头拍一帧</li><li>本地模型选动作</li><li>开启执行后，底盘动作</li></ol>
     </div></section>
     <section id="frame" class="block mount"><div class="wrap split">
-      <div><h2>铝合金金属框架，用料扎实</h2>
-        <p>两条 1020 铝型材导轨刚性连接在加厚的铝型材壳体上。壳体内侧有竖向加强筋，全向轮用加粗金属支架固定，步进电机则装在 CNC 加工的金属支架上，驱动轮内部集成用于承重的轴承配合全铝轮毂。整套金属框架可承载 10 kg 上装。</p>
+      <div><h2>铝合金框架，承载 15 kg 上装</h2>
+        <p>两条 1020 铝型材导轨固定在加厚的铝型材壳体上，壳体内侧设有竖向加强筋。加粗的金属支架连接全向轮，CNC 金属支架固定步进电机。驱动轮采用全铝轮毂，内部轴承承重。硬质平整地面上的行驶负载可达 15 kg。</p>
+        <p>底盘按工业产品工艺生产。金属表面可能有轻微瑕疵，不影响底盘功能。</p>
       </div>
-      <figure><img src="assets/frame.webp" width="1200" height="900" alt="待补图片" loading="lazy" decoding="async"><figcaption>去上盖视图｜壳体加强筋、导轨连接处、全向轮与电机支架 · 1200 × 900 px</figcaption></figure>
+      <figure><img src="assets/frame.webp" width="1120" height="840" alt="拆下上盖后的铝合金壳体与内部支架" loading="lazy" decoding="async"></figure>
     </div></section>
     <section id="drive" class="block "><div class="wrap split">
-      <div><h2>高低速都能匀速行驶，支持定距定角控制</h2>
-        <p>给底盘一个距离或角度，就能让它前进一段或原地转向。两个驱动轮各用一台步进电机，灵影自研的 TTL Stepper Driver (A) 通过 TTL 总线接收指令，将电机每圈转动细分为 3200 步。3.71∶1 减速器进一步减小车轮每步的转角，同时提高输出扭矩。</p>
-        <p>底盘按设定的加速度平稳提速，到达目标速度后保持匀速，即使慢行也能平顺转动。驱动器自行完成高频插值不占用下位机运算资源，为 ESP32-S3 留出更多性能。</p>
+      <div><h2>高低速匀速行驶，线性加速度</h2>
+        <p>给定距离或角度，底盘即可直行一段或原地转向。左右驱动轮各由一台步进电机驱动。灵影自研的 TTL Stepper Driver (A) 经 TTL 总线接收指令，将电机每圈细分为 3200 步。3.71∶1 减速器进一步减小车轮每步的转角，同时提高输出扭矩。</p>
+        <p>底盘按设定的加速度平稳提速，到达目标速度后保持匀速，即使慢行也能平顺转动。高频插值由电机驱动板完成，为 ESP32-S3 节省计算资源方便用户扩展其它功能。</p>
         <p><small>步进电机运行时会发出声音，底盘不适用于需要静音的场景。</small></p>
       </div>
-      <figure><img src="assets/drive.webp" width="1200" height="900" alt="待补图片" loading="lazy" decoding="async"><figcaption>拆壳视图｜驱动轮、步进电机、减速器与 TTL 驱动器 · 1200 × 900 px</figcaption></figure>
+      <figure><img src="assets/drive.webp" width="1120" height="630" alt="拆壳后的步进电机、驱动轮组件与驱动板" loading="lazy" decoding="async"></figure>
     </div></section>
-    <section id="onboard" class="block mount"><div class="wrap"><h2>底盘集成多种实用资源</h2><div class="resources parts"><article><figure><img src="assets/oled.webp" width="800" height="600" alt="待补图片" loading="lazy" decoding="async"><figcaption>0.91 英寸 OLED · 800 × 600 px</figcaption></figure><h3>0.91 英寸 OLED</h3><p>显示底盘 CAN ID、AP 名称、STA IP 地址。</p></article><article><figure><img src="assets/spotlight.webp" width="800" height="600" alt="待补图片" loading="lazy" decoding="async"><figcaption>LED 射灯 · 800 × 600 px</figcaption></figure><h3>LED 射灯</h3><p>光线不足时打开射灯，也可用现成接口调节亮度。</p></article><article><figure><img src="assets/antenna.webp" width="800" height="600" alt="待补图片" loading="lazy" decoding="async"><figcaption>Wi-Fi 天线 · 800 × 600 px</figcaption></figure><h3>Wi-Fi 天线</h3><p>穿板安装的天线避免金属外壳干扰，用于底盘的无线通信。</p></article><article><figure><img src="assets/imu.webp" width="800" height="600" alt="待补图片" loading="lazy" decoding="async"><figcaption>板载 IMU · 800 × 600 px</figcaption></figure><h3>板载 IMU</h3><p>可实时获取底盘当前的姿态。</p></article></div></div></section>
+    <section id="onboard" class="block mount"><div class="wrap"><h2>底盘集成多种实用资源</h2><div class="resources parts"><article><figure><img src="assets/oled.webp" width="800" height="600" alt="前面板 OLED 显示的 CAN 和 Wi-Fi 状态" loading="lazy" decoding="async"></figure><h3>0.91 英寸 OLED</h3><p>显示底盘 CAN ID、AP 名称、STA IP 地址。</p></article><article><figure><img src="assets/spotlight.webp" width="800" height="600" alt="底盘前方的 LED 射灯亮起，照亮地面" loading="lazy" decoding="async"></figure><h3>LED 射灯</h3><p>用于在光线不足时提供照明，可用现成接口调节亮度。</p></article><article><figure><img src="assets/antenna.webp" width="800" height="600" alt="电池仓旁的穿板式 Wi-Fi 天线" loading="lazy" decoding="async"></figure><h3>Wi-Fi 天线</h3><p>穿板安装的天线避免金属外壳干扰，用于底盘的无线通信。</p></article><article><figure class="phone-preview"><a href="assets/imu.webp" data-preview="放大 IMU 姿态反馈" aria-label="放大 IMU 姿态反馈"><span class="phone-shell"><img src="assets/imu.webp" width="840" height="1821" alt="手机姿态反馈页显示底盘模型、横滚角和俯仰角" loading="lazy" decoding="async"></span></a></figure><h3>板载 IMU</h3><p>可实时获取底盘当前的姿态，以 JSON 格式反馈给上位机。</p></article></div></div></section>
     <section id="control-interfaces" class="block "><div class="wrap split">
       <div><h2>从一条指令开始写自己的程序</h2>
         <p>固件、上位机 SDK 和例程均已开源，并配有详细的使用文档和指令集介绍。</p>
-        <p>上位机使用 USB 接口向底盘发送人类可读的 JSON 格式指令，就能查询底盘状态、控制运动、调节射灯、OLED 显示文字、配置 Wi-Fi 和 ESP-NOW，或读回轮速、电压和 IMU 数据。</p>
+        <p>上位机使用 USB 接口向底盘发送人类可读的 JSON 格式指令，方便用户调试，可用来查询底盘状态、控制运动、调节射灯、OLED 显示文字、配置 Wi-Fi 和 ESP-NOW，或读回轮速、电压和 IMU 数据。</p>
         <p>上位机使用 CAN 接口与底盘通信时，可以用标准 CAN 帧完成常用的运动、停车、射灯和反馈操作。</p>
         <a class="more" href="https://github.com/LygionOrganization/lyo-d42" target="_blank" rel="noopener noreferrer">查看项目源码</a>　<a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/json-reference/" target="_blank" rel="noopener noreferrer">查 JSON 指令</a>　<a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/can-reference/" target="_blank" rel="noopener noreferrer">查 CAN 帧</a>
       </div>
       <div class="command-panel"><h3>通过 USB CDC 查询底盘状态</h3><pre><code>{"T":808}</code></pre><p>返回两侧驱动轮的反馈和底盘当前状态。</p></div>
     </div></section>
-    <section id="bus" class="block "><div class="wrap editorial">
+    <section id="bus" class="block "><div class="wrap split">
       <div><h2>扩展更多总线设备</h2>
-        <p>TTL 或 RS485 总线可扩展灵影总线设备、飞特总线舵机等外设。按设备的接口类型和供电范围接线。两只驱动轮已占用 ID 42（左侧轮）和 ID 41（右侧轮），给新设备分配一个未使用的 ID。</p>
-        <p>接好后，打开底盘 Web App 即可调试。根据设备支持的功能，可以改 ID、设置运行模式或读取反馈。调通后，把相应的 JSON 指令写进上位机程序，就可以让外设和底盘配合工作。</p>
+        <p>TTL 或 RS485 总线可扩展灵影总线设备、飞特总线舵机等外设（不同设备的输入电压也不同，可能需要额外的降压模块）。底盘两只驱动轮已占用 ID 42（前进方向左侧轮）和 ID 41（前进方向右侧轮），同一总线上不可以有重复 ID。</p>
+        <p>接好后，打开底盘 Web App 即可调试各类总线设备。根据设备支持的功能，可以改 ID、设置运行模式或读取反馈。调通后，把相应的 JSON 指令写进上位机程序，就可以让外设和底盘配合工作。</p>
         <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/json-examples/#peripherals" target="_blank" rel="noopener noreferrer">查看外设控制例程</a>
       </div>
+      <figure><img src="assets/bus-peripherals.webp" width="1120" height="840" alt="底盘连接步进电机执行器、RTB12V 和总线舵机" loading="lazy" decoding="async"></figure>
     </div></section>
     <section id="firmware" class="block mount"><div class="wrap split">
       <div><h2>用一根 USB 线更新固件</h2>
-        <p>原厂固件已开源。对于高阶用户的底盘固件二次开发需求，用 USB 数据线插到底盘标有 UART 的 Type-C 口即可更新固件。内置的自动下载电路会让底盘进入下载模式，全程无需其它按键操作。</p>
+        <p>原厂固件已开源。用户如果想对底盘固件进行二次开发，用 USB 数据线插到底盘标有 UART 的 Type-C 口即可更新固件。内置的自动下载电路会让底盘进入下载模式，全程无需其它按键操作。</p>
         <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/development/" target="_blank" rel="noopener noreferrer">下载原厂固件和刷写工具</a>
       </div>
-      <figure><img src="assets/uart-upload.webp" width="1200" height="900" alt="待补图片" loading="lazy" decoding="async"><figcaption>USB 数据线连接电脑与底盘 UART 口 · 1200 × 900 px</figcaption></figure>
-    </div></section>
-    <section id="dimensions" class="block mount"><div class="wrap split">
-      <div><h2>底盘尺寸与安装位置</h2>
-        <p>外壳约长 207 mm、宽 197.6 mm、高 86.5 mm，两条标准20系铝型材导轨中心距 130 mm。可通过铝型材导轨 + 船型螺母安装上装。</p>
-        <a class="more" href="https://wiki.lygion.ai/reference/robots/lyo-d42/mechanical/" target="_blank" rel="noopener noreferrer">下载 PDF 和 DXF 尺寸图</a>
-      </div>
-      <figure class="drawing"><a href="assets/dimensions.webp"><img src="assets/dimensions.webp" alt="底盘尺寸图，标有外壳边界、导轨间距和离地间隙" width="862" height="1137" loading="lazy"></a><figcaption>点图查看原尺寸</figcaption></figure>
+      <figure><img src="assets/uart-upload.webp" width="1120" height="630" alt="电脑与底盘通过 USB 数据线相连，笔记本上打开了固件开发环境" loading="lazy" decoding="async"><figcaption>将电脑的 USB 数据线接到标有 UART 的 Type-C 口，即可更新固件。</figcaption></figure>
     </div></section>
     <section id="specs" class="block"><div class="wrap specs-layout">
       <h2>底盘参数</h2>
       <dl class="specs">
         <div><dt>外壳尺寸（长 × 宽 × 高）</dt><dd>约 207 × 197.6 × 86.5 mm</dd></div>
-        <div><dt>底盘负载</dt><dd>10 kg</dd></div>
-        <div><dt>直线速度（固件设定）</dt><dd>0.001–0.50 m/s。网页 UI 速度设置、定距和定角的速度下限为 0.005 m/s。</dd></div>
+        <div><dt>静态承载</dt><dd>可达 50 kg（底盘静止）</dd></div>
+        <div><dt>行驶负载</dt><dd>15 kg（平整硬地参考值）。坡度、地面材质和平整度都会影响可用负载，例如软地毯受压下陷，滚动阻力随之增大。</dd></div>
+        <div><dt>速度范围</dt><dd>0.001–0.50 m/s。</dd></div>
         <div><dt>底盘重量</dt><dd>约 2.65 kg，不含电池</dd></div>
         <div><dt>驱动电机与减速器</dt><dd> 42-40 二相四线步进电机，减速器 3.71∶1</dd></div>
         <div><dt>驱动轮直径 / 轮距</dt><dd>69 mm / 159 mm</dd></div>
         <div><dt>离地间隙</dt><dd>约 10.0–10.5 mm</dd></div>
         <div><dt>主控 / 惯性传感器</dt><dd>ESP32-S3 / QMI8658A 六轴 IMU</dd></div>
-        <div><dt>顶部接口</dt><dd>TTL(5264-3P) × 2、RS485(XH2.54-4P)、CAN 2+2、Type-C USB（通信）、Type-C UART（升级固件）</dd></div>
+        <div><dt>顶部接口</dt><dd>TTL(5264-3P) × 2、RS485(XH2.54-4P)、CAN 2+2、Type-C USB（USB CDC 通信，ESP32S3 原生 USB 接口）、Type-C UART（升级固件，含自动下载电路）</dd></div>
         <div><dt>电池接口</dt><dd>得伟（DEWALT）标准滑轨，5S 锂电。电池仓适配 5 芯薄款或 10 芯标准外壳。</dd></div>
       </dl>
     </div></section>
-    <section id="box" class="block "><div class="wrap editorial">
+    <section id="box" class="block "><div class="wrap split">
       <div><h2>包装清单</h2>
-        <ul class="box-list"><li>Lyo-D42 移动开发平台（不含电池） <b>× 1</b></li><li>快速接线 DC5521 母头 <b>× 1</b></li><li>XT30U 带线母头（30 cm） <b>× 1</b></li></ul>
+        <ul class="box-list"><li>Lyo-D42 移动底盘（不含电池） <b>× 1</b></li><li>快速接线 DC5521 母头 <b>× 1</b></li><li>XT30U 带线母头（30 cm） <b>× 1</b></li></ul>
       </div>
+      <figure><img src="assets/box-contents.webp" width="1120" height="630" alt="底盘、快速接线 DC5521 母头和 XT30U 带线母头" loading="lazy" decoding="async"></figure>
     </div></section>
     <section class="block docs"><div class="wrap">
       <h2>开源例程、图纸与开发资料</h2>
       <div class="resources">
         <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/examples/" target="_blank" rel="noopener noreferrer"><strong>Python、Rust 与 Arduino 例程</strong><p>从读取状态开始，再试控制射灯、车轮或总线外设。</p></a>
         <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/teleop-example/" target="_blank" rel="noopener noreferrer"><strong>实时视觉遥控</strong><p>搭建树莓派或电脑上的视频驾驶页。</p></a>
-        <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer"><strong>本地 AI 控制</strong><p>用 Ollama 预览动作，再让底盘执行。</p></a>
+        <a href="https://lygionorganization.github.io/lygion-wiki/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer"><strong>本地 AI 控制</strong><p>用 Ollama 预览动作，再让底盘执行。</p></a>
         <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/linux-spi-can-examples/" target="_blank" rel="noopener noreferrer"><strong>Linux CAN 实例</strong><p>在树莓派上读轮速、查 IMU 或调灯。</p></a>
         <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/mechanical/" target="_blank" rel="noopener noreferrer"><strong>安装图纸</strong><p>下载 PDF 和 DXF，按导轨位置设计支架。</p></a>
-        <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/models/" target="_blank" rel="noopener noreferrer"><strong>3D 模型与 URDF</strong><p>用 STL、DAE 或 ROS 2 描述包核对上装的安装空间。</p></a>
+        <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/models/" target="_blank" rel="noopener noreferrer"><strong>底盘 3D 模型与 URDF</strong><p>用 STL、DAE 或 ROS 2 描述包核对上装的安装空间。</p></a>
         <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/ai_cn/" target="_blank" rel="noopener noreferrer"><strong>让 AI 协助开发</strong><p>打开项目源码，让 AI 先读 AGENTS.md，再按例程排查连接或修改网页控制台。</p></a>
         <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/development/" target="_blank" rel="noopener noreferrer"><strong>固件开发与恢复</strong><p>查看 PlatformIO 构建步骤，获取固件和 Windows 下载工具。</p></a>
       </div>
@@ -193,5 +287,12 @@
     <a href="https://wiki.lygion.ai/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">产品 Wiki</a>
     <a href="https://lygion.ai/" target="_blank" rel="noopener noreferrer">返回灵影官网</a>
   </div></footer>
+  <dialog class="drawing-viewer" id="drawing-viewer" aria-labelledby="drawing-title">
+    <div class="drawing-toolbar">
+      <strong id="drawing-title">顶部安装尺寸</strong>
+      <form method="dialog"><button type="submit" autofocus>关闭</button></form>
+    </div>
+    <img width="1185" height="1131" alt="">
+  </dialog>
 </body>
 </html>

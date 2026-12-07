@@ -1,23 +1,25 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <link rel="icon" type="image/png" href="../../../favicon.png">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lyo-D42 Mobile development platform | LYGION</title>
-  <meta name="description" content="Lyo-D42 is a two-wheel differential-drive chassis with its own Wi-Fi hotspot. Try the Web App from a phone, then follow the open-source examples to control the chassis over USB or CAN and read wheel feedback. Standard 20-series rails take a host computer, camera, enclosure, or sensors.">
+  <title>Lyo-D42 Differential-Drive Development Platform | LYGION</title>
+  <meta name="description" content="Lyo-D42 is a differential-drive development platform with 20-series mounting rails. Drive from a phone, program over USB or CAN, and test TTL or RS485 peripherals with open-source examples.">
   <meta name="keywords" content="Lyo-D42,mobile development platform,differential drive,robot chassis,USB CDC,CAN,live video teleoperation">
   <link rel="stylesheet" href="../styles.css">
+  <script defer src="../drawing-viewer.js"></script>
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "Lyo-D42 Mobile development platform",
+    "name": "Lyo-D42 Differential-Drive Development Platform",
     "model": "Lyo-D42",
     "brand": {
         "@type": "Brand",
         "name": "LYGION"
     },
-    "description": "Lyo-D42 is a two-wheel differential-drive chassis with its own Wi-Fi hotspot. Try the Web App from a phone, then follow the open-source examples to control the chassis over USB or CAN and read wheel feedback. Standard 20-series rails take a host computer, camera, enclosure, or sensors."
+    "description": "Lyo-D42 is a differential-drive development platform with 20-series mounting rails. Drive from a phone, program over USB or CAN, and test TTL or RS485 peripherals with open-source examples."
 }
   </script>
 </head>
@@ -26,7 +28,7 @@
   <header><div class="wrap bar">
     <a class="brand" href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer"><img src="../../../assets/lygion-logo-mark.png" alt="">LYGION</a>
     <nav aria-label="Product navigation">
-      <a href="#integration">Integration</a>
+      <a href="#integration">Mounting and power</a>
       <a href="#ai-control">AI control</a>
       <a href="#specs">Specifications</a>
       <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
@@ -37,141 +39,234 @@
   <main id="main">
     <section class="hero"><div class="wrap hero-grid">
       <div>
-        <h1><span class="model">Lyo-D42</span><span class="kind">Mobile development platform</span></h1>
-        <p>Lyo-D42 is a two-wheel differential-drive chassis with its own Wi-Fi hotspot. Try the Web App from a phone, then follow the open-source examples to control the chassis over USB or CAN and read wheel feedback. Standard 20-series rails take a host computer, camera, enclosure, or sensors.</p>
-        <p class="sound-note">The stepper motors make noise while running. This chassis is unsuitable for applications that require silent operation.</p>
+        <h1><span class="model">Lyo-D42</span><span class="kind">Differential-drive development platform</span></h1>
+        <p>Connect your phone to the hotspot for a test drive, then mount a computer and camera on the rails to drive the chassis with your own program.</p>
+
         <div class="actions">
           <a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">Open the product Wiki</a>
-          <a class="button" href="#vision">See the camera example</a>
+          <a class="button" href="#demo">See the chassis in action</a>
         </div>
       </div>
-      <figure>
-        <img src="../assets/chassis.webp" width="800" height="800" alt="Front three-quarter view of Lyo-D42 with two parallel mounting rails" fetchpriority="high" decoding="async">
+      <figure data-photo="hero-floor">
+        <img src="../assets/chassis.webp" width="1280" height="960" alt="Front three-quarter view of Lyo-D42 with two parallel mounting rails" fetchpriority="high" decoding="async">
         <figcaption>Lyo-D42 chassis</figcaption>
       </figure>
-    </div></section>
+    </div>
+      <div class="wrap overview">
+        <article>
+          <figure class="hotspot-preview"><svg class="wifi-signal" viewBox="0 0 100 54" aria-hidden="true" focusable="false">
+                <path d="M42 9a30 30 0 0 0-40 0m34 8a21 21 0 0 0-28 0m21 8a11 11 0 0 0-14 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="22" cy="33" r="3.5" fill="currentColor"/>
+                <path d="M32 34h56" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 6"/>
+                <circle cx="94" cy="34" r="3.5" fill="currentColor"/>
+              </svg>
+              <span class="phone-shell"><img src="../assets/phone-driving-screen.webp" width="840" height="1821" alt="Phone connected to the chassis Wi-Fi hotspot, showing the driving joystick and speed settings" loading="lazy" decoding="async"></span></figure>
+          <h3>Test the chassis from your phone</h3>
+          <p>When the chassis starts, connect your phone to its hotspot. Open the driving page in a browser to test movement and read chassis status.</p>
+        </article>
+        <article>
+          <figure class="rail-photo">
+            <img src="../assets/mounting-rails.webp" width="960" height="720" alt="Top view with both 20-series aluminum mounting rails outlined in green" loading="lazy" decoding="async">
+            <span class="rail-label" aria-hidden="true">20-series rails</span>
+          </figure>
+          <h3>Two rails for mounting equipment</h3>
+          <p>Use the standard 20-series aluminum rails to mount a computer, sensors or other modules. The all-metal frame combines aluminum extrusions with CNC-machined parts to carry heavy loads.</p>
+        </article>
+        <article>
+          <figure><img src="../assets/bus-peripherals.webp" width="1120" height="840" alt="Bus peripherals wired to the top connectors on the chassis" loading="lazy" decoding="async"></figure>
+          <h3>Communication and power connections</h3>
+          <p>Use USB or CAN for host control and the top TTL or RS485 ports for compatible bus devices.</p>
+        </article>
+        <article>
+          <figure><img src="../assets/developer-resources.webp" width="900" height="600" alt="Docs, Wiki, Example, SDK, AGENTS.md" loading="lazy" decoding="async"></figure>
+          <h3>Build from open-source examples</h3>
+          <p>Test the chassis out of the box, run an example, then use the SDK to write your own program. The project includes AGENTS.md for AI-assisted development.</p>
+        </article>
+      </div>
+    </section>
     <div class="strip"><dl class="wrap metrics">
-        <div><dt>Host connection</dt><dd>USB CDC / CAN</dd></div>
+        <div><dt>Host connection (choose one)</dt><dd>USB CDC / CAN</dd></div>
         <div><dt>20-series rail center spacing</dt><dd>130 mm</dd></div>
         <div><dt>Battery operating range</dt><dd>15–21 V</dd></div>
     </dl></div>
     <section class="block"><div class="wrap">
       <h2>Controlling the chassis and its peripherals</h2>
       <div class="ways">
-        <article><h3>Drive from a phone</h3>
-          <p>Join the chassis hotspot on your phone, open the driving page in a browser, and move the on-screen joystick.</p>
+        <article><figure><img src="../assets/phone-web-control.webp" width="900" height="675" alt="Phone displaying the Web App beside the chassis" loading="lazy" decoding="async"></figure><h3>Drive with the Web App</h3><p>Join the chassis hotspot and open the driving page in your phone browser. Nudge the joystick to try a short move. No code is required.</p>
           <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/quickstart/" target="_blank" rel="noopener noreferrer">First drive guide</a>
         </article>
-        <article><h3>Control it from a computer</h3>
-          <p>Plug a data cable into the Type-C port marked USB to drive the chassis and read its status with the Python examples. The SDKs and examples are open source, so you can also write a client in your preferred language. A Linux host with a CAN interface can use SocketCAN over classic CAN 2.0.</p>
+        <article><figure><img src="../assets/host-usb-can.webp" width="800" height="600" alt="Two chassis with cameras and onboard computers showing the USB and CAN setups" loading="lazy" decoding="async"></figure><h3>Program over USB or CAN</h3><p>Plug a data cable into the Type-C port marked USB. Run the open-source Python example to drive and read status. The SDK and examples are open source if you prefer another language. Linux hosts with CAN can connect through SocketCAN.</p>
           <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/host/" target="_blank" rel="noopener noreferrer">SDKs and examples</a>
         </article>
-        <article><h3>Connect bus peripherals</h3>
-          <p>The top TTL and RS485 ports support compatible bus devices, including LYGION peripherals and Feetech STS or HLS servos. Match the device to its bus type. They share the bus with the drive wheels, so check the supply rating and assign each device a unique ID.</p>
+        <article><figure><img src="../assets/ttl-module.webp" width="960" height="720" alt="Rendering of a bus-controlled arm and gripper on the chassis" loading="lazy" decoding="async"></figure><h3>Test TTL and RS485 peripherals</h3><p>Connect LYGION bus devices or Feetech STS, HLS or SMS bus servos. Added devices share the bus with the drive wheels, simplifying the wiring for modules mounted on the chassis.</p>
           <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">Port reference</a>
         </article>
       </div>
     </div></section>
-    <section id="integration" class="block mount"><div class="wrap split">
-      <figure>
-        <img src="../assets/top.webp" width="800" height="800" alt="Chassis top and connector close-up with TTL, RS485, CAN, UART and USB labels" loading="lazy" decoding="async">
-        <figcaption>Use USB for the host connection and UART for firmware flashing.</figcaption>
-      </figure>
-      <div><h2>Mounting and powering an onboard computer</h2>
-        <p>The two 20-series rails are spaced 130 mm center to center. Fasten a mounting plate with M4 screws and matching boat nuts or T-nuts, or use angle brackets and extrusions to mount a host computer, camera, or sensor. Use the mounting drawings to design your own attachment.</p>
-        <p>When the chassis runs on its battery, onboard equipment rated for the full 15–21 V range can draw power directly from the top contacts. Use a suitable DC–DC converter for a single-board computer that needs regulated power. Size it for the startup load of both the computer and its peripherals.</p>
-        <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">Battery fit and power wiring</a>
+    <section id="applications" class="block applications"><div class="wrap"><h2>Applications</h2><div class="ways">
+        <article>
+          <figure><img src="../assets/mobile-camera.webp" width="1120" height="630" alt="Chassis with its camera mast, display and front light on" loading="lazy" decoding="async"></figure>
+          <h3>Mobile inspection</h3>
+          <p>Mount a USB camera and host computer on a rail bracket. Watch the live feed in a browser as you drive the chassis around the inspection area.</p>
+        </article>
+        <article>
+          <figure><a class="example-preview" href="../assets/ai-laptop.webp" data-preview="Enlarge AI control setup" aria-label="Enlarge AI control setup"><img src="../assets/ai-laptop.webp" width="1672" height="941" alt="A laptop running qwen3.5:4b in Ollama sends control decisions to the chassis" loading="lazy" decoding="async"></a></figure>
+          <h3>AI control experiments</h3>
+          <p>Run a vision model in Ollama on the laptop and give it a task in plain language. The model uses the current onboard camera view to control the chassis.</p>
+        </article>
+        <article>
+          <figure><img src="../assets/mobile-gripper.webp" width="1120" height="700" alt="CAD view of an SO-102 arm and gripper mounted on the mobile chassis" loading="lazy" decoding="async"></figure>
+          <h3>Mobile grasping</h3>
+          <p>The CAD view shows an SO-102 arm and gripper on the chassis. Use the top-view drawing to design a mounting plate, then secure the arm to the rails.</p>
+        </article>
+        <article>
+          <figure><img src="../assets/indoor-transport.webp" width="1120" height="630" alt="Chassis carrying stacked totes with weights on an indoor floor" loading="lazy" decoding="async"></figure>
+          <h3>Indoor transport</h3>
+          <p>On a level floor, the chassis carries a tote filled with test weights. The payload in this setup is 15 kg.</p>
+        </article>
+      </div></div>
+    </section>
+    <section id="integration" class="block mount"><div class="wrap">
+      <h2>Mount equipment on the rails</h2>
+      <div class="mount-guide">
+        <figure class="installed">
+          <img src="../assets/dev-install.webp" width="550" height="800" loading="lazy" alt="Display and camera on an extrusion frame bolted to the chassis rails">
+          <figcaption>The Raspberry Pi, camera and mounting frame are example equipment. For included items, see the <a href="#box">packing list</a>.</figcaption>
+        </figure>
+        <figure class="mount-plan" id="dimensions">
+          <a href="../assets/dimensions-en.webp"><img src="../assets/dimensions-en.webp" width="1185" height="1131" loading="lazy" alt="Top view. Overall length is about 207 mm, width is 197.6 mm and rail centers are 130 mm apart. Ports sit between the rails. The battery slides out to the rear."></a>
+          <figcaption>Top mounting dimensions · open full size</figcaption>
+        </figure>
+        <div class="mount-details">
+          <dl>
+            <div><dt>Mounting</dt><dd>The two 20-series rails are 130 mm apart on center. Secure a plate or bracket with M4 screws and matching boat nuts or T-nuts.</dd></div>
+            <div><dt>Payload</dt><dd>The reference moving payload is 15 kg on level, hard ground. The stationary chassis supports up to 50 kg.</dd></div>
+            <div><dt>Power for mounted equipment</dt><dd>On battery power, the top contacts supply 15–21 V, depending on the battery charge. Use a suitable step-down converter for equipment that needs a fixed lower input voltage.</dd></div>
+          </dl>
+          <div class="drawing-links">
+            <a href="../assets/lyo-d42.pdf" download>PDF drawing</a>
+            <a href="../assets/lyo-d42.dxf" download>DXF drawing</a>
+            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/hardware/" target="_blank" rel="noopener noreferrer">Power wiring</a>
+          </div>
+        </div>
       </div>
     </div></section>
-    <section id="remote-power" class="block "><div class="wrap editorial">
-      <div><h2>Switch chassis power remotely</h2>
-        <p>You can start the chassis remotely even after you mount it inside an enclosure. Remove the chassis battery and connect a remotely switched 9–26 V DC supply to the top power contacts. Switch the output on to start the chassis, or off to cut power.</p>
-        <p>CAN 2+2, TTL, and RS485 share one power rail. Use the XT30 power contacts on the CAN 2+2 connector when possible, as they can carry more current. Check that peripherals on this rail accept the supply voltage you choose.</p>
+    <section id="top-interfaces" class="block"><div class="wrap split">
+      <div>
+        <h2>A flat top for mounts and internal wiring</h2>
+        <p>The connectors sit in a recess between the two rails, below the top surface. A mounting plate or enclosure can follow the flat deck for a clean exterior profile.</p>
+        <p>The panel groups two TTL ports, RS485, CAN 2+2, USB-CDC for host communication, and UART for firmware updates. Leave a cable opening in the mounting plate above the panel and allow room for the plugs. Power and data cables can then run straight from the chassis into the enclosure.</p>
+      </div>
+      <figure>
+        <a href="../assets/top.webp" data-preview="Top expansion ports" aria-label="Enlarge the top connector panel"><img src="../assets/top.webp" width="800" height="800" loading="lazy" decoding="async" alt="Recessed connector panel between the mounting rails, with a close-up identifying TTL, RS485, CAN, UART and USB-CDC"></a>
+      </figure>
+    </div></section>
+    <section id="battery" class="block"><div class="wrap split">
+      <div><h2>Swap the battery without tools</h2>
+        <p>Switch off the chassis, hold the battery release and slide the pack out through the rear. Push the spare along the rails until it latches, then switch the chassis on. There are no screws to undo.</p>
+        <p>The bay takes DEWALT-style 5S lithium-ion slide packs with a 15–21 V operating range. Choose a slim five-cell pack (5S1P, such as DCB203) or a standard ten-cell pack (5S2P, such as DCB205). We support and recommend compatible third-party packs.</p>
+      </div>
+      <div class="battery-packs">
+        <figure><img src="../assets/back_5s1p.webp" width="720" height="540" alt="5S1P · Slim pack · Rear view with pack installed" loading="lazy" decoding="async"><figcaption>5S1P · Slim pack</figcaption></figure>
+        <figure><img src="../assets/back_5s2p.webp" width="720" height="540" alt="5S2P · Standard pack · Rear view with pack installed" loading="lazy" decoding="async"><figcaption>5S2P · Standard pack</figcaption></figure>
+      </div>
+    </div></section>
+    <section id="remote-power" class="block "><div class="wrap split">
+      <div><h2>Switch the chassis on and off with an external supply</h2>
+        <p>Remove the chassis battery and connect a 9–26 V DC supply to the matching positive and negative contacts on top. The chassis starts as soon as power is applied, without a button press.</p>
+        <p>The CAN 2+2, TTL and RS485 connectors share a power rail. We recommend the XT30 contacts on the CAN 2+2 connector because they can carry more current.</p>
         <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/hardware/#external-power" target="_blank" rel="noopener noreferrer">External power wiring</a>
       </div>
+      <figure><img src="../assets/external-power.webp" width="1120" height="840" alt="External battery wired to the top power contacts" loading="lazy" decoding="async"></figure>
     </div></section>
-    <section id="vision" class="block case"><div class="wrap split">
-      <div><h2>Drive from a browser with live video</h2>
-        <p>The open-source teleop_example runs on a Raspberry Pi 5 or another host that can run Python and the example’s dependencies. Plug the USB camera into that host. The host streams video to the browser over WebRTC and controls the chassis over USB CDC or CAN. Drive with a keyboard or a touchscreen joystick while viewing the feed on the same local network.</p>
-        <p>The pictured Raspberry Pi 5 connects to the chassis through a CAN HAT. For a bench setup, plug the camera into a computer and connect that computer to the chassis with a USB data cable.</p>
-        <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/teleop-example/" target="_blank" rel="noopener noreferrer">Build the camera teleoperation example</a>
+    <section id="demo" class="block case"><div class="wrap">
+      <div class="split demo-intro">
+        <div>
+          <h2>Connect the robot to local AI</h2>
+          <p>Connect the onboard USB camera to a Raspberry Pi 5 or another single-board computer. The open-source <code>teleop_example</code> streams video over WebRTC and controls the chassis over CAN or USB. Steer manually from the live feed, or have a vision model on your computer drive the chassis.</p>
+        </div>
+        <figure data-media="demo-video">
+          <img src="../assets/teleop.webp" width="800" height="800" loading="lazy" alt="Rear of the camera rig with labels for the USB camera, Pi 5, CAN HAT and chassis wiring">
+          <figcaption>The Raspberry Pi, camera and mounting frame are example equipment. For included items, see the <a href="#box">packing list</a>.</figcaption>
+        </figure>
       </div>
-      <figure>
-        <img src="../assets/teleop.webp" width="800" height="800" alt="Camera setup labeled with Raspberry Pi 5, USB camera, display, CAN HAT, and wiring" loading="lazy" decoding="async">
-        <figcaption>CAN example with the camera and display mounted on an extrusion frame.</figcaption>
-      </figure>
-    </div></section>
-    <section id="ai-control" class="block "><div class="wrap split">
-      <div><h2>Let a local AI model choose the next move</h2>
-        <p>The camera example works with a human driver or a program. A local vision model can look at the latest frame and choose a short move, a turn, or a pause.</p>
-        <p>Run a vision model on your computer with Ollama. The example previews its choice by default. Enable execution when you are ready to try it. Your own program can use the same tools to get a frame, read status, move a set distance, turn, or stop.</p>
-        <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer">Run the local AI example</a>
+      <div class="demo-modes">
+        <article id="vision">
+          <figure><img src="../assets/browser-teleop.webp" width="1120" height="630" alt="Laptop displaying the live camera feed beside the camera-equipped chassis" loading="lazy" decoding="async"></figure>
+          <h3>Basic example · drive manually from the browser</h3>
+          <p>Open the driving page on a phone or computer on the same LAN. Watch the live feed and steer with the joystick. The web app runs on the Raspberry Pi or another onboard computer.</p>
+          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/teleop-example/" target="_blank" rel="noopener noreferrer">Run the video driving example</a>
+        </article>
+        <article id="ai-control">
+          <figure><a class="example-preview" href="../assets/ai-terminal.webp" data-preview="Enlarge terminal example" aria-label="Enlarge terminal example"><img src="../assets/ai-terminal.webp" width="1536" height="1024" alt="The terminal asks whether the robot can move forward 5 centimeters. The model checks the camera view and prints Selected action: forward" loading="lazy" decoding="async"></a></figure>
+          <h3>Advanced example · let a local AI model drive</h3>
+          <p>Run a vision model in Ollama on your computer and give it a task in plain language. The model reads the camera feed and controls the chassis.</p>
+          <p>You can also write your own program to fetch the latest camera frame, read status and control the chassis.</p>
+          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer">Run the local AI example</a>
+        </article>
       </div>
-      <ol class="signal-flow"><li>Capture one frame</li><li>Preview the model’s choice</li><li>Enable execution to move</li></ol>
     </div></section>
     <section id="frame" class="block mount"><div class="wrap split">
-      <div><h2>Under the cover: an all-metal frame</h2>
-        <p>Two 1020 aluminum rails attach rigidly to the thick aluminum extrusion that forms the enclosure. Vertical ribs reinforce the shell. Heavy-section brackets support the omni wheels, and CNC-machined metal mounts hold the stepper motors. The all-metal frame supports a 10 kg payload.</p>
+      <div><h2>Aluminum frame for a 15 kg moving payload</h2>
+        <p>Two 1020 rails attach rigidly to a thick aluminum shell reinforced by vertical ribs. Heavy metal brackets support the omni wheels, CNC-machined mounts hold the stepper motors, and bearings inside the aluminum drive hubs carry the load. The reference moving payload on level, hard ground is 15 kg.</p>
+        <p>The chassis is made using industrial manufacturing processes. Minor cosmetic marks may be visible on metal surfaces. These marks do not affect operation.</p>
       </div>
-      <figure><img src="../assets/frame.webp" width="1200" height="900" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>Cover removed · shell ribs, rail joints, omni-wheel and motor mounts · 1200 × 900 px</figcaption></figure>
+      <figure><img src="../assets/frame.webp" width="1120" height="840" alt="Aluminum enclosure and internal mounts with the cover removed" loading="lazy" decoding="async"></figure>
     </div></section>
     <section id="drive" class="block "><div class="wrap split">
-      <div><h2>Drive slowly, move a set distance, or turn to an angle</h2>
-        <p>Send a distance to drive straight or an angle to turn in place. Each drive wheel uses a stepper motor and LYGION’s TTL Stepper Driver (A). The driver divides one motor revolution into 3,200 steps. A 3.71:1 gearbox increases wheel torque and reduces the angle the wheel turns per step.</p>
+      <div><h2>Steady travel at high and low speeds with linear acceleration</h2>
+        <p>Send a distance to drive straight or an angle to turn in place. Each drive wheel has a stepper motor. LYGION’s TTL Stepper Driver (A) receives commands over the TTL bus and divides each motor revolution into 3,200 steps. A 3.71:1 gearbox further reduces the wheel angle per step and increases torque.</p>
         <p>The chassis ramps up at the requested acceleration and holds the target speed, including at low speeds. The motor drivers handle high-frequency interpolation themselves, leaving the ESP32-S3 available for your own firmware features.</p>
         <p><small>The stepper motors make noise while running. This chassis is unsuitable for applications that require silent operation.</small></p>
       </div>
-      <figure><img src="../assets/drive.webp" width="1200" height="900" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>Drive assembly · wheel, stepper motor, gearbox, and TTL driver · 1200 × 900 px</figcaption></figure>
+      <figure><img src="../assets/drive.webp" width="1120" height="630" alt="Exposed stepper motors, wheel assemblies and drive boards" loading="lazy" decoding="async"></figure>
     </div></section>
-    <section id="onboard" class="block mount"><div class="wrap"><h2>Display, lighting, and sensors</h2><div class="resources parts"><article><figure><img src="../assets/oled.webp" width="800" height="600" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>0.91-inch OLED · 800 × 600 px</figcaption></figure><h3>0.91-inch OLED</h3><p>Check chassis status and the network address on the chassis.</p></article><article><figure><img src="../assets/spotlight.webp" width="800" height="600" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>LED spotlight · 800 × 600 px</figcaption></figure><h3>LED spotlight</h3><p>Light the way in dim areas and adjust brightness from your program.</p></article><article><figure><img src="../assets/antenna.webp" width="800" height="600" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>Wi-Fi antenna · 800 × 600 px</figcaption></figure><h3>Wi-Fi antenna</h3><p>The panel-mounted antenna connects the chassis wirelessly to a phone or computer.</p></article><article><figure><img src="../assets/imu.webp" width="800" height="600" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>Onboard IMU · 800 × 600 px</figcaption></figure><h3>Onboard IMU</h3><p>Read chassis pitch and roll in a program or on the driving page.</p></article></div></div></section>
+    <section id="onboard" class="block mount"><div class="wrap"><h2>Display, lighting, and sensors</h2><div class="resources parts"><article><figure><img src="../assets/oled.webp" width="800" height="600" alt="CAN and Wi-Fi status on the front OLED" loading="lazy" decoding="async"></figure><h3>0.91-inch OLED</h3><p>Displays the chassis CAN ID, access point name and station IP address.</p></article><article><figure><img src="../assets/spotlight.webp" width="800" height="600" alt="Front LED spotlight illuminating the floor" loading="lazy" decoding="async"></figure><h3>LED spotlight</h3><p>Light the way in dim areas and adjust brightness from your program.</p></article><article><figure><img src="../assets/antenna.webp" width="800" height="600" alt="Panel-mounted Wi-Fi antenna beside the battery bay" loading="lazy" decoding="async"></figure><h3>Wi-Fi antenna</h3><p>The panel-mounted antenna keeps the metal enclosure from shielding the wireless signal.</p></article><article><figure class="phone-preview"><a href="../assets/imu.webp" data-preview="Enlarge the IMU feedback screen" aria-label="Enlarge the IMU feedback screen"><span class="phone-shell"><img src="../assets/imu.webp" width="840" height="1821" alt="Mobile IMU feedback page with the chassis model, roll and pitch readings" loading="lazy" decoding="async"></span></a></figure><h3>Onboard IMU</h3><p>The onboard IMU reports the current chassis orientation to the host in JSON.</p></article></div></div></section>
     <section id="control-interfaces" class="block "><div class="wrap split">
       <div><h2>Start your own program with one command</h2>
-        <p>The firmware, host SDKs, and examples are open source. Send one JSON command over USB CDC to read chassis status. Use the same interface to drive, dim the spotlight, configure Wi-Fi and ESP-NOW, or read wheel speed, voltage, and IMU feedback. Connect a compatible external OLED module to display text from your program.</p>
+        <p>The firmware, host SDKs and examples are open source, with usage guides and a command reference.</p>
+        <p>Send human-readable JSON commands over USB to query status, control motion, adjust the spotlight, display text on an OLED, configure Wi-Fi and ESP-NOW, or read wheel speeds, voltage and IMU data.</p>
         <p>A host with a CAN interface can use standard frames for motion, stopping, spotlight control, and feedback.</p>
         <a class="more" href="https://github.com/LygionOrganization/lyo-d42" target="_blank" rel="noopener noreferrer">Browse the source code</a>　<a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/json-reference/" target="_blank" rel="noopener noreferrer">JSON command reference</a>　<a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/can-reference/" target="_blank" rel="noopener noreferrer">CAN frame reference</a>
       </div>
       <div class="command-panel"><h3>Read chassis status over USB CDC</h3><pre><code>{"T":808}</code></pre><p>Returns chassis status and feedback from both drive wheels.</p></div>
     </div></section>
-    <section id="bus" class="block "><div class="wrap editorial">
+    <section id="bus" class="block "><div class="wrap split">
       <div><h2>Add a device to the drive bus</h2>
-        <p>Expand the TTL or RS485 bus with compatible peripherals such as LYGION bus devices and Feetech bus servos. Match each device to its interface and supply voltage. The left drive wheel uses ID 42 and the right uses ID 41. Choose an unused ID for each new device.</p>
+        <p>Connect LYGION bus devices, Feetech bus servos and other peripherals over TTL or RS485. Check each device’s input voltage to see whether it needs a step-down converter. Facing forward, the left drive wheel uses ID 42 and the right uses ID 41. Each device on the same bus needs a unique ID.</p>
         <p>Open the chassis Web App to change the device ID, set its operating mode, or read feedback, depending on what the device supports. Once it works in the browser, send the corresponding JSON commands from your own host program.</p>
         <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/json-examples/#peripherals" target="_blank" rel="noopener noreferrer">Try the peripheral examples</a>
       </div>
+      <figure><img src="../assets/bus-peripherals.webp" width="1120" height="840" alt="Chassis connected to a stepper actuator, RTB12V and bus servo" loading="lazy" decoding="async"></figure>
     </div></section>
     <section id="firmware" class="block mount"><div class="wrap split">
       <div><h2>Upload firmware with one USB cable</h2>
-        <p>Start with the open-source factory firmware and change it for your application. Open the project in PlatformIO, connect a USB data cable to the Type-C port marked UART, select the port, and click Upload. The built-in circuit puts the board into download mode automatically, with no button presses.</p>
+        <p>The factory firmware is open source. To flash your own build, connect a USB data cable to the Type-C port marked UART. The onboard circuit enters download mode automatically.</p>
         <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/development/" target="_blank" rel="noopener noreferrer">Get the firmware and flashing tools</a>
       </div>
-      <figure><img src="../assets/uart-upload.webp" width="1200" height="900" alt="Image placeholder" loading="lazy" decoding="async"><figcaption>USB data cable from the computer to the chassis UART port · 1200 × 900 px</figcaption></figure>
-    </div></section>
-    <section id="dimensions" class="block mount"><div class="wrap split">
-      <div><h2>Dimensions and mounting points</h2>
-        <p>The enclosure is approximately 207 mm long, 197.6 mm wide, and 86.5 mm tall. The rails are 130 mm apart on center. Use the drawing to lay out mounting points and leave room for the battery at the rear and the plugs on top.</p>
-        <a class="more" href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/mechanical/" target="_blank" rel="noopener noreferrer">Download PDF and DXF drawings</a>
-      </div>
-      <figure class="drawing"><a href="../assets/dimensions.webp"><img src="../assets/dimensions.webp" alt="Dimensioned chassis drawing with enclosure outline, rail spacing, and ground clearance" width="862" height="1137" loading="lazy"></a><figcaption>Open the drawing at full size</figcaption></figure>
+      <figure><img src="../assets/uart-upload.webp" width="1120" height="630" alt="Laptop with the firmware development environment open and a USB data cable connected to the chassis" loading="lazy" decoding="async"><figcaption>Connect the USB data cable to the Type-C port marked UART for firmware updates.</figcaption></figure>
     </div></section>
     <section id="specs" class="block"><div class="wrap specs-layout">
       <h2>Chassis specifications</h2>
       <dl class="specs">
         <div><dt>Enclosure (L × W × H)</dt><dd>Approx. 207 × 197.6 × 86.5 mm</dd></div>
-        <div><dt>Payload</dt><dd>10 kg</dd></div>
-        <div><dt>Straight-line speed (firmware target)</dt><dd>Approx. 0.001–0.50 m/s. The Web App speed setting and fixed-distance or fixed-angle moves start at 0.005 m/s.</dd></div>
+        <div><dt>Static payload</dt><dd>Up to 50 kg with the chassis stationary</dd></div>
+        <div><dt>Moving payload reference</dt><dd>15 kg on level, hard ground. Capacity varies with slope, surface material and evenness. Soft carpet compresses under load and increases rolling resistance.</dd></div>
+        <div><dt>Speed range</dt><dd>0.001–0.50 m/s</dd></div>
         <div><dt>Chassis weight</dt><dd>Approx. 2.65 kg without battery</dd></div>
-        <div><dt>Drive and reduction</dt><dd>Stepper motors, 3.71:1</dd></div>
+        <div><dt>Drive and reduction</dt><dd>42-40 two-phase, four-wire stepper motors with 3.71:1 reduction</dd></div>
         <div><dt>Drive wheel diameter / track width</dt><dd>69 mm / 159 mm</dd></div>
-        <div><dt>Ground clearance</dt><dd>10.0–10.5 mm</dd></div>
+        <div><dt>Ground clearance</dt><dd>Approx. 10.0–10.5 mm</dd></div>
         <div><dt>Controller / inertial sensor</dt><dd>ESP32-S3 / QMI8658A six-axis IMU</dd></div>
-        <div><dt>Top connectors</dt><dd>2 × TTL, RS485, CAN 2+2, Type-C USB for communication, Type-C UART for flashing</dd></div>
+        <div><dt>Top connectors</dt><dd>2 × TTL (5264-3P), RS485 (XH2.54-4P), CAN 2+2, Type-C USB (USB CDC via the ESP32-S3 native USB interface), and Type-C UART (firmware updates with automatic download mode)</dd></div>
         <div><dt>Battery interface</dt><dd>DEWALT-style slide mount for a 5S lithium-ion pack. The bay fits slim five-cell or standard ten-cell cases. Check dimensions and polarity when selecting a pack.</dd></div>
       </dl>
     </div></section>
-    <section id="box" class="block "><div class="wrap editorial">
+    <section id="box" class="block "><div class="wrap split">
       <div><h2>What’s in the box</h2>
-        <ul class="box-list"><li>Lyo-D42 mobile development platform <b>× 1</b></li><li>DC5521 quick-wire female connector <b>× 1</b></li><li>XT30U female connector with 30 cm leads <b>× 1</b></li></ul>
+        <ul class="box-list"><li>Lyo-D42 mobile chassis (battery sold separately) <b>× 1</b></li><li>DC5521 quick-wire female connector <b>× 1</b></li><li>XT30U female connector with 30 cm leads <b>× 1</b></li></ul>
       </div>
+      <figure><img src="../assets/box-contents.webp" width="1120" height="630" alt="Chassis, DC5521 female adapter and XT30U female pigtail" loading="lazy" decoding="async"></figure>
     </div></section>
     <section class="block docs"><div class="wrap">
       <h2>Open-source examples, drawings, and downloads</h2>
@@ -181,7 +276,7 @@
         <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/ai-control/" target="_blank" rel="noopener noreferrer"><strong>Local AI control</strong><p>Preview a decision with Ollama, then try it on the chassis.</p></a>
         <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/linux-spi-can-examples/" target="_blank" rel="noopener noreferrer"><strong>Linux CAN examples</strong><p>Read wheel speed and IMU feedback or set the spotlight from a Pi.</p></a>
         <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/mechanical/" target="_blank" rel="noopener noreferrer"><strong>Mounting drawings</strong><p>Download the PDF or DXF to lay out a bracket against the mounting rails.</p></a>
-        <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/models/" target="_blank" rel="noopener noreferrer"><strong>3D models and URDF</strong><p>Check mounting clearances with the STL, DAE, or ROS 2 description files.</p></a>
+        <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/models/" target="_blank" rel="noopener noreferrer"><strong>Chassis 3D model and URDF</strong><p>Check mounting clearances with the STL, DAE, or ROS 2 description files.</p></a>
         <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/ai/" target="_blank" rel="noopener noreferrer"><strong>Develop with an AI assistant</strong><p>Open the project source and ask your coding assistant to read AGENTS.md before troubleshooting a connection or modifying the browser controls.</p></a>
         <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/development/" target="_blank" rel="noopener noreferrer"><strong>Firmware development and recovery</strong><p>Build with PlatformIO or download the firmware and Windows flashing tool.</p></a>
       </div>
@@ -192,5 +287,12 @@
     <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/robots/lyo-d42/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
     <a href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer">LYGION home</a>
   </div></footer>
+  <dialog class="drawing-viewer" id="drawing-viewer" aria-labelledby="drawing-title">
+    <div class="drawing-toolbar">
+      <strong id="drawing-title">Top mounting dimensions</strong>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </div>
+    <img width="1185" height="1131" alt="">
+  </dialog>
 </body>
 </html>
