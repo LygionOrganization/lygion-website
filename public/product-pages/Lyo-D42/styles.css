@@ -142,7 +142,7 @@ footer { background: var(--night); color: #d5dfd8; padding-block: 26px; }
   border-radius: 8px;
 }
 .overview figure, .overview .photo-slot { grid-row: span 2; align-self: center; }
-.overview figure { aspect-ratio: 4 / 3; }
+.overview figure { aspect-ratio: 4 / 3; background: white; }
 .overview figure > img { height: 100%; object-fit: contain; }
 .overview h3 { margin: 4px 0; }
 .overview p { font-size: .95rem; }
@@ -193,6 +193,22 @@ footer { background: var(--night); color: #d5dfd8; padding-block: 26px; }
 #ai-control figure img { object-fit: contain; background: #101820; }
 .mount-guide figure { align-self: start; }
 .mount-guide figure img { aspect-ratio: 1; object-fit: contain; }
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: 28px;
+}
+.feature-grid figure { position: relative; margin-bottom: 14px; background: white; }
+.feature-grid figcaption {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 4px 8px;
+  border: 0;
+  background: white;
+}
+.feature-grid p { color: var(--muted); }
 @media (min-width: 781px) and (max-width: 1000px) {
   .mount-guide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mount-details { grid-column: 1 / -1; }
@@ -201,9 +217,14 @@ footer { background: var(--night); color: #d5dfd8; padding-block: 26px; }
 @media (max-width: 780px) {
   .mount-guide, .demo-modes { grid-template-columns: 1fr; }
   .mount-guide figure { order: 0; justify-self: center; width: min(100%, 530px); }
+  .mount-guide .installed { width: min(100%, 320px); }
+  .mount-guide figure img, .applications figure img, .demo-modes figure img {
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
 }
 @media (max-width: 600px) {
-  #applications .ways { grid-template-columns: 1fr; }
+  #applications .ways, .feature-grid { grid-template-columns: 1fr; }
 }
 
 .mount-plan > a { display: block; cursor: zoom-in; }

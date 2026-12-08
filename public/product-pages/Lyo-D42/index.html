@@ -85,7 +85,7 @@
       </div>
     </section>
     <div class="strip"><dl class="wrap metrics">
-        <div><dt>上位机通信（任选其一）</dt><dd>USB CDC / CAN</dd></div>
+        <div><dt>上位机通信（任选其一）</dt><dd>USB / CAN</dd></div>
         <div><dt>标准20系导轨中心距</dt><dd>130 mm</dd></div>
         <div><dt>电池工作电压</dt><dd>15–21 V</dd></div>
     </dl></div>
@@ -221,6 +221,42 @@
       </div>
       <figure><img src="assets/drive.webp" width="1120" height="630" alt="拆壳后的步进电机、驱动轮组件与驱动板" loading="lazy" decoding="async"></figure>
     </div></section>
+    <section id="other-features" class="block other-features">
+      <div class="wrap">
+        <h2>其它特性</h2>
+        <div class="feature-grid">
+          <article>
+            <figure>
+              <img src="assets/stepper-speed-profile.webp" width="960" height="720" alt="梯形速度曲线，线性加速后保持匀速，再线性减速" loading="lazy" decoding="async">
+              <figcaption>速度曲线示意</figcaption>
+            </figure>
+            <h3>步进驱动，低速也平稳</h3>
+            <p>步进驱动按设定加速度线性升降速，匀速段保持设定轮速。低速时也能平稳移动，适合短距离微调。</p>
+          </article>
+          <article>
+            <figure>
+              <img src="assets/replaceable-tread.webp" width="960" height="720" alt="驱动轮组件侧面，展示轮毂外侧的橡胶胎皮" loading="lazy" decoding="async">
+            </figure>
+            <h3>胎皮磨损后可更换</h3>
+            <p>重载、长时间运行后，如果胎皮磨损，可以单独更换。兼容市售小米 1 代、1S 和石头 T4、S5、T6、T7、T7 Pro 扫地机器人的替换胎皮。</p>
+          </article>
+          <article>
+            <figure>
+              <img src="assets/inside_space.png" width="800" height="600" alt="打开上盖后的底盘内部，图中标出了 M2.5 螺纹孔及间距" loading="lazy" decoding="async">
+            </figure>
+            <h3>内部空间和安装孔</h3>
+            <p>底盘内部留有扩展空间，并提供 M2.5 螺纹孔用于固定小型模块。考虑到散热和无线通信，建议把上位机装在底盘外部的导轨上。</p>
+          </article>
+          <article>
+            <figure>
+              <img src="assets/rear-cable-slot.webp" width="960" height="720" alt="电池仓旁的走线槽，线束从底盘内部引出" loading="lazy" decoding="async">
+            </figure>
+            <h3>后部走线槽</h3>
+            <p>底盘后方、电池仓旁设有走线槽。内部模块需要连接外部设备时，可从这里引出电源线或信号线。</p>
+          </article>
+        </div>
+      </div>
+    </section>
     <section id="onboard" class="block mount"><div class="wrap"><h2>底盘集成多种实用资源</h2><div class="resources parts"><article><figure><img src="assets/oled.webp" width="800" height="600" alt="前面板 OLED 显示的 CAN 和 Wi-Fi 状态" loading="lazy" decoding="async"></figure><h3>0.91 英寸 OLED</h3><p>显示底盘 CAN ID、AP 名称、STA IP 地址。</p></article><article><figure><img src="assets/spotlight.webp" width="800" height="600" alt="底盘前方的 LED 射灯亮起，照亮地面" loading="lazy" decoding="async"></figure><h3>LED 射灯</h3><p>用于在光线不足时提供照明，可用现成接口调节亮度。</p></article><article><figure><img src="assets/antenna.webp" width="800" height="600" alt="电池仓旁的穿板式 Wi-Fi 天线" loading="lazy" decoding="async"></figure><h3>Wi-Fi 天线</h3><p>穿板安装的天线避免金属外壳干扰，用于底盘的无线通信。</p></article><article><figure class="phone-preview"><a href="assets/imu.webp" data-preview="放大 IMU 姿态反馈" aria-label="放大 IMU 姿态反馈"><span class="phone-shell"><img src="assets/imu.webp" width="840" height="1821" alt="手机姿态反馈页显示底盘模型、横滚角和俯仰角" loading="lazy" decoding="async"></span></a></figure><h3>板载 IMU</h3><p>可实时获取底盘当前的姿态，以 JSON 格式反馈给上位机。</p></article></div></div></section>
     <section id="control-interfaces" class="block "><div class="wrap split">
       <div><h2>从一条指令开始写自己的程序</h2>
