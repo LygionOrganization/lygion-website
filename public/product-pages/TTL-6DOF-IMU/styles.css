@@ -41,7 +41,7 @@ p { margin: 0 0 18px; color: var(--muted); }
 figcaption { color: var(--muted); padding: 0 16px 16px; margin-top: 12px; font-size: 12px; }
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 70px; padding-block: 60px 55px; align-items: center; }
 .hero h2 { font-size: 34px; }
-.hero-product img { filter: brightness(1.02); aspect-ratio: 1; }
+.hero-product img { aspect-ratio: 1; }
 .lead { font-size: 17px; line-height: 1.95; }
 .actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 28px 0 18px; }
 .button { padding: 12px 19px; border: 1px solid var(--line); text-decoration: none; font-size: 14px; display: inline-flex; gap: 25px; align-items: center; }
