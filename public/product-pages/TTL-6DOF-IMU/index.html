@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TTL 6DOF IMU | 可与舵机同步读的六轴总线 IMU | 灵影 LYGION</title>
+  <meta name="description" content="灵影 TTL 6DOF IMU 是一款 14 × 14 mm、裸板重 0.7 g 的六轴惯性测量单元，可与飞特 HD、STS、HLS 系列 TTL 舵机同步读，适用于 Microduck 和舵机云台。">
+  <meta name="keywords" content="TTL 6DOF IMU,Microduck,HD1910,STS,HLS,LSM6DSV16XTR,飞特舵机,同步读,六轴惯性测量单元,舵机云台">
+  <link rel="canonical" href="https://lygion.ai/product-pages/TTL-6DOF-IMU/index.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://lygion.ai/product-pages/TTL-6DOF-IMU/index.html">
+  <link rel="alternate" hreflang="en" href="https://lygion.ai/product-pages/TTL-6DOF-IMU/en/index.html">
+  <link rel="icon" href="../../favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "TTL 6DOF IMU",
+    "brand": { "@type": "Brand", "name": "LYGION" },
+    "image": "https://lygion.ai/product-pages/TTL-6DOF-IMU/assets/hero.webp",
+    "description": "灵影 TTL 6DOF IMU 是一款 14 × 14 mm、裸板重 0.7 g 的六轴惯性测量单元，可与飞特 HD、STS、HLS 系列 TTL 舵机同步读，适用于 Microduck 和舵机云台。",
+    "category": "惯性测量单元"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="https://lygion.ai/" target="_blank" rel="noopener noreferrer">
+        <b>LYGION<span>灵影</span></b>
+        <small>机器人硬件与开放生态</small>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="#role">产品概览</a>
+        <a href="#bus">总线接线</a>
+        <a href="#microduck">应用案例</a>
+        <a href="#start">快速上手</a>
+        <a href="#hardware">硬件配件</a>
+        <a href="#specs">产品参数</a>
+        <a href="#resources">开发资料</a>
+      </nav>
+      <div class="links">
+        <a class="store" href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">淘宝店铺 ↗</a>
+        <a class="language" href="en/index.html" lang="en">EN</a>
+        <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/" target="_blank" rel="noopener noreferrer">Wiki ↗</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">TTL 总线 · 六轴惯性测量单元</p>
+        <h1>TTL 6DOF IMU</h1>
+        <h2>和舵机共用一条总线<br>同步读取姿态和关节角度</h2>
+        <p class="lead">把 IMU 接到附近的舵机总线上，省去一组通往主控的 I²C 线。搭配飞特 HD1910，一次同步读就能获取机身姿态和关节角度。</p>
+        <div class="actions">
+          <a class="button primary" href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/" target="_blank" rel="noopener noreferrer">产品 Wiki <span>↗</span></a>
+          <a class="button" href="#start">快速上手 <span>↓</span></a>
+          <a class="button" href="#bus">接线对比 <span>↓</span></a>
+        </div>
+        <p class="caption">姿态四元数 · 三轴加速度 · 三轴角速度</p>
+      </div>
+      <figure class="product-photo hero-product">
+        <img src="assets/hero.webp" alt="TTL 6DOF IMU 模块正面，可见三针接口和四个定位孔" fetchpriority="high" width="1056" height="792" decoding="async">
+      </figure>
+    </section>
+
+    <div class="wrap metrics">
+      <div><strong>5–28 V DC</strong><span>工作电压</span></div>
+      <div><strong>14 × 14 mm</strong><span>板面尺寸，含接头高 5.2&nbsp;mm</span></div>
+      <div><strong>0.7 g</strong><span>裸板重量</span></div>
+      <div><strong>1 Mbps</strong><span>出厂波特率，默认 ID 为 1</span></div>
+    </div>
+
+    <section class="band-tint" id="role">
+      <div class="wrap section">
+        <div class="section-title" id="uses">
+          <p class="eyebrow">产品概览</p>
+          <h2>在机器人上测量姿态与运动</h2>
+          <p>通过 SDK 读取姿态四元数、三轴加速度和角速度，一条 TTL 总线可接入多块 IMU。</p>
+        </div>
+        <div class="three-columns role-options">
+          <article>
+            <span class="number">01 / 双足机器人</span>
+            <figure class="product-photo role-photo"><a href="assets/microduck.webp" target="_blank" rel="noopener noreferrer"><img src="assets/microduck.webp" width="1000" height="1200" loading="lazy" alt="Microduck 双足机器人整机，颈部和双腿可见飞特舵机" decoding="async"></a></figure>
+            <h3>与飞特舵机同步读</h3>
+            <p>在 Microduck 上，用同一条指令读取机身姿态和关节角度。支持飞特 HD、STS、HLS 系列 TTL 舵机，也可与灵影 TTL 设备共线。</p>
+          </article>
+          <article>
+            <span class="number">02 / 舵机云台</span>
+            <figure class="product-photo role-photo"><img src="assets/gimbal.svg" alt="舵机云台的活动平台上装有 IMU" loading="lazy" width="640" height="420" decoding="async"></figure>
+            <h3>测量相机平台的姿态</h3>
+            <p>将 IMU 装在相机旁，控制器就能根据平台的实际运动修正舵机角度。电源和信号共用一条三芯线，无需再穿一组 I²C 线。</p>
+          </article>
+          <article>
+            <span class="number">03 / 多点测量</span>
+            <figure class="product-photo role-photo"><img src="assets/multi.svg" alt="两块 IMU 接入同一条 TTL 总线" loading="lazy" width="640" height="420" decoding="async"></figure>
+            <h3>对照底座和云台的晃动</h3>
+            <p>底座和相机旁各装一块 IMU，分配不同的 ID 并对齐测量轴。左右摆动底座，对比两组读数，就能看出相机还在跟着晃多少。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bus">
+      <div class="wrap section">
+        <div class="feature-split">
+          <div>
+            <p class="eyebrow">接线对比</p>
+            <h2>把姿态和关节角度对上</h2>
+            <p>用 I²C 接 IMU，主控要分别读取传感器和舵机。机器人动作越快，越需要留意两次读取之间的时间差。</p>
+            <p>主控发出一条同步读指令，IMU 和 HD1910 依次应答。把同一轮的机身姿态和关节角度记在一起，就能对照动作变化。</p>
+            <p class="note">默认 1 Mbps 下，每轮读取 20 台设备，同步读频率可达 332.2 Hz。通信测试中，丢包率低于 0.03%。</p>
+          </div>
+          <fieldset>
+            <legend>切换接线方式</legend>
+            <input id="shared" type="radio" name="mode" checked>
+            <label for="shared">TTL 同步读</label>
+            <input id="separate" type="radio" name="mode">
+            <label for="separate">I²C 分开读</label>
+            <div class="diagram">
+              <strong>主控</strong>
+              <div class="lines"><span>TTL</span><span class="apart">I²C</span></div>
+              <strong>HD1910</strong>
+              <strong class="imu"><span class="together">TTL 6DOF IMU</span><span class="apart">I²C IMU</span></strong>
+            </div>
+            <p class="together">一条 TTL 总线，一次同步读。</p>
+            <p class="apart">舵机走 TTL，IMU 走 I²C，主控分别读取。</p>
+          </fieldset>
+        </div>
+        <div class="rates">
+          <h3>1 Mbps 下的同步读频率</h3>
+          <ul>
+            <li><span>5 台及以内</span><strong>1190 Hz</strong></li>
+            <li><span>10 台设备</span><strong>641 Hz</strong></li>
+            <li><span>15 台设备</span><strong>437.6 Hz</strong></li>
+            <li><span>20 台设备</span><strong>332.2 Hz</strong></li>
+          </ul>
+          <p>频率按主控每秒完成的同步读轮数计算。相邻两轮可能读到相同的传感器数据。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="microduck" class="band-tint">
+      <div class="wrap section feature-split">
+        <figure class="product-photo">
+          <a href="assets/duck-bus.webp" target="_blank" rel="noopener noreferrer"><img src="assets/duck-bus.webp" width="1440" height="1200" loading="lazy" alt="TTL 6DOF IMU 通过三芯转接线接入 Microduck 的 HD1910 舵机总线" decoding="async"></a>
+          <figcaption>IMU 与 HD1910 共线接法</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">双足机器人 · 接线实例</p>
+          <h2>Microduck × HD1910</h2>
+          <p>小鸭抬脚时，身体会往一侧倾。将 IMU 固定在机身上，接入 HD1910 所在的总线。每轮同步读时，记录机身姿态和腿部关节角度，比较落脚前后的变化，就能找出需要调整的步态阶段。</p>
+          <a class="text-link" href="https://github.com/pollen-robotics/microduck" target="_blank" rel="noopener noreferrer">在 GitHub 查看 Microduck 项目 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="start">
+      <div class="wrap section">
+        <div class="section-title">
+          <p class="eyebrow">快速上手</p>
+          <h2>用 Python 查看实时姿态</h2>
+          <p>用 TTL Adapter 把 IMU 接到电脑上，无需舵机或机器人主控。也可以先运行模拟模式，熟悉查看器。</p>
+        </div>
+        <ol class="steps">
+          <li><h3>准备 Python 环境</h3><p>下载飞特 Python SDK，在 Python 3 环境中安装查看器依赖。</p></li>
+          <li><h3>连接 IMU</h3><p>断电连接适配器和 IMU，确认供电为 5–28 V DC。记下串口号和设备 ID。</p></li>
+          <li><h3>转动模块</h3><p>运行查看器，转动模块，观察三维模型和横滚、俯仰、航向曲线的变化。</p></li>
+        </ol>
+        <div class="feature-split">
+          <div>
+            <h3>运行姿态查看器</h3>
+            <p>六轴 IMU 的航向是相对值，会随时间漂移。按小写 z 键可将当前姿态设为参考。</p>
+            <details class="commands">
+              <summary>下载 SDK，查看运行命令</summary>
+              <ol>
+                <li><a href="https://github.com/ftservo/FTServo_Python/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer">下载 Python SDK 和例程（ZIP） ↓</a>。解压后，在含有 imu 和 scservo_sdk 两个文件夹的目录打开终端，安装依赖。
+                  <div class="command"><code id="install">python -m pip install pyserial numpy matplotlib</code><button type="button" data-copy="install" hidden>复制</button></div>
+                </li>
+                <li>先用模拟数据看看三维模型和角度曲线。
+                  <div class="command"><code id="demo">python imu/slfp_viewer.py --demo</code><button type="button" data-copy="demo" hidden>复制</button></div>
+                </li>
+                <li>关闭演示窗口，断电接好适配器和 IMU，确认供电在 5–28 V DC 范围内。把 COM7 换成电脑上的串口。新模块用 ID 1，改过 ID 的请填实际值。
+                  <div class="command"><code id="live">python imu/slfp_viewer.py <span>--port COM7</span> <span>--id 1</span></code><button type="button" data-copy="live" hidden>复制</button></div>
+                </li>
+              </ol>
+              <p class="check">实机连接成功后，窗口标题会显示串口和 ID。</p>
+            </details>
+            <a class="text-link" href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/python-quickstart/" target="_blank" rel="noopener noreferrer">查看接线和 Python 例程 ↗</a>
+          </div>
+          <figure class="product-photo">
+            <a href="assets/viewer-demo.webp" target="_blank" rel="noopener noreferrer"><img src="assets/viewer-demo.webp" width="1500" height="840" loading="lazy" alt="放大查看 Python 姿态查看器的模拟画面，含三维模型、横滚、俯仰及航向曲线" decoding="async"></a>
+            <figcaption>Python 查看器 · 模拟数据，点击放大</figcaption>
+          </figure>
+        </div>
+        <div class="split developer-links">
+          <article>
+            <h3>已有 RoboCore S3？</h3>
+            <p>把模块接到主控的 TTL 总线，在 ESP32-S3 的 Web App 中打开「TTL 6DOF IMU」。填入模块 ID（出厂为 1），点击「开始实时显示」，手机上就能看外接模块的姿态。</p>
+            <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/robocore-s3/" target="_blank" rel="noopener noreferrer">用浏览器查看实时姿态 ↗</a>
+          </article>
+          <article>
+            <h3>把读数接入自己的程序</h3>
+            <p>Python 示例把横滚角、俯仰角和四元数放在同一条记录里。接入项目时，复用程序已有的串口，按设备 ID 读取数据，再根据模块的安装方向核对各轴。</p>
+            <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/integration/" target="_blank" rel="noopener noreferrer">下载单帧读取示例 ↗</a> ·
+            <a href="https://github.com/ftservo/FTServo_Python/tree/main/imu" target="_blank" rel="noopener noreferrer">Python ↗</a> · <a href="https://github.com/ftservo/FTServo_Rust/tree/master/examples/imu" target="_blank" rel="noopener noreferrer">Rust ↗</a> · <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/sync-read/" target="_blank" rel="noopener noreferrer">同步读说明 ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <aside class="dark" id="ai" aria-labelledby="ai-title">
+      <div class="wrap section feature-split">
+        <div>
+          <p class="eyebrow">AI 辅助开发</p>
+          <h2 id="ai-title">想在自己的界面上看倾角？</h2>
+          <p>把项目和下载好的 SDK、例程一起交给 AI 编程工具，告诉它读数要用在哪里。例如给相机云台加一个倾角显示，可以这样描述。</p>
+          <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/ai-development/" target="_blank" rel="noopener noreferrer">看 AI 集成指南和 Microduck 示例 ↗</a>
+        </div>
+        <div class="ai-context">
+          <blockquote id="prompt">我在做一个相机云台。请先看项目里的 FTServo_Python 和 imu/read_slfp.py，帮我把 TTL 6DOF IMU 的横滚角和俯仰角显示在现有界面上。串口和 ID 做成配置项。先只读数据，通信中断时显示“离线”，不要驱动舵机。改好后告诉我怎么运行、怎么验证。</blockquote>
+          <button type="button" data-copy="prompt" hidden>复制给 AI</button>
+        </div>
+      </div>
+      <p class="copy-status" role="status"></p>
+    </aside>
+
+    <section id="hardware">
+      <div class="wrap section">
+        <div class="section-title">
+          <p class="eyebrow">硬件与配件</p>
+          <h2>安装孔位与随附线材</h2>
+        </div>
+        <div class="split kit-grid">
+          <article>
+            <figure class="product-photo">
+              <a href="assets/board.webp" target="_blank" rel="noopener noreferrer">
+                <img src="assets/board.webp" width="1440" height="810" loading="lazy" alt="模块正反面实拍，左侧为 SH1.0-3P 接口面，右侧为带 XYZ 轴向丝印的背面">
+              </a>
+            </figure>
+            <h3>正反面与安装方向</h3>
+            <p>四个定位孔直径 2 mm，中心距 10 × 10 mm。模块含接头高 5.2 mm，安装时可按背面的 X、Y、Z 丝印核对测量方向。</p>
+          </article>
+          <article>
+            <figure class="product-photo">
+              <a href="assets/kit.webp" target="_blank" rel="noopener noreferrer">
+                <img src="assets/kit.webp" width="1280" height="720" loading="lazy" alt="一块 TTL 6DOF IMU 和两条不同接头的三芯转接线">
+              </a>
+            </figure>
+            <h3>两条 200 mm 转接线</h3>
+            <p>两条线的模块端均为 SH1.0-3P，另一端分别为 5264-3P 和 AMP2.0-3P。按总线接口选用一条，断电后核对电源、地线和信号线的顺序再连接。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="band-tint">
+      <div class="wrap section">
+        <div class="feature-split">
+          <div>
+            <p class="eyebrow">基本参数</p>
+            <h2>TTL 6DOF IMU 产品参数</h2>
+            <p>模块出厂 ID 为 1。如果舵机已占用这个 ID，先单独连接 IMU，用 FD 软件改成空闲 ID，再接回总线。总线上各设备的 ID 要唯一，波特率要一致。共用电源时，电压须满足所有设备的要求。</p>
+            <a class="text-link" href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/" target="_blank" rel="noopener noreferrer">查看产品 Wiki ↗</a>
+          </div>
+          <dl class="spec-list">
+            <div><dt>芯片</dt><dd>LSM6DSV16XTR</dd></div>
+            <div><dt>尺寸</dt><dd>14 × 14 mm</dd></div>
+            <div><dt>含接头高度</dt><dd>5.2 mm</dd></div>
+            <div><dt>裸板重量</dt><dd>0.7 g</dd></div>
+            <div><dt>供电</dt><dd>5–28 V DC</dd></div>
+            <div><dt>出厂设置</dt><dd>TTL · 1 Mbps · ID 1</dd></div>
+          </dl>
+        </div>
+        <div class="spec-groups">
+          <details open>
+            <summary>供电、接口与安装</summary>
+            <dl class="spec-list">
+              <div><dt>工作电压</dt><dd>5–28 V DC</dd></div>
+              <div><dt>TTL 信号电平</dt><dd>3.3 V</dd></div>
+              <div><dt>工作电流</dt><dd>&lt; 10 mA</dd></div>
+              <div><dt>模块接口</dt><dd>SH1.0-3P</dd></div>
+              <div><dt>定位孔间距</dt><dd>10 × 10 mm</dd></div>
+              <div><dt>定位孔直径</dt><dd>2 mm</dd></div>
+              <div><dt>随附转接线 1</dt><dd>SH1.0-3P → 5264-3P<br>200 mm × 1</dd></div>
+              <div><dt>随附转接线 2</dt><dd>SH1.0-3P → AMP2.0-3P<br>200 mm × 1</dd></div>
+            </dl>
+          </details>
+          <details>
+            <summary>测量范围与输出</summary>
+            <dl class="spec-list">
+              <div><dt>加速度计量程</dt><dd>±2 / ±4 / ±8 / ±16 g</dd></div>
+              <div><dt>陀螺仪量程</dt><dd>±1000 / ±2000 / ±4000 °/s</dd></div>
+              <div><dt>加速度与角速度</dt><dd>每轴 16 位原始计数</dd></div>
+              <div><dt>姿态四元数</dt><dd>IMU 输出 X、Y、Z，SDK 还原 W</dd></div>
+            </dl>
+          </details>
+          <details>
+            <summary>总线与开发</summary>
+            <dl class="spec-list">
+              <div><dt>设备 ID</dt><dd>默认 1，可设为 0–253</dd></div>
+              <div><dt>参数设置</dt><dd><a href="https://wiki.lygion.ai/tutorials/fd-tool/" target="_blank" rel="noopener noreferrer">FD 软件 ↗</a>，掉电保存</dd></div>
+              <div><dt>可选波特率（bps）</dt><dd>1000000 / 500000 / 250000 / 128000 / 115200 / 76800 / 57600 / 38400</dd></div>
+              <div><dt>同步读舵机</dt><dd>飞特 HD、STS、HLS 系列 TTL 舵机</dd></div>
+              <div><dt>HLS 同步读例程</dt><dd>从地址 56 读 15 字节，不含加速度<br><a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/sync-read/" target="_blank" rel="noopener noreferrer">寄存器表 ↗</a></dd></div>
+              <div><dt>SDK 与例程</dt><dd>Python / Rust</dd></div>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="wrap section">
+        <p class="eyebrow">开发资料</p>
+        <h2>接线、调试与示例代码</h2>
+        <div class="resource-grid">
+          <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/" target="_blank" rel="noopener noreferrer">
+            <strong>产品 Wiki <span>↗</span></strong>
+            <p>硬件参数、首次接线与配置</p>
+          </a>
+          <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/python-quickstart/" target="_blank" rel="noopener noreferrer">
+            <strong>Python 快速上手 <span>↗</span></strong>
+            <p>安装 SDK，运行三维姿态查看器</p>
+          </a>
+          <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/sync-read/" target="_blank" rel="noopener noreferrer">
+            <strong>同步读与寄存器 <span>↗</span></strong>
+            <p>混合读取例程、反馈地址与量程设置</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>LYGION 灵影 · TTL 6DOF IMU</span>
+    <a href="https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/" target="_blank" rel="noopener noreferrer">产品 Wiki</a>
+    <a href="https://lygion.ai/" target="_blank" rel="noopener noreferrer">返回灵影官网 ↗</a>
+  </footer>
+  <script src="copy.js"></script>
+</body>
+</html>

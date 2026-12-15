@@ -425,6 +425,32 @@ export const products: Product[] = [
     }
   },
   {
+    slug: "ttl-6dof-imu",
+    languages: ["zh", "en"],
+    module: "bus-devices",
+    status: "prototype",
+    image: "/product-pages/TTL-6DOF-IMU/assets/cover.webp",
+    detailPath: { zh: "/product-pages/TTL-6DOF-IMU/index.html", en: "/product-pages/TTL-6DOF-IMU/en/index.html" },
+    name: { zh: "TTL 6DOF IMU 六轴惯性测量单元", en: "TTL 6DOF IMU" },
+    summary: {
+      zh: "14 × 14 mm，裸板仅 0.7 g。支持与飞特 HD、STS、HLS 系列 TTL 舵机同步读，适用于 Microduck 和舵机云台。",
+      en: "A 14 × 14 mm, 0.7 g IMU for Microduck builds and servo gimbals. Supports Sync Read with Feetech HD, STS and HLS series TTL servos."
+    },
+    description: {
+      zh: "可与飞特 STS、HLS、HD 系列 TTL 总线舵机及灵影 TTL 设备共线，一条总线可接入多块 IMU。",
+      en: "Connect multiple IMUs to the same bus as Feetech STS, HLS and HD series TTL servos and LYGION TTL devices."
+    },
+    highlights: {
+      zh: ["复用舵机总线", "HD1910 同步读", "多块 IMU 共线"],
+      en: ["Shared servo bus", "HD1910 Sync Read", "Multiple IMUs per bus"]
+    },
+    specs: {
+      zh: [{ label: "尺寸", value: "14 × 14 mm" }, { label: "供电", value: "5–28 V DC" }, { label: "出厂设置", value: "TTL · 1 Mbps · ID 1" }],
+      en: [{ label: "Footprint", value: "14 × 14 mm" }, { label: "Supply", value: "5–28 V DC" }, { label: "Factory settings", value: "TTL · 1 Mbps · ID 1" }]
+    },
+    links: { docs: "https://wiki.lygion.ai/reference/bus-devices/ttl-6dof-imu/" }
+  },
+  {
     slug: "ttl-encoder-e02",
     module: "bus-devices",
     status: "available",

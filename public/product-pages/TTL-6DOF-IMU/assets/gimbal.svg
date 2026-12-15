@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <title>Servo gimbal</title>
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="10" cy="10" r="1.2" fill="#d5dfe3"/></pattern>
+    <g id="sensor" stroke="#103d47">
+      <rect x="-18" y="-18" width="36" height="36" rx="5" fill="#006d7c"/>
+      <path d="M-10 6 0 0 10 6M0 0v-12" stroke="white" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <path fill="#ffffff" d="M0 0h640v420H0z"/>
+  <path fill="url(#dots)" d="M0 0h640v420H0z"/>
+  <g stroke="#11232c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="318" cy="361" rx="154" ry="12" stroke="none" fill="#dbdbd3"/>
+    <g transform="rotate(12 320 280)">
+      <rect x="213" y="314" width="214" height="27" rx="7" fill="white"/>
+      <rect x="264" y="272" width="112" height="42" rx="9" fill="#bec0ba"/>
+      <path d="M179 132v132q0 23 23 23h236q23 0 23-23V92h-22v166q0 7-8 7H209q-8 0-8-7V132z" fill="white"/>
+    </g>
+    <path d="M213 164h273" stroke-width="16"/>
+    <rect x="238" y="96" width="215" height="133" rx="17" fill="white"/>
+    <rect x="300" y="79" width="81" height="17" rx="5" fill="#c2c4bd"/>
+    <circle cx="330" cy="163" r="48" fill="#d6d7d1"/><circle cx="330" cy="163" r="36" fill="#242521"/>
+    <circle cx="340" cy="153" r="8" fill="#eceee9"/>
+    <use href="#sensor" x="415" y="132"/>
+    <circle cx="212" cy="164" r="23" fill="#d6d7d1"/><circle cx="212" cy="164" r="10" fill="white"/>
+    <circle cx="481" cy="164" r="23" fill="#d6d7d1"/><circle cx="481" cy="164" r="10" fill="white"/>
+    <path d="M84 232h475" stroke-dasharray="7 8" stroke-width="2" stroke="#777970"/>
+    <path d="M141 118q-25 42-7 86m-16-11 16 11 6-18m383 105q20-19 25-39m-13 9 13-9 6 14" stroke="#006d7c"/>
+  </g>
+</svg>

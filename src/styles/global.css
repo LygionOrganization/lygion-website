@@ -620,6 +620,14 @@ h1 {
   background: transparent;
 }
 
+/* Match the encoder's visual scale and blend the off-white photo into the card. */
+.product-card img[src$="/TTL-6DOF-IMU/assets/cover.webp"] {
+  width: 54%;
+  height: 54%;
+  margin: auto;
+  filter: brightness(1.02);
+}
+
 .product-card > div {
   margin-inline: 0;
   padding: 0 2px 8px;

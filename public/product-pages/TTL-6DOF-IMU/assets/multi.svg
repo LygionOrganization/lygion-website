@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <title>Multiple IMUs · TTL</title>
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="10" cy="10" r="1.2" fill="#d5dfe3"/></pattern>
+    <g id="sensor" stroke="#103d47">
+      <rect x="-18" y="-18" width="36" height="36" rx="5" fill="#006d7c"/>
+      <path d="M-10 6 0 0 10 6M0 0v-12" stroke="white" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <path fill="#ffffff" d="M0 0h640v420H0z"/>
+  <path fill="url(#dots)" d="M0 0h640v420H0z"/>
+  <g stroke="#11232c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M80 240h480m-350 0v-85m220 85v-85" stroke="#526570" stroke-width="6"/>
+    <g fill="#006d7c" stroke="white">
+      <circle cx="210" cy="240" r="9"/><circle cx="430" cy="240" r="9"/>
+    </g>
+    <use href="#sensor" transform="translate(210 122) scale(1.9)"/>
+    <use href="#sensor" transform="translate(430 122) scale(1.9) rotate(-15)"/>
+    <g stroke="none" fill="#11232c" font-size="21" font-weight="bold" text-anchor="middle" font-family="Consolas,monospace">
+      <text x="210" y="283">IMU A</text><text x="430" y="283">IMU B</text>
+      <text x="320" y="342" fill="#006d7c">TTL BUS</text>
+    </g>
+  </g>
+</svg>
