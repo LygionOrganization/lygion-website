@@ -34,7 +34,7 @@
       <nav aria-label="Page navigation">
         <a href="#role">Overview</a>
         <a href="#bus">Wiring</a>
-        <a href="#microduck">Microduck</a>
+        <a href="#microduck">Example</a>
         <a href="#start">Quick start</a>
         <a href="#hardware">Hardware</a>
         <a href="#specs">Specs</a>
@@ -50,14 +50,14 @@
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Six-axis inertial measurement unit</p>
+        <p class="eyebrow">TTL bus · Six-axis inertial measurement unit</p>
         <h1>TTL 6DOF IMU</h1>
-        <h2>Body and joint motion<br>on one servo bus</h2>
-        <p class="lead">Connect the IMU directly to the servo bus to skip the extra I²C cable. With Feetech HD1910 servos, one Sync Read request returns both body orientation and joint angles.</p>
+        <h2>Read body orientation and joint angles together</h2>
+        <p class="lead">Connect the IMU to the same TTL bus as the robot’s servos. A single Sync Read request returns both body orientation and joint angles.</p>
         <div class="actions">
           <a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-6dof-imu/" target="_blank" rel="noopener noreferrer">IMU Wiki <span>↗</span></a>
           <a class="button" href="#start">Get started <span>↓</span></a>
-          <a class="button" href="#bus">Wiring <span>↓</span></a>
+          <a class="button" href="#bus">Compare wiring <span>↓</span></a>
         </div>
         <p class="caption">Orientation quaternion · Three-axis acceleration · Three-axis angular rate</p>
       </div>
@@ -67,18 +67,18 @@
     </section>
 
     <div class="wrap metrics">
-      <div><strong>5–28 V DC</strong><span>Supply voltage</span></div>
-      <div><strong>14 × 14 mm</strong><span>Footprint, 5.2 mm tall with connector</span></div>
-      <div><strong>0.7 g</strong><span>Board weight without cables</span></div>
-      <div><strong>1 Mbps</strong><span>Default baud rate, factory ID 1</span></div>
+      <div><strong>5–28 V DC</strong><span>Input voltage range</span></div>
+      <div><strong>14 × 14 mm</strong><span>Board size</span></div>
+      <div><strong>0.7 g</strong><span>Board weight</span></div>
+      <div><strong>1 Mbps</strong><span>Default baud rate</span></div>
     </div>
 
     <section class="band-tint" id="role">
       <div class="wrap section">
         <div class="section-title" id="uses">
           <p class="eyebrow">Overview</p>
-          <h2>Measure orientation and motion on a robot</h2>
-          <p>Use the SDK to read an orientation quaternion, three-axis acceleration and angular rate. Multiple IMUs can share one TTL bus.</p>
+          <h2>Track your robot’s orientation</h2>
+          <p>Use the SDK to read the orientation quaternion, acceleration and angular velocity on all three axes. Multiple IMUs can share one TTL bus.</p>
         </div>
         <div class="three-columns role-options">
           <article>
@@ -91,13 +91,13 @@
             <span class="number">02 / Servo gimbal</span>
             <figure class="product-photo role-photo"><img src="../assets/gimbal.svg" alt="IMU on a servo gimbal’s moving platform" loading="lazy" width="640" height="420" decoding="async"></figure>
             <h3>Track camera orientation</h3>
-            <p>Mount the IMU beside the camera so the controller can correct the servo angle as the platform moves. One three-wire cable carries power and data across the pivot.</p>
+            <p>Mount the IMU beside the camera so the controller can adjust the servo angles as the platform moves. Sharing the servo bus simplifies the wiring.</p>
           </article>
           <article>
             <span class="number">03 / Multiple sensors</span>
             <figure class="product-photo role-photo"><img src="../assets/multi.svg" alt="Two IMUs sharing one TTL bus" loading="lazy" width="640" height="420" decoding="async"></figure>
-            <h3>Compare base and camera motion</h3>
-            <p>Fit an IMU to the base and another beside the camera. Assign unique IDs and align their axes. Rock the base and compare readings to see how much motion reaches the camera.</p>
+            <h3>Read multiple IMUs at once</h3>
+            <p>Connect several IMUs to one TTL bus and use Sync Read to track orientation at multiple points on the robot in the same cycle.</p>
           </article>
         </div>
       </div>
@@ -107,11 +107,11 @@
       <div class="wrap section">
         <div class="feature-split">
           <div>
-            <p class="eyebrow">Wiring comparison</p>
-            <h2>Match body motion to joint angles</h2>
+            <p class="eyebrow">TTL and I²C wiring compared</p>
+            <h2>Keep orientation and joint feedback in sync</h2>
             <p>With an I²C IMU, the controller reads the sensor and servos separately. As the robot moves faster, the gap between reads matters more.</p>
-            <p>The TTL 6DOF IMU and HD1910 can respond in the same Sync Read cycle. Log their replies together to compare body motion with joint positions.</p>
-            <p class="note">At the default 1 Mbps, Sync Read reached 332.2 Hz with 20 devices per request. Packet loss was below 0.03% in communication tests.</p>
+            <p>On a shared TTL bus, the controller reads body orientation and joint angles in the same cycle. Closely timed feedback helps the controller keep the robot stable.</p>
+            <p class="note">At the default 1 Mbps, Sync Read can reach 320 Hz with 20 devices per request. Packet loss was below 0.03% in communication tests.</p>
           </div>
           <fieldset>
             <legend>Compare connections</legend>
@@ -132,12 +132,11 @@
         <div class="rates">
           <h3>Sync Read rates at 1 Mbps</h3>
           <ul>
-            <li><span>Up to 5 devices</span><strong>1190 Hz</strong></li>
-            <li><span>10 devices</span><strong>641 Hz</strong></li>
-            <li><span>15 devices</span><strong>437.6 Hz</strong></li>
-            <li><span>20 devices</span><strong>332.2 Hz</strong></li>
+            <li><span>Up to 5 devices</span><strong>1100 Hz</strong></li>
+            <li><span>10 devices</span><strong>600 Hz</strong></li>
+            <li><span>15 devices</span><strong>420 Hz</strong></li>
+            <li><span>20 devices</span><strong>320 Hz</strong></li>
           </ul>
-          <p>Rates count completed Sync Read cycles per second. Consecutive cycles may return the same sensor values.</p>
         </div>
       </div>
     </section>
@@ -151,7 +150,7 @@
         <div>
           <p class="eyebrow">Biped robot · Wiring example</p>
           <h2>Microduck × HD1910</h2>
-          <p>Microduck leans to one side as it lifts a foot. Mount the IMU on the torso and connect it to the HD1910 bus. Log body orientation and leg joint angles in each Sync Read cycle, then compare the readings before and after foot contact to see which part of the step needs adjustment.</p>
+          <p>Use the included AMP2.0-3P adapter cable to connect the IMU to any HD1910 servo on Microduck. You can then read body orientation and joint angles in one Sync Read cycle.</p>
           <a class="text-link" href="https://github.com/pollen-robotics/microduck" target="_blank" rel="noopener noreferrer">View Microduck on GitHub ↗</a>
         </div>
       </div>
@@ -162,12 +161,12 @@
         <div class="section-title">
           <p class="eyebrow">Quick start</p>
           <h2>View live orientation in Python</h2>
-          <p>Connect the IMU to a computer with a TTL Adapter. No servo or robot controller is required. You can also try the viewer in demo mode before connecting hardware.</p>
+          <p>To test communication with the IMU, connect it to your computer using a TTL Adapter, which converts TTL serial signals to USB.</p>
         </div>
         <ol class="steps">
-          <li><h3>Set up Python</h3><p>Download the Feetech Python SDK and install the viewer dependencies in Python 3.</p></li>
-          <li><h3>Connect the IMU</h3><p>With power off, connect the adapter and IMU. Check the 5–28 V DC supply and note the serial port and device ID.</p></li>
-          <li><h3>Rotate the module</h3><p>Start the viewer and rotate the module to see the 3D model and the roll, pitch and yaw plots update.</p></li>
+          <li><h3>Set up Python</h3><p>Download the Feetech Python SDK.</p></li>
+          <li><h3>Connect the IMU</h3><p>Connect the IMU to the TTL Adapter and check that the supply voltage is 5–28 V DC.</p></li>
+          <li><h3>View live orientation</h3><p>Run the Python example and rotate the IMU to see the 3D model follow its movement.</p></li>
         </ol>
         <div class="feature-split">
           <div>
@@ -197,14 +196,14 @@
         </div>
         <div class="split developer-links">
           <article>
-            <h3>Already using RoboCore S3?</h3>
-            <p>Connect the module to the controller’s TTL bus. In the ESP32-S3 Web App, open TTL 6DOF IMU and enter the module ID (1 for a new module). Choose Start live view to see the module’s orientation on your phone.</p>
-            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-6dof-imu/robocore-s3/" target="_blank" rel="noopener noreferrer">Open the Web App guide ↗</a>
+            <h3>Configure the IMU with Feetech FD</h3>
+            <p>Use the same FD utility you use for Feetech bus servos to adjust IMU settings and view live readings.</p>
+            <a href="https://lygionorganization.github.io/lygion-wiki/en/tutorials/fd-tool/" target="_blank" rel="noopener noreferrer">Download FD and read the setup guide ↗</a>
           </article>
           <article>
-            <h3>Read motion in your own code</h3>
-            <p>The Python example returns roll, pitch and a quaternion in one record. In your project, reuse the existing serial port, read by device ID and check each axis against the mounting orientation.</p>
-            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-6dof-imu/integration/" target="_blank" rel="noopener noreferrer">Get the Python reader ↗</a> ·
+            <h3>Use IMU readings in your project</h3>
+            <p>The Python and Rust examples show how to read IMU data in your own code.</p>
+            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-6dof-imu/integration/" target="_blank" rel="noopener noreferrer">Download the single-frame read example ↗</a> ·
             <a href="https://github.com/ftservo/FTServo_Python/tree/main/imu" target="_blank" rel="noopener noreferrer">Python ↗</a> · <a href="https://github.com/ftservo/FTServo_Rust/tree/master/examples/imu" target="_blank" rel="noopener noreferrer">Rust ↗</a> · <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-6dof-imu/sync-read/" target="_blank" rel="noopener noreferrer">Sync Read guide ↗</a>
           </article>
         </div>
@@ -236,12 +235,12 @@
         <div class="split kit-grid">
           <article>
             <figure class="product-photo">
-              <a href="../assets/board.webp" target="_blank" rel="noopener noreferrer">
-                <img src="../assets/board.webp" width="1440" height="810" loading="lazy" alt="Front with SH1.0-3P connector on the left and reverse with XYZ axis markings on the right">
+              <a href="../assets/dimensions-en.webp" target="_blank" rel="noopener noreferrer">
+                <img src="../assets/dimensions-en.webp" width="1600" height="900" loading="lazy" alt="Front and back of the 14 × 14 mm IMU, 5.2 mm tall with the connector, with four 2 mm mounting holes on a 10 × 10 mm pattern">
               </a>
             </figure>
-            <h3>Front and back of the board</h3>
-            <p>The four 2 mm holes are spaced 10 mm apart on both axes. The board is 5.2 mm tall including the connector. Use the X, Y and Z markings on the back to check sensor orientation.</p>
+            <h3>Dimensions</h3>
+            <p>The board measures 14 × 14 mm and is 5.2 mm tall including the connector. The four mounting holes are 2 mm in diameter, spaced 10 mm center to center on both axes. Use the X, Y and Z markings on the back to check sensor orientation.</p>
           </article>
           <article>
             <figure class="product-photo">
@@ -249,8 +248,8 @@
                 <img src="../assets/kit.webp" width="1280" height="720" loading="lazy" alt="TTL 6DOF IMU and two three-wire adapter cables with different bus connectors">
               </a>
             </figure>
-            <h3>Two 200 mm adapter cables</h3>
-            <p>Both cables have an SH1.0-3P plug at the IMU end. Choose the 5264-3P or AMP2.0-3P plug to match the bus. With power off, check the power, ground and signal pins before connecting.</p>
+            <h3>Connector and included cables</h3>
+            <p>Both 200 mm cables plug into the IMU’s SH1.0-3P connector. Choose the other end to match your servo.<br>5264-3P for servos such as the STS3215<br>AMP2.0-3P for servos such as the HD1910</p>
           </article>
         </div>
       </div>
@@ -271,7 +270,6 @@
             <div><dt>Height with connector</dt><dd>5.2 mm</dd></div>
             <div><dt>Board weight</dt><dd>0.7 g</dd></div>
             <div><dt>Supply</dt><dd>5–28 V DC</dd></div>
-            <div><dt>Factory settings</dt><dd>TTL · 1 Mbps · ID 1</dd></div>
           </dl>
         </div>
         <div class="spec-groups">
@@ -304,7 +302,6 @@
               <div><dt>Configuration</dt><dd><a href="https://lygionorganization.github.io/lygion-wiki/en/tutorials/fd-tool/" target="_blank" rel="noopener noreferrer">FD utility ↗</a><br>Retained after power-off</dd></div>
               <div><dt>Baud rates (bps)</dt><dd>1000000 / 500000 / 250000 / 128000 / 115200 / 76800 / 57600 / 38400</dd></div>
               <div><dt>Sync Read servos</dt><dd>Feetech HD, STS and HLS series TTL servos</dd></div>
-              <div><dt>HLS Sync Read example</dt><dd>15 bytes from address 56, excluding acceleration<br><a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-6dof-imu/sync-read/" target="_blank" rel="noopener noreferrer">Register map ↗</a></dd></div>
               <div><dt>SDKs and examples</dt><dd>Python / Rust</dd></div>
             </dl>
           </details>
