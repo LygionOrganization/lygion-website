@@ -398,29 +398,29 @@ export const products: Product[] = [
       zh: "/product-pages/TTL-Stepper-Driver-A/index.html",
       en: "/product-pages/TTL-Stepper-Driver-A/en/index.html"
     },
-    name: { zh: "TTL Stepper Driver (A) 步进电机总线控制驱动板", en: "TTL Stepper Driver (A)" },
+    name: { zh: "TTL Stepper Driver (A) 步进电机总线驱动板", en: "TTL Stepper Driver (A)" },
     summary: {
-      zh: "让上位机通过位置、速度和电流等指令控制步进电机，驱动板负责底层脉冲与速度插值。",
-      en: "A TTL bus stepper driver that accepts position, speed, and current commands while handling pulse output internally."
+      zh: "每个双极步进电机接一块驱动板，通过一条 TTL 总线就能同时控制多个电机。",
+      en: "Connect one board per bipolar stepper motor and control multiple motors over a single TTL bus."
     },
     description: {
-      zh: "适合机器人关节、丝杆机构、小型移动底盘和自动化设备，减少上位机持续输出脉冲的负担。",
-      en: "Designed for joints, lead screw mechanisms, compact mobile bases, and automation equipment."
+      zh: "主控按 ID 发送指令，驱动板负责输出脉冲和控制加减速。可用于丝杆定位、分度盘转位和移动底盘的定距行驶与定角转向。",
+      en: "The controller addresses each board by ID. The board generates pulses and handles acceleration for lead screws, indexing tables and mobile robots."
     },
     highlights: {
-      zh: ["TTL 总线控制", "板端运动控制", "适合步进电机系统"],
-      en: ["TTL bus control", "On-board motion control", "For stepper motor systems"]
+      zh: ["多个电机共用一条总线", "四种运行模式", "步进模式单次最多 32,768 步"],
+      en: ["Multiple motors on one bus", "Four operating modes", "Up to 32,768 steps per move in step mode"]
     },
     specs: {
       zh: [
-        { label: "定位", value: "步进电机驱动板" },
-        { label: "控制", value: "位置 / 速度 / 电流指令" },
-        { label: "详情页", value: "静态资料包 HTML" }
+        { label: "适用电机", value: "双极步进电机" },
+        { label: "运行模式", value: "位置 / 速度 / 从动同步 / 步进" },
+        { label: "最大相电流", value: "1.5 A" }
       ],
       en: [
-        { label: "Role", value: "Stepper motor driver" },
-        { label: "Control", value: "Position / speed / current commands" },
-        { label: "Detail page", value: "Static HTML package" }
+        { label: "Motor type", value: "Bipolar stepper motor" },
+        { label: "Operating modes", value: "Position / Speed / EDS follower / Step" },
+        { label: "Max. phase current", value: "1.5 A" }
       ]
     }
   },

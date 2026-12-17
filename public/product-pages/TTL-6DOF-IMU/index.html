@@ -111,7 +111,7 @@
             <h2>姿态与关节角度完美同步</h2>
             <p>用 I²C 接 IMU，主控要分别读取传感器和关节反馈。机器人动作越快，IMU 与关节的反馈的时间差影响就越大。</p>
             <p>把 IMU 并入 TTL 总线，快速读取同一时刻的机身姿态和关节角度，反馈越精准机器人运动越稳定。</p>
-            <p class="note">默认 1 Mbps 下，每轮读取 20 台设备，同步读频率可达 320 Hz。通信测试中，丢包率低于 0.03%。</p>
+            <p class="note">默认 1 Mbps 下，每轮读取 20 个设备，同步读频率可达 320 Hz。通信测试中，丢包率低于 0.03%。</p>
           </div>
           <fieldset>
             <legend>切换接线方式</legend>
@@ -132,10 +132,10 @@
         <div class="rates">
           <h3>1 Mbps 下的同步读频率</h3>
           <ul>
-            <li><span>5 台及以内</span><strong>1100 Hz</strong></li>
-            <li><span>10 台设备</span><strong>600 Hz</strong></li>
-            <li><span>15 台设备</span><strong>420 Hz</strong></li>
-            <li><span>20 台设备</span><strong>320 Hz</strong></li>
+            <li><span>5 个及以内</span><strong>1100 Hz</strong></li>
+            <li><span>10 个设备</span><strong>600 Hz</strong></li>
+            <li><span>15 个设备</span><strong>420 Hz</strong></li>
+            <li><span>20 个设备</span><strong>320 Hz</strong></li>
           </ul>
         </div>
       </div>

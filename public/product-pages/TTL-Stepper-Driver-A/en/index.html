@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TTL Stepper Driver (A) | TTL Bus Stepper Motor Driver | LYGION</title>
-  <meta name="description" content="TTL Stepper Driver (A) is a compact TTL bus stepper motor driver for robot joints, lead screws, wheels, turntables, and synchronized multi-axis mechanisms.">
-  <meta name="keywords" content="TTL Stepper Driver A, TTL bus stepper driver, robot stepper motor driver, lead screw control, synchronized stepper control">
+  <title>TTL Stepper Driver (A) | Multi-motor control over one TTL bus | LYGION</title>
+  <meta name="description" content="Control up to 253 stepper motors over one TTL bus with position, speed, EDS follower and step modes. Share the bus with FEETECH TTL bus servos and other LYGION TTL devices.">
+  <meta name="keywords" content="TTL Stepper Driver (A),bipolar stepper motor driver,TTL bus,multi-motor control,step mode,indexing table,mobile robot">
   <link rel="canonical" href="https://lygion.ai/product-pages/TTL-Stepper-Driver-A/en/index.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://lygion.ai/product-pages/TTL-Stepper-Driver-A/index.html">
+  <link rel="alternate" hreflang="en" href="https://lygion.ai/product-pages/TTL-Stepper-Driver-A/en/index.html">
   <link rel="icon" type="image/png" href="../../../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script type="application/ld+json">
@@ -15,283 +17,290 @@
     "@type": "Product",
     "name": "TTL Stepper Driver (A)",
     "brand": { "@type": "Brand", "name": "LYGION" },
-    "description": "A compact TTL bus stepper motor driver for position, velocity, and synchronized motion control.",
-    "category": "Robot stepper motor driver",
-    "image": "https://lygion.ai/product-pages/TTL-Stepper-Driver-A/assets/hero.webp"
+    "description": "Control up to 253 stepper motors over one TTL bus with position, speed, EDS follower and step modes. Share the bus with FEETECH TTL bus servos and other LYGION TTL devices.",
+    "category": "Stepper motor driver",
+    "image": "https://lygion.ai/product-pages/TTL-Stepper-Driver-A/assets/hero-2.webp"
   }
   </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="https://lygion.ai/en/" aria-label="Back to LYGION">
-        <span class="brand-mark"><img src="/assets/lygion-logo-mark.png" alt=""></span>
-        <span><strong>LYGION</strong><small>Robot hardware and open ecosystem</small></span>
+  <header>
+    <div class="wrap bar">
+      <a href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer" class="brand" aria-label="LYGION home">
+        <span><img src="../../../assets/lygion-logo-mark.png" width="24" height="24" alt=""></span>LYGION
       </a>
-      <nav aria-label="Page navigation">
-        <a href="#why">Benefits</a>
+      <nav aria-label="On this page">
+        <a href="#system">Wiring</a>
+        <a href="#fd">FD setup</a>
         <a href="#modes">Modes</a>
-        <a href="#system">Integration</a>
-        <a href="#quickstart">Quick Start</a>
-        <a href="#interfaces">Interfaces</a>
-        <a href="#specs">Specs</a>
-        <a href="#package">Package</a>
-        <a class="store-link" href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">Taobao Store</a>
-        <a class="language-switch" href="../index.html" lang="zh-CN">中文</a>
-        <a class="nav-cta" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
+        <a href="#cases">Applications</a>
+        <a href="#specs">Specifications</a>
+        <a href="#quickstart">SDKs</a>
       </nav>
+      <div class="tools">
+        <a href="https://lm36lm9sgacig91fy3g1p7hpkfvgwp7.taobao.com/shop/view_shop.htm" target="_blank" rel="noopener noreferrer">Taobao</a>
+        <a class="lang" href="../index.html" lang="zh-CN">中文</a>
+        <a class="wiki" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
+      </div>
     </div>
   </header>
-
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">TTL STEPPER DRIVER</p>
-          <h1>Put stepper motors on the robot bus</h1>
-          <h3>TTL Stepper Driver (A)</h3>
-          <p class="lead">A TTL bus stepper driver for robot applications. The host sends position, speed, current, and mode commands; the driver handles the low-level motion control.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#modes">View Control Modes</a>
-            <a class="button secondary" href="#specs">View Key Specs</a>
-          </div>
-          <ul class="quick-specs" aria-label="Key specifications">
-            <li><strong>1 Mbps</strong><span>Default TTL bus rate</span></li>
-            <li><strong>DC 9-26V</strong><span>Motor power input</span></li>
-            <li><strong>1.5A</strong><span>Maximum phase current</span></li>
-          </ul>
+    <section class="wrap hero">
+      <div>
+        <p class="label">Stepper motor driver</p>
+        <h1>TTL Stepper Driver (A)</h1>
+        <p class="tagline">Control multiple motors over one TTL bus.</p>
+        <p class="lead">Choose from four control modes and share one bus with other devices to simplify your robot’s control system.</p>
+        <div class="actions">
+          <a class="button" href="#system">See the wiring <span aria-hidden="true">↓</span></a>
+          <a class="button outline" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Product Wiki <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="hero-media">
-          <img src="../assets/hero-kit.webp" alt="TTL Stepper Driver (A) bus stepper motor driver kit">
-          <figcaption><span>TTL Stepper Driver (A)</span> Position / velocity / synchronized control</figcaption>
-        </figure>
+      </div>
+      <div class="gallery" role="group" aria-label="Product photos">
+        <input type="radio" id="view-0" name="view" checked>
+        <label for="view-0"><img src="../assets/hero-2.webp" width="1762" height="1000" alt="Angled view of the driver" decoding="async"></label>
+        <img src="../assets/hero-2.webp" width="1762" height="1000" alt="Angled view of the driver" fetchpriority="high">
+        <input type="radio" id="view-1" name="view">
+        <label for="view-1"><img src="../assets/hero.webp" width="1600" height="948" alt="Front view of the board and connectors" decoding="async"></label>
+        <img src="../assets/hero.webp" width="1600" height="948" alt="Front view of the board and connectors" decoding="async">
+        <input type="radio" id="view-2" name="view">
+        <label for="view-2"><img src="../assets/hero-kit.webp" width="1594" height="1000" alt="Driver wired to a bipolar stepper motor" decoding="async"></label>
+        <img src="../assets/hero-kit.webp" width="1594" height="1000" alt="Driver wired to a bipolar stepper motor" decoding="async">
+      </div>
+    </section>
+    <ul class="facts wrap" aria-label="Key specifications">
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></svg>
+        <div><strong>9–26 V</strong>DC input</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13h4l4-10 4 18 4-11 2 3h2"/></svg>
+        <div><strong>1.5 A</strong>Max. phase current</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h19l-5-5M22 16H3l5 5"/></svg>
+        <div><strong>1 Mbps</strong>Default bus speed</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h5v-6h5V9h5V4h5"/></svg>
+        <div><strong>1/32</strong>Finest microstep</div>
+      </li>
+    </ul>
+
+    <section class="wrap section split" id="system">
+      <div id="why">
+        <p class="label">Multi-motor control</p>
+        <h2>One controller, up to 253 stepper motors</h2>
+        <p class="bus-intro">Give each driver a unique ID. Control one motor at a time or set individual angles or speeds for several motors in one command.</p>
+        <ol>
+          <li><h3>Connect the computer via USB</h3><p>Connect the PC to the TTL Adapter (A) with a USB data cable. The adapter passes commands from the computer to the TTL bus.</p></li>
+          <li><h3>Example with four drivers on one hub</h3><p>Use the inter-board cable to connect the adapter to the TTL-5264 8P Hub (A). Plug each driver into one of the hub’s eight device ports.</p></li>
+          <li><h3>Wire the motors and power supply</h3><p>Connect one motor to each driver. The external supply plugs into the hub, which distributes power to all four drivers. USB carries data only in this setup.</p></li>
+        </ol>
+        <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/hardware-wiring/" target="_blank" rel="noopener noreferrer">Open the wiring guide ↗</a>
+      </div>
+      <figure class="bus">
+        <div class="ids" aria-hidden="true"><span>ID 1</span><span>ID 2</span><span>ID 3</span><span>ID 4</span></div>
+        <div class="circuit">
+          <img src="../assets/multi-driver-bus.webp" width="1584" height="1000" alt="TTL Adapter at lower left linked to the TTL-5264 8P Hub on the right, with one motor per driver" loading="lazy">
+          <span aria-hidden="true">A</span><span aria-hidden="true">B</span>
+        </div>
+        <figcaption>
+          <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-adapter-a/" target="_blank" rel="noopener noreferrer"><b>A</b> TTL Adapter (A) ↗</a>
+          <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/hub-boards/ttl-5264-8p-hub-a/" target="_blank" rel="noopener noreferrer"><b>B</b> TTL-5264 8P Hub (A) ↗</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap section split fd" id="fd">
+      <div>
+        <p class="label">FD for Windows</p>
+        <h2>Test a motor without writing code</h2>
+        <p>Open FD on Windows and select a motor by ID, just as you would a bus servo. Set a target position and speed, then watch the motor move.</p>
+        <h3>Set device IDs</h3>
+        <p>Connect one driver at a time for initial setup. Search for the device, then change and save its ID on the Programming tab. For the four boards above, use IDs 1 through 4.</p>
+        <h3>Test a motor and check the graph</h3>
+        <p>Reconnect all four boards and search again. Select ID 1 and run a low-speed test on the Debug tab. Only motor 1 moves, and the graph shows its position and speed.</p>
+        <p class="note">The driver can share a bus with FEETECH TTL bus servos and other LYGION TTL devices. Set the same baud rate on all devices and give each a unique ID.</p>
+        <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/tutorials/fd-tool/" target="_blank" rel="noopener noreferrer">Get FD and read the setup guide ↗</a>
+      </div>
+      <div class="screens" role="group" aria-label="FD screenshots">
+        <input type="radio" id="debug" name="screen" checked>
+        <label for="debug">Motion and feedback</label>
+        <img src="../assets/fd-software-a-en.webp" width="929" height="729" alt="FD example showing IDs 1 through 4 with ID 1 selected for the position and speed graph" loading="lazy">
+        <input type="radio" id="program" name="screen">
+        <label for="program">ID and parameters</label>
+        <img src="../assets/fd-software-b-en.webp" width="927" height="729" alt="FD Programming example listing IDs 1 through 4 and showing the settings for ID 1" loading="lazy">
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Product highlights">
-      <div class="container proof-grid">
-        <div><strong>Bus Control</strong><span>Control stepper motors like bus servos.<br>Simple to use and easy to expand.</span></div>
-        <div><strong>Position / Velocity</strong><span>Precise joint positioning and continuous wheel rotation.<br>Velocity mode supports heartbeat protection for safer wheel applications.</span></div>
-        <div><strong>Sync Interface</strong><span>Suitable for dual lead screws, lifting stages, and synchronized multi-axis mechanisms.</span></div>
-        <div><strong>Limit Protection</strong><span>Low-level limit and motion boundary protection.</span></div>
+    <section class="soft section" id="modes">
+      <div class="wrap">
+        <p class="label">Operating modes</p>
+        <h2>Four ways to move</h2>
+        <div class="modes">
+          <article>
+            <img src="../assets/position-mode-delta.webp" width="1434" height="1000" alt="Stepper-driven delta robot" loading="lazy">
+            <div>
+              <span class="mode">Mode 0</span>
+              <h3>Position mode</h3>
+              <p>Set a target position for a robot joint or lead screw. The motor stops when it reaches the target.</p>
+            </div>
+          </article>
+          <article>
+            <img src="../assets/speed-mode-swerve.webp" width="1392" height="1000" alt="Steerable wheel module with stepper motors and drivers" loading="lazy">
+            <div>
+              <span class="mode">Mode 1</span>
+              <h3>Speed mode</h3>
+              <p>Set a speed and direction to keep a wheel or conveyor running. Enable heartbeat protection to stop the motor if commands time out.</p>
+            </div>
+          </article>
+          <article>
+            <img src="../assets/sync-mode-leadscrew.webp" width="1800" height="930" alt="Synchronized twin lead screws on a lift" loading="lazy">
+            <div>
+              <span class="mode">Mode 2</span>
+              <h3>EDS follower mode</h3>
+              <p>Link the boards through their EDS ports. Command the lead driver and the other follows to keep the lift’s two lead screws in sync.</p>
+            </div>
+          </article>
+          <article>
+            <img src="../assets/drive.webp" width="1120" height="630" alt="Lyo-D42 chassis with a wheel module removed" loading="lazy">
+            <div>
+              <span class="mode">Mode 3</span>
+              <h3>Step mode</h3>
+              <p>Choose a direction and move up to 32,768 steps per command. Repeat the move to advance an indexing table one station at a time in the same direction.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="why" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">WHAT IT SOLVES</p>
-          <h2>Control multiple stepper motors with less low-level code</h2>
-          <p>Traditional stepper control requires the controller to continuously generate pulses and handle speed curves, limits, and synchronization. TTL Stepper Driver (A) moves these tasks into the driver, so the host can send simple TTL bus commands instead.</p>
-        </div>
-        <div class="benefit-grid">
-          <article><span class="card-index">01</span><h3>Stepper motors as bus devices</h3><p>Multiple drivers can use independent IDs and share the same TTL bus, reducing wiring and software complexity.</p><strong>Multi-device control</strong></article>
-          <article><span class="card-index">02</span><h3>Smoother start and stop</h3><p>Speed and acceleration parameters are handled by the driver, reducing sudden mechanical shock.</p><strong>More controlled motion</strong></article>
-          <article><span class="card-index">03</span><h3>Limit handling at the driver</h3><p>Minimum and maximum limit inputs can stop dangerous motion directions without constant polling from the application layer.</p><strong>Safer mechanisms</strong></article>
-          <article><span class="card-index">04</span><h3>Readable driver state</h3><p>Read position, speed, voltage, temperature, motion state, and other status values for debugging and higher-level control.</p><strong>Observable motion system</strong></article>
-        </div>
+    <section class="section wrap" id="cases">
+      <p class="label">Applications</p>
+      <h2>On the assembly line and on the move</h2>
+      <div class="cases">
+        <article>
+          <img src="../assets/fixture_download.webp" width="1600" height="1200" alt="PCB panel programming fixtures on the production line" loading="lazy">
+          <span class="mode">Mode 0 · Position</span>
+          <h3>Aligning a programmer with a PCB panel</h3>
+          <p>This fixture runs for extended periods on the production line. Before each programming cycle, a stepper motor turns the lead screw to align the programmer with the contacts on the PCB panel.</p>
+        </article>
+        <article>
+          <img src="../assets/indoor-transport.webp" width="1120" height="630" alt="A mobile robot on a Lyo-D42 chassis transporting bins indoors" loading="lazy">
+          <span class="mode">Mode 1 · Speed &nbsp; / &nbsp; Mode 3 · Step</span>
+          <h3>Positioning the <span class="model">Lyo-D42</span> on final approach</h3>
+          <p>The Lyo-D42 travels in speed mode for long stretches. Near the destination, step mode controls the remaining distance and turn angle so the chassis stops in position, facing the right way.</p>
+        </article>
       </div>
     </section>
 
-    <section id="modes" class="section soft-section">
-      <div class="container split-layout">
+    <section class="wrap section hardware" id="specs">
+      <p class="label">Hardware</p>
+      <h2>Specifications and dimensions</h2>
+      <div class="split">
         <div>
-          <p class="eyebrow">CONTROL MODES</p>
-          <h2>Three useful motion modes on one board</h2>
-          <div class="scene-list">
-            <div><strong>Position Mode</strong><span>Control absolute position and multi-turn motion for robot joints, turntables, and lead screw stages.</span></div>
-            <div><strong>Velocity Mode</strong><span>Continuous forward and reverse rotation with configurable speed and acceleration for wheels and conveyors.</span></div>
-            <div><strong>Slave / Sync Mode</strong><span>Use sync input and output signals to keep multiple motors moving together.</span></div>
-          </div>
+          <dl>
+              <div><dt>Motor type</dt><dd>Bipolar stepper motor</dd></div>
+              <div><dt>Common size</dt><dd>42 series, body length ≤ 40 mm</dd></div>
+              <div><dt>Input voltage</dt><dd>9–26 V DC</dd></div>
+              <div><dt>Max. phase current</dt><dd>1.5 A</dd></div>
+              <div><dt>Communication</dt><dd>Single-wire TTL, 1 Mbps by default</dd></div>
+              <div><dt>Microstepping</dt><dd>1, 1/2, 1/4, 1/8, 1/16, 1/32</dd></div>
+              <div><dt>Status</dt><dd>Position, speed, voltage, temperature and motion status</dd></div>
+              <div><dt>Protection</dt><dd>Overvoltage, undervoltage, overheating, limit switches and heartbeat timeout</dd></div>
+            </dl>
+          <p class="note">Choose a motor rated at 1.5 A per phase or less. Sustained high current may trigger thermal protection.</p>
         </div>
-        <figure class="image-card">
-          <img src="../assets/position-mode-delta.webp" alt="TTL Stepper Driver (A) driving a Delta robot arm in position mode">
-          <figcaption>Position mode example: send a target position over the bus and let the driver move the mechanism.</figcaption>
+        <figure class="drawing">
+          <img src="../assets/ttlsd_de.webp" width="1250" height="1158" alt="Board outline 38 × 38 mm, 31 mm mounting hole spacing, 3 mm hole diameter" loading="lazy">
+          <figcaption>Board size · 38 × 38 mm</figcaption>
         </figure>
       </div>
-      <div class="function-gallery media-gallery">
-        <figure class="image-card">
-          <img src="../assets/position-mode-delta.webp" alt="Position mode application">
-          <figcaption>Position mode: joints, turntables, and lead screw positioning.</figcaption>
-        </figure>
-        <figure class="image-card">
-          <img src="../assets/speed-mode-swerve.webp" alt="Velocity mode swerve wheel application">
-          <figcaption>Velocity mode: wheel modules, conveyors, and continuous rotation.</figcaption>
-        </figure>
-        <figure class="image-card">
-          <img src="../assets/sync-mode-leadscrew.webp" alt="Synchronized lead screw application">
-          <figcaption>Sync mode: dual lead screws and synchronized multi-axis mechanisms.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="system" class="section dark-section">
-      <div class="container split-layout reverse">
-        <figure class="image-card dark-card">
-          <img src="../assets/wiring-system.webp" alt="TTL Stepper Driver (A) complete TTL bus wiring">
-        </figure>
-        <div>
-          <p class="eyebrow">TTL BUS SYSTEM</p>
-          <h2>Works with common robot controllers</h2>
-          <p>PCs, Raspberry Pi, Jetson, and other SBCs can connect through TTL Adapter (A) over USB. ESP32, STM32, and other MCUs can connect through UART-to-single-wire-TTL hardware. Multiple drivers, encoders, and other TTL bus devices can form a shared low-level motion and sensing network.</p>
-          <div class="system-grid">
-            <div><strong>PC / SBC</strong><span>Use Python on a robot host to control multiple bus devices directly.</span></div>
-            <div><strong>MCU Controller</strong><span>Use C++ for embedded real-time motion control on ESP32, STM32, and similar controllers.</span></div>
-            <div><strong>Mixed Devices</strong><span>Work together with TTL encoders, bus servos, and other compatible devices.</span></div>
-          </div>
-          <a class="text-link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Open Wiki wiring and software guide</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="quickstart" class="section quickstart-section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">EASY TO START</p>
-          <h2>Detailed tutorials for faster bring-up</h2>
-          <p>The Wiki provides FD software usage, Python quickstart, and C++ / Arduino examples. New users can first verify device connection and ID configuration, then test position, speed, limit, and synchronization behavior.</p>
-        </div>
-        <div class="workflow-grid">
-          <article><span>STEP 01</span><h3>Wire the basics</h3><p>Connect the stepper motor, power input, and TTL Adapter (A).</p></article>
-          <article><span>STEP 02</span><h3>Set the ID</h3><p>Devices on the same bus must use different IDs, so configure the ID before multi-device use.</p></article>
-          <article><span>STEP 03</span><h3>Run examples</h3><p>Use the open SDK and examples from the Wiki to control the motor from Python or C++.</p></article>
-        </div>
-        <div class="software-panel">
+      <details id="interfaces">
+        <summary>Board connectors</summary>
+        <div class="split">
           <div>
-            <p class="eyebrow">FD SOFTWARE</p>
-            <h3>Visual setup and debugging</h3>
-            <p>FD software is a useful first-step verification tool: confirm the device is online, change ID, tune current, speed, acceleration, and mode parameters, then move the settings into your program.</p>
+            <dl>
+              <div><dt>5264-3P</dt><dd>Power and single-wire TTL bus</dd></div>
+              <div><dt>XH2.54-4P</dt><dd>Motor (A+, A−, B−, B+)</dd></div>
+              <div><dt>XH2.54-3P × 2</dt><dd>Limit switches (optional)</dd></div>
+              <div><dt>GH1.25-3P × 2</dt><dd>EDS sync input and output (optional)</dd></div>
+              <div><dt>HC1.25-3P</dt><dd>TTL encoder (optional)</dd></div>
+            </dl>
+            <p class="note">When a limit switch trips, the driver blocks further motion in that direction. The controller reads the encoder directly over the bus.</p>
           </div>
-          <div class="example-grid">
-            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer"><strong>Python Control</strong><span>Set IDs, switch modes, control motion, and read status from PC, Raspberry Pi, Jetson, and RK platforms.</span></a>
-            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer"><strong>C++ / Arduino</strong><span>Integrate the driver with ESP32, STM32, and other embedded controllers.</span></a>
-            <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer"><strong>Limits / Homing / Heartbeat</strong><span>Use low-level protection for lead screws, lifts, turntables, and continuous wheel motion.</span></a>
-          </div>
-        </div>
-        <div class="function-gallery media-gallery software-gallery">
-          <figure class="image-card">
-            <img src="../assets/fd-software-a-en.webp" alt="FD software detecting TTL Stepper Driver device">
-            <figcaption>Confirm that the driver is online and check its ID and communication state.</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/fd-software-b-en.webp" alt="FD software parameter view for TTL Stepper Driver">
-            <figcaption>Visual parameters and status reduce first-time debugging effort.</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/multi-driver-bus.webp" alt="Multiple TTL Stepper Drivers on the same bus">
-            <figcaption>Multiple drivers can share one TTL bus for multi-axis robot mechanisms.</figcaption>
+          <figure class="board">
+            <img src="../assets/hero.webp" alt="Connector locations on the driver board">
+            <svg viewBox="0 0 440 360">
+              <path d="M220 40V94M42 146H89L118 161M306 153H328L352 129H418M306 206H341L351 215H418M184 267V307H257V267M220 307V320M220 237H317L340 247H418"/>
+              <g><circle cx="220" cy="94" r="4"/><circle cx="118" cy="161" r="4"/><circle cx="306" cy="153" r="4"/><circle cx="306" cy="206" r="4"/><circle cx="184" cy="267" r="4"/><circle cx="257" cy="267" r="4"/><circle cx="220" cy="237" r="4"/></g>
+              <text x="220" y="30">TTL bus and power</text>
+              <text x="54" y="137">Motor</text>
+              <text x="384" y="94">EDS out<tspan x="384" dy="23">(optional)</tspan></text>
+              <text x="384" y="180">EDS in<tspan x="384" dy="23">(optional)</tspan></text>
+              <text x="384" y="270">Encoder<tspan x="384" dy="23">(optional)</tspan></text>
+              <text x="220" y="345">Limits<tspan> (optional)</tspan></text>
+            </svg>
           </figure>
         </div>
-      </div>
+      </details>
+      <details id="package">
+        <summary>Package contents</summary>
+        <div class="split">
+          <dl>
+              <div><dt>TTL Stepper Driver (A)</dt><dd>× 1</dd></div>
+              <div><dt>5264-3P cable, 25 cm</dt><dd>× 1</dd></div>
+              <div><dt>Motor cable, 25 cm</dt><dd>× 1</dd></div>
+              <div><dt>GH1.25-3P cable, 30 cm</dt><dd>× 1</dd></div>
+              <div><dt>Aluminum heat sink</dt><dd>× 1</dd></div>
+              <div><dt>Silicone thermal pad</dt><dd>× 1</dd></div>
+              <div><dt>Round-head screws M1.4 × 7</dt><dd>× 3</dd></div>
+              <div><dt>Nuts M1.4 × 1.4 × 2.3</dt><dd>× 6</dd></div>
+              <div><dt>Washers 3 × 6 × 1.5</dt><dd>× 2</dd></div>
+            </dl>
+          <img src="../assets/package.webp" width="1588" height="1000" alt="Driver board, cables, heat sink, thermal pad and fasteners" loading="lazy">
+        </div>
+        <p class="note">Stepper motors, the TTL Adapter, the TTL-5264 8P Hub and the power supply are sold separately.</p>
+      </details>
     </section>
 
-    <section id="interfaces" class="section">
-      <div class="container install-layout">
-        <div>
-          <p class="eyebrow">BOARD INTERFACES</p>
-          <h2>Common motion interfaces on one compact board</h2>
-          <div class="install-grid">
-            <div><strong>5264-3P</strong><span>Power input and single-wire TTL bus communication.</span></div>
-            <div><strong>XH2.54-4P</strong><span>Bipolar stepper motor phases A+, A-, B-, B+.</span></div>
-            <div><strong>XH2.54-3P x2</strong><span>Minimum and maximum limit switch inputs. Optional.</span></div>
-            <div><strong>GH1.25-3P x2</strong><span>Sync control signal input and output. Optional.</span></div>
-            <div><strong>HC1.25-3P</strong><span>TTL Encoder can be placed on the same bus for the controller to read. Optional.</span></div>
-          </div>
+    <section class="resources section" id="quickstart">
+      <div class="wrap">
+        <p class="label">Development</p>
+        <h2>Open-source SDKs and examples</h2>
+        <p>Use our open-source SDKs and examples to add stepper motor control to your project. Just set the target position or speed. The driver generates the step pulses automatically.</p>
+        <div class="sdk-grid">
+          <article>
+            <h3>Python SDK</h3>
+            <p>Connect a PC, Raspberry Pi, Jetson or other host to the adapter via USB. Use the examples to read motor status or send different target positions to multiple motors in one command.</p>
+            <div>
+              <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/python-quickstart/" target="_blank" rel="noopener noreferrer">View examples ↗</a>
+              <a class="link" href="https://github.com/LygionOrganization/lygion_devs_py" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
+            </div>
+          </article>
+          <article>
+            <h3>C++ / Arduino</h3>
+            <p>Connect a controller such as an ESP32 or STM32 to the adapter via UART. The synchronized control examples show how to set individual angles or speeds for multiple motors in one command.</p>
+            <div>
+              <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/cpp-arduino/" target="_blank" rel="noopener noreferrer">View examples ↗</a>
+              <a class="link" href="https://github.com/LygionOrganization/lygion_devs_cpp" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
+            </div>
+          </article>
         </div>
-        <figure class="image-card">
-          <img src="../assets/limit-switch.webp" alt="TTL Stepper Driver (A) limit switch wiring">
-          <figcaption>Limit switches help the driver handle motion boundaries at the low level.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="specs" class="section soft-section">
-      <div class="container specs-layout">
-        <div>
-          <p class="eyebrow">SPECIFICATIONS</p>
-          <h2>Key Specs</h2>
-          <div class="spec-list">
-            <div><span>Motor Type</span><strong>Bipolar stepper motor</strong></div>
-            <div><span>Input Voltage</span><strong>DC 9-26V</strong></div>
-            <div><span>Max Phase Current</span><strong>1.5A</strong></div>
-            <div><span>Communication</span><strong>Single-wire TTL, default 1 Mbps</strong></div>
-            <div><span>Control Modes</span><strong>Position / Velocity / Slave sync mode</strong></div>
-            <div><span>Microstepping</span><strong>1, 1/2, 1/4, 1/8, 1/16, 1/32</strong></div>
-            <div><span>Readable Status</span><strong>Target position, speed, voltage, temperature, motion state</strong></div>
-            <div><span>Protection</span><strong>Over-voltage / under-voltage / over-temperature / limit / heartbeat protection</strong></div>
-          </div>
+        <p class="shared-bus">With a common baud rate and unique IDs, one controller can address stepper motors, FEETECH TTL bus servos and other LYGION TTL devices on the same bus.</p>
+        <div class="guides">
+          <a class="button" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Open product Wiki ↗</a>
+          <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/limits-homing-heartbeat/" target="_blank" rel="noopener noreferrer">Limits, homing and heartbeat ↗</a>
+          <a class="link" href="https://lygionorganization.github.io/lygion-wiki/en/tutorials/power-grouping-and-decoupling/" target="_blank" rel="noopener noreferrer">Power grouping ↗</a>
         </div>
-        <aside class="why-card">
-          <p class="eyebrow">SELECTION NOTE</p>
-          <h3>Best for compact robot stepper actuators</h3>
-          <ul>
-            <li>Well suited for 42-series motors with body length around 40 mm or below.</li>
-            <li>Not recommended for motors with rated phase current above 1.5A.</li>
-            <li>Long-term high-current use increases heat and may trigger thermal protection.</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section id="package" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">PACKAGE CONTENTS</p>
-          <h2>Package Contents</h2>
-          <p>The standard kit includes the driver board, bus cable, motor cable, sync cable, heat dissipation parts, and mounting accessories for basic bring-up.</p>
-        </div>
-        <div class="package-layout">
-          <figure class="image-card">
-            <img src="../assets/package.webp" alt="TTL Stepper Driver (A) package contents">
-            <figcaption>Actual package contents for quick accessory confirmation.</figcaption>
-          </figure>
-          <div class="package-table-wrap">
-            <table class="package-table">
-              <thead>
-                <tr><th>Name</th><th>Quantity</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>TTL Stepper Driver (A)</td><td>x1</td></tr>
-                <tr><td>5264-3P cable, 25 cm</td><td>x1</td></tr>
-                <tr><td>Stepper motor cable, 25 cm</td><td>x1</td></tr>
-                <tr><td>GH1.25-3P cable, 30 cm</td><td>x1</td></tr>
-                <tr><td>Aluminum heat sink</td><td>x1</td></tr>
-                <tr><td>Thermal silicone pad</td><td>x1</td></tr>
-                <tr><td>Round-head screws</td><td>M1.4*7 x3</td></tr>
-                <tr><td>Nuts</td><td>M1.4*1.4*2.3 x6</td></tr>
-                <tr><td>Washers</td><td>3*6*1.5 x2</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section support-section">
-      <div class="container support-grid">
-        <div>
-          <p class="eyebrow">DEVELOPMENT SUPPORT</p>
-          <h2>Complete tutorials for fast integration</h2>
-          <p>Debugging tools, SDKs, examples, and hardware documents are organized in the product Wiki.</p>
-        </div>
-        <div class="support-items">
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer"><strong>TTL Stepper Driver Wiki</strong><span>Wiring, parameters, and development resources</span></a>
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-adapter-a/" target="_blank" rel="noopener noreferrer"><strong>TTL Adapter (A)</strong><span>Connect PC, SBC, and MCU to the TTL bus</span></a>
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/" target="_blank" rel="noopener noreferrer"><strong>Power Grouping Tutorial</strong><span>Multi-voltage and high-current bus wiring notes</span></a>
-          <a href="https://lygionorganization.github.io/lygion-wiki/en/" target="_blank" rel="noopener noreferrer"><strong>Mechanical Resources</strong><span>STEP models and integration references</span></a>
-        </div>
-      </div>
-      <div class="container cta">
-        <div><strong>Want to put stepper motors into a bus system?</strong><span>TTL Stepper Driver (A) is built for applications that need to control multiple stepper motors together.</span></div>
-        <a class="button primary" href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Open Product Wiki</a>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="container">
-      <span>LYGION · TTL Stepper Driver (A) English product page</span>
-      <a href="https://lygion.ai/en/">Back to lygion.ai</a>
+    <div class="wrap">
+      <span>LYGION · TTL Stepper Driver (A)</span>
+      <a href="https://lygionorganization.github.io/lygion-wiki/en/reference/bus-devices/ttl-stepper-driver-a/" target="_blank" rel="noopener noreferrer">Product Wiki</a>
+      <a href="https://lygion.ai/en/" target="_blank" rel="noopener noreferrer">LYGION home ↗</a>
     </div>
   </footer>
 </body>
